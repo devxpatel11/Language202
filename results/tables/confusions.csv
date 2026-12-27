@@ -1,0 +1,48 @@
+cell,gold,predicted,n,share_of_errors
+bn-news,State news (West Bengal),Politics,20,0.09302325581395349
+bn-news,National news (India),Politics,19,0.08837209302325581
+bn-news,State news (West Bengal),Kolkata city news,17,0.07906976744186046
+en-news,Education,National news (India),14,0.1076923076923077
+en-news,National news (India),Elections,12,0.09230769230769231
+en-news,International news,National news (India),12,0.09230769230769231
+gu-news,State news (Gujarat),Crime,44,0.24175824175824176
+gu-news,National news (India),State news (Gujarat),22,0.12087912087912088
+gu-news,Technology,Business,18,0.0989010989010989
+hi-news,Education,National news (India),31,0.164021164021164
+hi-news,National news (India),Politics,21,0.1111111111111111
+hi-news,International news,Politics,17,0.08994708994708994
+kn-news,National news (India),Politics,24,0.14634146341463414
+kn-news,National news (India),State news (Karnataka),22,0.13414634146341464
+kn-news,Entertainment,Politics,14,0.08536585365853659
+ml-news,Editorial or opinion,State news (Kerala),24,0.09876543209876543
+ml-news,Lifestyle,State news (Kerala),22,0.09053497942386832
+ml-news,Gulf news (Middle East and expatriates),State news (Kerala),19,0.07818930041152264
+mr-news,International news,Politics,26,0.18571428571428572
+mr-news,Technology,Automobiles,22,0.15714285714285714
+mr-news,Fashion and beauty,Entertainment,13,0.09285714285714286
+or-news,Editorial or opinion,General news,30,0.13043478260869565
+or-news,Lifestyle,Health,28,0.12173913043478261
+or-news,Lifestyle,General news,22,0.09565217391304348
+pa-news,International news,National news (India),29,0.16111111111111112
+pa-news,Official transfers and appointments,National news (India),23,0.12777777777777777
+pa-news,Crime,National news (India),17,0.09444444444444444
+ta-news,International news,National news (India),20,0.14285714285714285
+ta-news,Cinema and entertainment,National news (India),13,0.09285714285714286
+ta-news,COVID-19,National news (India),12,0.08571428571428572
+te-news,International news,Politics,16,0.16666666666666666
+te-news,Technology,Business,12,0.125
+te-news,International news,Entertainment,6,0.0625
+mr-hate,Contains profanity or swear words,Hate speech against a person or group,75,0.2798507462686567
+mr-hate,"Offensive or insulting, but not hate",Hate speech against a person or group,72,0.26865671641791045
+mr-hate,Not offensive,Hate speech against a person or group,42,0.15671641791044777
+mr-sent,Neutral,Positive,53,0.4690265486725664
+mr-sent,Neutral,Negative,36,0.3185840707964602
+mr-sent,Positive,Negative,13,0.11504424778761062
+mr-review,Neutral,Positive,62,0.47692307692307695
+mr-review,Neutral,Negative,35,0.2692307692307692
+mr-review,Negative,Positive,10,0.07692307692307693
+bn-hate,A person (personal attack),A country or geopolitical group,30,0.234375
+bn-hate,A political party or politician,A country or geopolitical group,18,0.140625
+bn-hate,A religion or religious group,A country or geopolitical group,18,0.140625
+bn-sent,Positive,Negative,21,0.8076923076923077
+bn-sent,Negative,Positive,5,0.19230769230769232

@@ -50,7 +50,7 @@ def ask(cell, text, mode, shots=()):
         if len(s) == 1 and s in LET[:len(idx)]: j = idx[LET.index(s)]; lp[j] = np.logaddexp(lp[j], t["logprob"])
     return lp, r["content"].strip() in list(LET[:len(idx)]), r["tokens_evaluated"], r["timings"]["prompt_n"], r["timings"]["prompt_ms"]+r["timings"]["predicted_ms"]
 if __name__ == "__main__":
-    srv = subprocess.Popen([a.server,"-m",a.gguf,"-c",str(a.ctx),"-np","1","-t",str(a.threads),"--port",str(a.port),"--jinja","--swa-full"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    srv = subprocess.Popen([a.server,"-m",a.gguf,"-c",str(a.ctx),"-np","1","-t",str(a.threads),"--port",str(a.port),"--jinja","--swa-full","--cache-ram","0"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:
         for _ in range(300):
             try:

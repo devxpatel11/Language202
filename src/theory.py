@@ -13,6 +13,15 @@ for (cell, m), g in C[C.n.isin(BUDGETS)].groupby(["cell","method"]):
     rows.append(row)
 P = pd.DataFrame(rows); P.to_csv(T/"powerlaw.csv", index=False); OUT["powerlaw_r2_median"] = P.groupby("method").r2.median().round(4).to_dict()
 j = N[N.llm == "gemma"].merge(P, on=["cell","method"]); ok = (j["nstar"] > j["first"]) & np.isfinite(j["nstar"]) & np.isfinite(j["nstar_gemma"]); OUT["iso_vs_powerlaw_abs_log2_median"] = float(np.median(abs(np.log2(j["nstar"][ok]/j["nstar_gemma"][ok])))); OUT["iso_vs_powerlaw_n"] = int(ok.sum())
+# delta method: sd(log2 n*) ~ sd(F_small(n*) - F_llm) / slope of the curve in log2 n at n*, against the bootstrap interval
+W = weights(TEST_N); DM = []
+for _, r in N[(N.llm == "gemma") & N.method.isin(["lr","e5","ft"])].iterrows():
+    if not (r["first"] < r["nstar"] < r["last"]) or not np.isfinite(r["hi"]) or r["lo"] <= r["first"]: continue
+    D = small(r.cell, r.method); ns = [n for n in D if n in BUDGETS]; y, K = y_of(r.cell), len(CELLS[r.cell]["labels"]); x = np.log2(ns); i = min(max(np.searchsorted(x, np.log2(r["nstar"])), 1), len(ns)-1)
+    FF = [f1w(y, D[ns[j]].argmax(2), K, W).mean(1) for j in (i-1, i)]; G_ = f1w(y, llm(r.cell, "gemma3-4b").pred.values, K, W)[:, 0]; lam = (np.log2(r["nstar"])-x[i-1])/(x[i]-x[i-1]); d = (1-lam)*FF[0]+lam*FF[1]-G_; slope = (FF[1][0]-FF[0][0])/(x[i]-x[i-1])
+    ss = [f1w(y, D[ns[j]].argmax(2), K, W[:1])[0] for j in (i-1, i)]; seedvar = np.mean([s_.var(ddof=1)/len(s_) if len(s_) > 1 else 0 for s_ in ss])
+    DM.append(dict(cell=r.cell, method=r.method, nstar=r["nstar"], slope=slope, sd_gap=np.sqrt(d[1:].var()+seedvar), pred_width=3.92*np.sqrt(d[1:].var()+seedvar)/slope, boot_width=np.log2(r["hi"]/r["lo"])))
+DM = pd.DataFrame(DM); DM.to_csv(T/"delta.csv", index=False); OUT["delta_corr"] = float(np.corrcoef(DM.pred_width, DM.boot_width)[0,1]); OUT["delta_ratio_median"] = float((DM.pred_width/DM.boot_width).median()); OUT["delta_n"] = len(DM); OUT["boot_width_median_log2"] = float(DM.boot_width.median())
 # predictors of n*
 tok = pd.read_csv(RESULTS/"tokens.csv").set_index("cell")
 def feats(D): return pd.DataFrame(dict(joshi=[JOSHI[CELLS[c]["lang"]] for c in D.cell], fert=[tok.loc[c,"gemma"]/tok.loc[c,"words"] for c in D.cell], logK=[np.log2(len(CELLS[c]["labels"])) for c in D.cell]), index=D.index)
