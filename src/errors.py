@@ -9,6 +9,8 @@ for cell, c in CELLS.items():
         for (a, b), n in pd.Series(list(zip(y[w], p[w]))).value_counts().head(3).items(): CF.append(dict(cell=cell, gold=g[a], predicted=g[b], n=n, share_of_errors=n/w.sum()))
     for n in (16, 64, 256):
         if n in ft and pl.any(): k = ft[n].argmax(2); r |= {f"ft{n}_topical": (k == y)[:, ~pl[y]].mean(), f"ft{n}_place": (k == y)[:, pl[y]].mean()}
+    ic = llm(cell, "gemma3-4b", "name-icl8")
+    if ic is not None and pl.any(): m = np.arange(len(ic)); yy = y[m]; r |= {"icl_topical": (ic.pred.values == yy)[~pl[yy]].mean(), "icl_place": (ic.pred.values == yy)[pl[yy]].mean(), "zero200_topical": (d.pred.values[m] == yy)[~pl[yy]].mean(), "zero200_place": (d.pred.values[m] == yy)[pl[yy]].mean()}
     a = fr == full[:100]; r |= dict(agree=a.mean(), agree_vs_gold=(a & (fr != y[:100])).mean(), either_right=((fr == y[:100]) | (full[:100] == y[:100])).mean(), fr_acc_topical=(fr == y[:100])[~pl[y[:100]]].mean(), fr_acc_place=(fr == y[:100])[pl[y[:100]]].mean() if pl[y[:100]].any() else np.nan)
     R.append(r)
 R = pd.DataFrame(R); R.to_csv(T/"errors.csv", index=False); pd.DataFrame(CF).to_csv(T/"confusions.csv", index=False); print(R.round(3).to_string()); print(pd.DataFrame(CF).round(2).to_string())
