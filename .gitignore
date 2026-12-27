@@ -1,0 +1,5 @@
+data/splits/
+data/splits_raw/
+__pycache__/
+.pytest_cache/
+*.pyc
