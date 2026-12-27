@@ -8,7 +8,7 @@ import re, sys, glob, json, unicodedata
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from config import *
-EXT = Path(sys.argv[1])
+EXT = Path(sys.argv[1] if len(sys.argv) > 1 else '.')
 def norm(s): return re.sub(r"\s+", " ", str(s)).strip()
 def key(s): return "".join(c for c in unicodedata.normalize("NFC", str(s)).lower() if unicodedata.category(c)[0] in "LNM")
 STAMP = re.compile(r"\s*\d{1,2}:\d{2}\s*[ap]m\s*[A-Z][a-z]+ \d{1,2}, \d{4}.*$")
@@ -41,32 +41,33 @@ def load(cell):
     elif cell == "bn-sent":
         for sp, s in [("train","train"),("valid","dev"),("test","test")]: out[sp] = read(EXT/f"bnlp-resources/sentiment/sazzadcsedu/sazzadcsedu_{s}.tsv","text","class_label",sep="\t",quoting=3)
     return out
-audit = []
-for cell, c in CELLS.items():
-    S = load(cell); a = dict(cell=cell, lang=c["lang"], K=len(c["labels"]), raw=sum(map(len, S.values())))
-    for d in S.values(): d["key"] = d.text.map(key)
-    A = pd.concat(S.values(), ignore_index=True)
-    a["bad_label_rows"] = int((~A.label.isin(c["labels"])).sum())
-    if "test" in S:
-        tr, te = S["train"], S["test"]; seen = set(tr.key); first = tr.drop_duplicates("key").set_index("key").label
-        ov = te[te.key.isin(seen)]
-        a |= dict(orig_test=len(te), leak_pct=100*len(ov)/len(te), dup_pct=100*te.key.duplicated().mean(),
-                  leak_label_agree=100*(ov.key.map(first).values == ov.label.values).mean() if len(ov) else float("nan"))
-    A = A[A.label.isin(c["labels"]) & (A.key.str.len() >= 5)]
-    nl = A.groupby("key").label.nunique(); a["conflict_keys"] = int((nl > 1).sum()); a["unique_keys"] = int(len(nl))
-    A = A[A.key.map(nl) == 1].drop_duplicates("key")
-    A = A.assign(y=A.label.map({l: i for i, l in enumerate(c["labels"])})).sort_values("key").reset_index(drop=True)
-    pool, test = train_test_split(A, test_size=TEST_N, stratify=A.y, random_state=SEED)
-    test = test.sample(frac=1, random_state=SEED); pool = pool.sample(frac=1, random_state=SEED)
-    assert not set(pool.key) & set(test.key)
-    raw_pool, raw_test = pool, test
-    pool, test = pool.assign(text=pool.text.map(lambda s: fix(cell, s))), test.assign(text=[fix(cell, s) or s for s in test.text])
-    a["texts_repaired"] = int((pool.text.values != raw_pool.text.values).sum() + (test.text.values != raw_test.text.values).sum())
-    if a["texts_repaired"]:
-        (DATA/"splits_raw").mkdir(exist_ok=True)
-        raw_pool[["text","y"]].to_csv(DATA/f"splits_raw/{cell}.pool.csv.gz", index=False); raw_test[["text","y"]].to_csv(DATA/f"splits_raw/{cell}.test.csv", index=False)
-        pool = pool.assign(key=pool.text.map(key)); pool = pool[(pool.key.str.len() >= 5) & ~pool.key.isin(set(test.text.map(key)))].drop_duplicates("key")
-    a |= dict(clean=len(A), pool=len(pool), test=len(test)); audit.append(a)
-    (DATA/"splits").mkdir(parents=True, exist_ok=True)
-    pool[["text","y"]].to_csv(DATA/f"splits/{cell}.pool.csv.gz", index=False); test[["text","y"]].to_csv(DATA/f"splits/{cell}.test.csv", index=False)
-D = pd.DataFrame(audit); D.to_csv(RESULTS/"audit.csv", index=False); print(D.round(1).to_string())
+if __name__ == "__main__":
+    audit = []
+    for cell, c in CELLS.items():
+        S = load(cell); a = dict(cell=cell, lang=c["lang"], K=len(c["labels"]), raw=sum(map(len, S.values())))
+        for d in S.values(): d["key"] = d.text.map(key)
+        A = pd.concat(S.values(), ignore_index=True)
+        a["bad_label_rows"] = int((~A.label.isin(c["labels"])).sum())
+        if "test" in S:
+            tr, te = S["train"], S["test"]; seen = set(tr.key); first = tr.drop_duplicates("key").set_index("key").label
+            ov = te[te.key.isin(seen)]
+            a |= dict(orig_test=len(te), leak_pct=100*len(ov)/len(te), dup_pct=100*te.key.duplicated().mean(),
+                      leak_label_agree=100*(ov.key.map(first).values == ov.label.values).mean() if len(ov) else float("nan"))
+        A = A[A.label.isin(c["labels"]) & (A.key.str.len() >= 5)]
+        nl = A.groupby("key").label.nunique(); a["conflict_keys"] = int((nl > 1).sum()); a["unique_keys"] = int(len(nl))
+        A = A[A.key.map(nl) == 1].drop_duplicates("key")
+        A = A.assign(y=A.label.map({l: i for i, l in enumerate(c["labels"])})).sort_values("key").reset_index(drop=True)
+        pool, test = train_test_split(A, test_size=TEST_N, stratify=A.y, random_state=SEED)
+        test = test.sample(frac=1, random_state=SEED); pool = pool.sample(frac=1, random_state=SEED)
+        assert not set(pool.key) & set(test.key)
+        raw_pool, raw_test = pool, test
+        pool, test = pool.assign(text=pool.text.map(lambda s: fix(cell, s))), test.assign(text=[fix(cell, s) or s for s in test.text])
+        a["texts_repaired"] = int((pool.text.values != raw_pool.text.values).sum() + (test.text.values != raw_test.text.values).sum())
+        if a["texts_repaired"]:
+            (DATA/"splits_raw").mkdir(exist_ok=True)
+            raw_pool[["text","y"]].to_csv(DATA/f"splits_raw/{cell}.pool.csv.gz", index=False); raw_test[["text","y"]].to_csv(DATA/f"splits_raw/{cell}.test.csv", index=False)
+            pool = pool.assign(key=pool.text.map(key)); pool = pool[(pool.key.str.len() >= 5) & ~pool.key.isin(set(test.text.map(key)))].drop_duplicates("key")
+        a |= dict(clean=len(A), pool=len(pool), test=len(test)); audit.append(a)
+        (DATA/"splits").mkdir(parents=True, exist_ok=True)
+        pool[["text","y"]].to_csv(DATA/f"splits/{cell}.pool.csv.gz", index=False); test[["text","y"]].to_csv(DATA/f"splits/{cell}.test.csv", index=False)
+    D = pd.DataFrame(audit); D.to_csv(RESULTS/"audit.csv", index=False); print(D.round(1).to_string())

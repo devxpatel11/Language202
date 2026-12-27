@@ -1,0 +1,2 @@
+cell,n_test,n_seen,acc_all,acc_seen,acc_unseen,f1_all,f1_unseen,near_dup,near_dup_same_label
+bn-news,2997,28,0.7921254587921255,0.8571428571428571,0.791512293701583,0.7907018808759773,0.7903136678010803,6,1.0
