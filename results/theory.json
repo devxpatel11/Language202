@@ -2,14 +2,15 @@
  "powerlaw_r2_median": {
   "cnb": 0.9916,
   "e5": 0.9888,
+  "ft": 0.9912,
   "lr": 0.9808
  },
- "iso_vs_powerlaw_abs_log2_median": 0.15429989007884876,
- "iso_vs_powerlaw_n": 45,
- "delta_corr": 0.929603630047557,
- "delta_ratio_median": 0.9818430236180551,
+ "iso_vs_powerlaw_abs_log2_median": 0.11136875296938883,
+ "iso_vs_powerlaw_n": 60,
+ "delta_corr": 0.8347460284079053,
+ "delta_ratio_median": 1.0188327530172088,
  "delta_n": 38,
- "boot_width_median_log2": 0.9435189852753975,
+ "boot_width_median_log2": 0.9623133878359336,
  "h4_r_fert_text_ratio": [
   0.6428006091109157,
   0.12167496072124882,

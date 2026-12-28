@@ -8,10 +8,10 @@ def run(name, a, b, c, pL, ns, S, sd, m, sims=600, boots=500):
         z = g.normal(size=(m, 1))*np.sqrt(RHO); q = [norm.ppf(np.clip(pi+g.normal(0, si, S[k]), .01, .99)) for k, (pi, si) in enumerate(zip(p, sd))]
         X = [((z+g.normal(size=(m, S[k]))*np.sqrt(1-RHO)) < q[k]).astype(np.float32) for k in range(len(ns))]; L = ((z[:, 0]+g.normal(size=m)*np.sqrt(1-RHO)) < norm.ppf(pL)).astype(np.float32)
         W = np.vstack([np.ones(m), g.multinomial(m, np.full(m, 1/m), size=boots)]).astype(np.float32)/m; C = np.empty((boots+1, len(ns)))
-        for k in range(len(ns)): F = W @ X[k]; w = np.vstack([np.ones(S[k]), g.multinomial(S[k], np.full(S[k], 1/S[k]), size=boots)]); C[:, k] = (F*w).sum(1)/S[k]
+        for k in range(len(ns)): F = W @ X[k]; C[:, k] = (F*seed_weights(S[k], len(F), g)).sum(1)
         x = crossing(list(ns), C, W @ L-MARGIN); lo, hi = np.quantile(x[1:], [.025, .975], method="nearest"); hit += lo <= true <= hi; under += hi < true; est.append(x[0]); wid.append(np.log2(hi/lo) if np.isfinite(hi) else np.nan)
     e = np.log2(np.array(est)); f = np.isfinite(e); r = dict(setting=name, true_nstar=true, items=m, draws="/".join(map(str, S)), coverage=hit/sims, too_low=under/sims, too_high=1-(hit+under)/sims, median_bias_log2=np.median(e)-np.log2(true), sd_log2=e[f].std(), median_width_log2=np.nanmedian(wid), never_reached=1-f.mean()); R.append(r); print({k: (round(v, 3) if isinstance(v, float) else v) for k, v in r.items()}, flush=True)
-sdf = [.045, .04, .035, .03, .022, .017, .013, .010, .008]; T1 = [20]*6+[10]*2+[5]; sd_ = lambda ns: [.05*(16/n)**.38 for n in ns]
+sdf = [.045, .04, .035, .03, .022, .017, .013, .010, .008]; T1 = [20]*6+[10]*2+[5]; SD = {16: .063, 32: .061, 64: .044, 128: .027, 256: .013, 1024: .011}; sd_ = lambda ns: [SD[n] for n in ns]      # mean s.d. between draws measured for IndicBERT v2 (128: interpolated)
 run("TF-IDF-like curve, local LLM, 9 budgets", .95, 2.6, .37, .57, BUDGETS, T1, sdf, 400)
 run("TF-IDF-like curve, strong LLM, 9 budgets", .95, 2.6, .37, .80, BUDGETS, T1, sdf, 400)
 for ns in ([16, 64, 256, 1024], [16, 32, 64, 256, 1024], [16, 32, 64, 128, 256, 1024]):

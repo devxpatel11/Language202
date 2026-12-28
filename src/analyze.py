@@ -7,7 +7,7 @@ METH = {"lr":"TF-IDF + LR","cnb":"TF-IDF + NB","e5":"e5-small + LR","ft":"IndicB
 W = weights(TEST_N); rs = np.random.default_rng(SEED+1); BOOT = {}
 def meanseed(F):
     """Average over seeds; seeds are resampled with replacement in every bootstrap row except the observed one."""
-    S = F.shape[1]; w = np.vstack([np.ones(S), rs.multinomial(S, np.full(S, 1/S), size=len(F)-1)]); return (F*w).sum(1)/S
+    return (F*seed_weights(F.shape[1], len(F), rs)).sum(1)
 ci = lambda v: tuple(np.quantile(v[1:], [.025, .975]))
 curve, llmrows, nstar, H1, H5, cal, acc100 = [], [], [], [], [], [], []
 for cell, c in CELLS.items():

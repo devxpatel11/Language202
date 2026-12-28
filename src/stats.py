@@ -32,6 +32,10 @@ def crossing(ns, C, target):
         if i[r] == 0: out[r] = ns[0]
         else: a, b = M[r, i[r]-1], M[r, i[r]]; out[r] = 2**(x[i[r]-1] + (t[r]-a)/(b-a)*(x[i[r]]-x[i[r]-1]))
     return out
+def seed_weights(S, rows, g):
+    """Resample training draws for the bootstrap: S-1 of the S draws with replacement, so that the bootstrap variance of the mean
+    equals the unbiased s^2/S (Rao and Wu, 1988); resampling all S would understate it by (S-1)/S. Row 0 is the observed mean."""
+    k = max(S-1, 1); return np.vstack([np.full(S, 1/S), g.multinomial(k, np.full(S, 1/S), size=rows-1)/k])
 def holm(p):
     p = np.asarray(p, float); o = np.argsort(p); m = len(p); q = np.empty(m); q[o] = np.minimum(1, np.maximum.accumulate(p[o]*(m-np.arange(m)))); return q
 def ece(P, y, bins=15):
