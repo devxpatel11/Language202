@@ -21,3 +21,11 @@ This is a dated internal protocol, not an external pre-registration. When it was
 * Gemma 3 4B stays the main zero-shot reference. n* is reported against each model separately and against the better of the open models in each cell.
 * Hosted models are run with `src/run_api.py`: same prompt, one item per request, temperature 0 where the service accepts it, the least hidden reasoning it accepts, no grammar. A reply that names no category, or more than one, counts as wrong. Any hosted model that is run on all 16 cells is reported.
 * The 100-item labels made in an interactive session stay in the paper only as a secondary arm once a repeatable hosted run on all 400 items exists.
+
+## After the Qwen3 8B run (29 Dec 2026)
+
+* All 6,400 answers were valid. No cell was rerun and no setting was changed after the first test score.
+* H1 now uses the best of three local models, which is stricter: 14 of 16 cells instead of 15.
+* H2 is tested against both capable models with permutation p values and a Holm correction over the six tests (`src/resources.py`). One uncorrected p value is 0.02 (encoder against Qwen); corrected it is 0.14.
+* Routing results for the frozen-embedding recipe, computed before but not reported, are now in the paper because they differ from the encoder's.
+* No hosted model has been run yet.

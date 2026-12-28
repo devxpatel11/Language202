@@ -17,7 +17,7 @@ The study asks how many labelled examples a small model needs before it matches 
 | `src/run_api.py`, `RUN_LLM_LABELS.bat` | The same zero-shot prompt on a hosted model (Gemini, Claude, OpenAI-style services) or on Ollama |
 | `src/run_leak.py`, `src/run_tokens.py` | Duplicate experiment, token counts |
 | `src/stats.py` | Weighted macro-F1, isotonic curves, break-even search, Holm correction |
-| `src/analyze.py`, `src/theory.py`, `src/errors.py`, `src/cost.py`, `src/figures.py` | Every table and figure in the paper |
+| `src/analyze.py`, `src/resources.py`, `src/theory.py`, `src/errors.py`, `src/cost.py`, `src/figures.py` | Every table and figure in the paper |
 | `results/raw/` | Saved predictions for every run, so all statistics can be recomputed without retraining |
 | `results/tables/` | Tables behind the paper |
 | `docs/PROTOCOL.md` | Dated analysis protocol |

@@ -5,8 +5,28 @@
   "ft": 0.9896,
   "lr": 0.9808
  },
+ "iso_vs_powerlaw": {
+  "gemma": {
+   "abs_log2_median": 0.11136875105874922,
+   "n": 60
+  },
+  "qwen": {
+   "abs_log2_median": 0.12220199882623543,
+   "n": 60
+  },
+  "llama": {
+   "abs_log2_median": 0.1647209738583059,
+   "n": 24
+  }
+ },
  "iso_vs_powerlaw_abs_log2_median": 0.11136875105874922,
  "iso_vs_powerlaw_n": 60,
+ "swap": {
+  "n": 57,
+  "corr": 0.987378053053532,
+  "abs_err_median": 0.08772979334160236,
+  "observed_median": 0.47155593090165315
+ },
  "delta_corr": 0.875812069948131,
  "delta_ratio_median": 0.9852613911063264,
  "delta_n": 38,

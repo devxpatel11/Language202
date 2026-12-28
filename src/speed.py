@@ -11,4 +11,5 @@ for name, cls in (("indicbert", AutoModelForSequenceClassification), ("e5small",
         ts.append((time.time()-t)/len(d))
     out["e5" if name == "e5small" else name] = min(ts[1:])
 g = [pd.read_csv(RESULTS/f"raw/llm_gemma3-4b_name_test_{c}.csv").ms.mean()/1000 for c in CELLS if c.endswith("news") and c != "bn-news"]; out["gemma3-4b"] = float(np.mean(g))   # Bengali was timed while other jobs ran
+q = [pd.read_csv(RESULTS/f"raw/llm_qwen3-8b_name_test_{c}.csv").ms.mean()/1000 for c in CELLS if c.endswith("news")]; out["qwen3-8b"] = float(np.mean(q))
 json.dump(out, open(RESULTS/"speed.json", "w"), indent=1); print(out)

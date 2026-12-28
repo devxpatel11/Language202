@@ -6,6 +6,7 @@ INK, SUB, GRID, BLUE, ORANGE, AQUA, RED = "#191919", "#666666", "#e6e6e6", "#257
 plt.rcParams.update({"font.family":"DejaVu Sans","font.size":8,"axes.edgecolor":"#bdbdbd","axes.linewidth":.7,"axes.labelcolor":INK,"text.color":INK,"xtick.color":SUB,"ytick.color":SUB,"axes.spines.top":False,"axes.spines.right":False,"axes.grid":True,"grid.color":GRID,"grid.linewidth":.6,"axes.axisbelow":True,"legend.frameon":False,"savefig.dpi":300,"savefig.bbox":"tight","pdf.fonttype":42})
 SHORT = {"bn-news":"Bengali news","en-news":"English news","gu-news":"Gujarati news","hi-news":"Hindi news","kn-news":"Kannada news","ml-news":"Malayalam news","mr-news":"Marathi news","or-news":"Odia news","pa-news":"Punjabi news","ta-news":"Tamil news","te-news":"Telugu news","mr-hate":"Marathi offence","mr-sent":"Marathi tweets","mr-review":"Marathi reviews","bn-hate":"Bengali hate target","bn-sent":"Bengali comments"}
 MS = {"lr":(BLUE,"o","TF-IDF + LR"),"e5":(AQUA,"s","Frozen e5-small + LR"),"ft":(ORANGE,"D","Fine-tuned IndicBERT v2")}
+LS = {"gemma":"-", "qwen":(0,(5,1.5)), "llama":(0,(1,1.5))}
 def save(f, name): f.savefig(FIGS/f"{name}.png"); f.savefig(FIGS/f"{name}.pdf"); plt.close(f); print(name)
 def xb(ax, ticks=(16, 64, 256, 1024, 4096)): ax.set_xscale("log", base=2); ax.set_xticks(ticks); ax.set_xticklabels([f"{t:,}" for t in ticks]); ax.minorticks_off()
 def curves():
@@ -14,21 +15,21 @@ def curves():
         for m, (col, mk, _) in MS.items():
             d = C[(C.cell == c) & (C.method == m) & C.n.isin(BUDGETS)].sort_values("n")
             if len(d): ax.fill_between(d.n, d.lo, d.hi, color=col, alpha=.13, lw=0); ax.plot(d.n, d.f1, color=col, marker=mk, ms=3.2, lw=1.6, mec="white", mew=.4)
-        for k, ls in (("gemma","-"),("llama",(0,(4,2)))):
+        for k, ls in LS.items():
             d = L[(L.cell == c) & (L.model == k)]
             if len(d): ax.axhline(d.f1.iloc[0], color=INK, lw=1.1, ls=ls)
         ax.set_title(SHORT[c], fontsize=8, loc="left", pad=3); xb(ax, (16, 128, 1024)); ax.set_ylim(0, 1)
     for ax in A[-1]: ax.set_xlabel("Labelled items")
     for ax in A[:, 0]: ax.set_ylabel("Macro-F1")
-    h = [Line2D([], [], color=c, marker=m, lw=1.6, ms=4, label=l) for c, m, l in MS.values()]+[Line2D([], [], color=INK, lw=1.1, label="Gemma 3 4B, zero-shot"), Line2D([], [], color=INK, lw=1.1, ls=(0,(4,2)), label="Llama 3.2 3B, zero-shot")]
+    h = [Line2D([], [], color=c, marker=m, lw=1.6, ms=4, label=l) for c, m, l in MS.values()]+[Line2D([], [], color=INK, lw=1.1, ls=LS[k], label=LOCAL[k][1]+", zero-shot") for k in LS]
     f.legend(handles=h, loc="upper center", ncol=3, bbox_to_anchor=(.5, 1.045)); f.tight_layout(h_pad=.8, w_pad=.6); save(f, "fig3_learning_curves")
 def nstar():
-    N, F = R("nstar"), R("frontier").set_index("cell"); f, A = plt.subplots(1, 2, figsize=(7.4, 4.5), sharey=True); cells = list(CELLS); off = {"lr":-.24,"e5":0,"ft":.24}
+    N, F = R("nstar"), R("frontier").set_index("cell"); f, A = plt.subplots(1, 3, figsize=(7.4, 4.6), sharey=True); cells = list(CELLS); off = {"lr":-.24,"e5":0,"ft":.24}
     for j, ax in enumerate(A):
         for i, c in enumerate(cells):
             for m, (col, mk, _) in MS.items():
-                if j == 0:
-                    d = N[(N.cell == c) & (N.method == m) & (N.llm == "gemma")]
+                if j < 2:
+                    d = N[(N.cell == c) & (N.method == m) & (N.llm == ("gemma","qwen")[j])]
                     if not len(d): continue
                     x, lo, hi = d[["nstar","lo","hi"]].iloc[0]
                 else:
@@ -37,8 +38,8 @@ def nstar():
                 y = len(cells)-1-i-off[m]; cap = lambda v: 7000 if not np.isfinite(v) else v
                 ax.plot([cap(lo), cap(hi)], [y, y], color=col, lw=1.3, alpha=.75, solid_capstyle="round")
                 ax.plot(cap(x), y, marker=mk if np.isfinite(x) else ">", ms=4.4, color=col, mec="white", mew=.5)
-        xb(ax); ax.set_xlim(13, 9000); ax.axvline(4096, color="#bdbdbd", lw=.8, ls=":"); ax.set_yticks(range(len(cells))); ax.set_yticklabels([SHORT[c] for c in cells[::-1]], color=INK); ax.grid(axis="y", visible=False); ax.set_xlabel("Break-even label count n*")
-        ax.set_title(["(a) vs Gemma 3 4B, 400 test items, macro-F1","(b) vs frontier labels, 100 test items, accuracy"][j], fontsize=8, loc="left")
+        xb(ax, (16, 128, 1024)); ax.set_xlim(13, 9000); ax.axvline(4096, color="#bdbdbd", lw=.8, ls=":"); ax.set_yticks(range(len(cells))); ax.set_yticklabels([SHORT[c] for c in cells[::-1]], color=INK); ax.grid(axis="y", visible=False); ax.set_xlabel("Break-even label count n*")
+        ax.set_title(["(a) vs Gemma 3 4B\n400 items, macro-F1","(b) vs Qwen3 8B\n400 items, macro-F1","(c) vs frontier labels\n100 items, accuracy"][j], fontsize=8, loc="left")
     f.legend(handles=[Line2D([], [], color=c, marker=m, lw=1.3, ms=4.5, label=l) for c, m, l in MS.values()]+[Line2D([], [], color=SUB, marker=">", lw=0, label="not reached")], loc="upper center", ncol=4, bbox_to_anchor=(.5, 1.05)); f.tight_layout(); save(f, "fig4_breakeven")
 def audit():
     a = pd.read_csv(RESULTS/"audit.csv").set_index("cell"); k = pd.read_csv(RESULTS/"leak.csv").set_index("cell"); q = [c for c in CELLS if c.endswith("news")]; q = sorted(q, key=lambda c: a.leak_pct[c]); y = np.arange(len(q)); f, A = plt.subplots(1, 2, figsize=(7.4, 3.1), sharey=True, gridspec_kw=dict(width_ratios=[1, 1.15]))
@@ -63,9 +64,9 @@ def cost():
         for j, (_, r) in enumerate(g.iterrows()): y = len(M.llm.unique())-1-i+.22-.22*j; col = ["#84b9f3","#338ced","#0f4a96"][j]; ax.plot([r.q05, r.q95], [y, y], color=col, lw=2.2, solid_capstyle="round"); ax.plot(r.base, y, "o", ms=5, color=col, mec="white", mew=.7)
     ax.set_yticks(range(M.llm.nunique())); ax.set_yticklabels(list(M.llm.unique())[::-1], color=INK); ax.set_xscale("log"); ax.set_xlabel("Break-even volume V* (items)"); ax.set_title("(b) V*: base case and 90% range", fontsize=8, loc="left"); ax.grid(axis="y", visible=False); ax.legend(handles=[Line2D([], [], color=c, marker="o", label=f"n* = {n:,}") for n, c in zip((64, 256, 1024), ("#84b9f3","#338ced","#0f4a96"))], fontsize=7, loc="upper left", bbox_to_anchor=(0, -.2), ncol=3); f.tight_layout(); save(f, "fig7_cost")
 def cascade():
-    G = R("cascade_routed"); G = G[G.method == "ft"].groupby("cell")[["small_routed","llm_routed"]].mean().reindex(list(CELLS)[::-1]).dropna(); f, ax = plt.subplots(figsize=(5.4, 3.6))
-    for i, (c, r) in enumerate(G.iterrows()): ax.plot([r.small_routed, r.llm_routed], [i, i], color="#bdbdbd", lw=1.6); ax.plot(r.small_routed, i, "D", color=ORANGE, ms=5.5, mec="white", mew=.8); ax.plot(r.llm_routed, i, "o", color=INK, ms=6, mec="white", mew=.8)
-    ax.set_yticks(range(len(G))); ax.set_yticklabels([SHORT[c] for c in G.index], color=INK); ax.grid(axis="y", visible=False); ax.set_xlabel("Accuracy on the 20% of items the encoder is least sure of"); ax.legend(handles=[Line2D([], [], marker="D", color=ORANGE, lw=0, label="IndicBERT v2 (256 labels)"), Line2D([], [], marker="o", color=INK, lw=0, label="Gemma 3 4B, zero-shot")], loc="upper center", bbox_to_anchor=(.45, 1.12), ncol=2); f.tight_layout(); save(f, "fig8_cascade")
+    G = R("cascade_routed"); G = G[G.method == "ft"]; Q = G[G.llm == "qwen"].groupby("cell").llm_routed.mean(); G = G[G.llm == "gemma"].groupby("cell")[["small_routed","llm_routed"]].mean().reindex(list(CELLS)[::-1]).dropna(); f, ax = plt.subplots(figsize=(5.4, 3.6))
+    for i, (c, r) in enumerate(G.iterrows()): v = [r.small_routed, r.llm_routed, Q.get(c, r.llm_routed)]; ax.plot([min(v), max(v)], [i, i], color="#bdbdbd", lw=1.6); ax.plot(Q.get(c, np.nan), i-.17, "s", color=AQUA, ms=5.5, mec="white", mew=.8); ax.plot(r.small_routed, i, "D", color=ORANGE, ms=5.5, mec="white", mew=.8); ax.plot(r.llm_routed, i+.17, "o", color=INK, ms=6, mec="white", mew=.8)
+    ax.set_yticks(range(len(G))); ax.set_yticklabels([SHORT[c] for c in G.index], color=INK); ax.grid(axis="y", visible=False); ax.set_xlabel("Accuracy on the 20% of items the encoder is least sure of"); ax.legend(handles=[Line2D([], [], marker="D", color=ORANGE, lw=0, label="IndicBERT v2 (256 labels)"), Line2D([], [], marker="o", color=INK, lw=0, label="Gemma 3 4B"), Line2D([], [], marker="s", color=AQUA, lw=0, label="Qwen3 8B")], loc="upper center", bbox_to_anchor=(.42, 1.12), ncol=3); f.tight_layout(); save(f, "fig8_cascade")
 def theory():
     C, N, L, P, D = R("curves"), R("nstar"), R("llm"), R("powerlaw"), R("delta"); f, A = plt.subplots(1, 3, figsize=(7.4, 2.75)); ax = A[0]
     for c, col in (("hi-news", "#6aabf1"), ("bn-sent", "#0f4a96")):
@@ -83,11 +84,12 @@ def theory():
     ax.set_xlabel("Bootstrap width (doublings)"); ax.set_ylabel("Width from eq. (4)"); ax.set_title("(c) Precision, eq. (4)", fontsize=8, loc="left")
     f.legend(handles=[Line2D([], [], color=c, marker=m, lw=0, ms=4.5, label=l) for c, m, l in MS.values()], loc="upper center", ncol=3, bbox_to_anchor=(.55, 1.08)); f.tight_layout(w_pad=1.2); save(f, "fig5_theory")
 def place():
-    E = R("errors"); E = E[E.cell.str.endswith("news")]; X = ["gemma_acc","ft16","ft64","ft256","fr_acc"]; lab = ["Gemma 3 4B\nzero-shot","IndicBERT\n16 labels","IndicBERT\n64 labels","IndicBERT\n256 labels","Frontier\nzero-shot"]; f, ax = plt.subplots(figsize=(5.8, 3.3))
+    E = R("errors"); E = E[E.cell.str.endswith("news")]; X = ["gemma_acc","qwen_acc","ft16","ft64","ft256","fr_acc"]; lab = ["Gemma 3 4B\nzero-shot","Qwen3 8B\nzero-shot","IndicBERT\n16 labels","IndicBERT\n64 labels","IndicBERT\n256 labels","Frontier\nzero-shot"]; f, ax = plt.subplots(figsize=(6.4, 3.3))
     for kind, col, mk, name in (("topical", BLUE, "o", "topical categories"), ("place", ORANGE, "D", "place-based or catch-all")):
-        M = np.array([E[f"{x}_{kind}"].values for x in X]); ax.plot(range(4), M[:4], color=col, lw=.7, alpha=.22); ax.plot(range(4), np.nanmean(M[:4], 1), color=col, lw=2, marker=mk, ms=6, mec="white", mew=.8, label=name); ax.plot(4, np.nanmean(M[4]), color=col, marker=mk, ms=6, mec="white", mew=.8); ax.plot(np.full(M.shape[1], 4), M[4], ".", color=col, alpha=.3, ms=4)
-        for i in range(5): ax.annotate(f"{100*np.nanmean(M[i]):.0f}", (i, np.nanmean(M[i])), textcoords="offset points", xytext=(0, 8 if kind == "topical" else -14), ha="center", fontsize=7.5, color=INK)
-    ax.set_xticks(range(5)); ax.set_xticklabels(lab, color=INK); ax.set_ylim(0, 1); ax.set_ylabel("Accuracy"); ax.grid(axis="x", visible=False); ax.legend(loc="lower right", fontsize=7.5); f.tight_layout(); save(f, "fig6_place")
+        M = np.array([E[f"{x}_{kind}"].values for x in X]); ax.plot(range(2, 5), M[2:5], color=col, lw=.7, alpha=.22); ax.plot(range(2, 5), np.nanmean(M[2:5], 1), color=col, lw=2, marker=mk, ms=6, mec="white", mew=.8, label=name)
+        for i in (0, 1, 5): ax.plot(np.full(M.shape[1], i), M[i], ".", color=col, alpha=.3, ms=4); ax.plot(i, np.nanmean(M[i]), color=col, marker=mk, ms=6, mec="white", mew=.8)
+        for i in range(6): ax.annotate(f"{100*np.nanmean(M[i]):.0f}", (i, np.nanmean(M[i])), textcoords="offset points", xytext=(0, 8 if kind == "topical" else -14) if 1 < i < 5 else (7, -3), ha="center" if 1 < i < 5 else "left", fontsize=7.5, color=INK)
+    ax.set_xticks(range(6)); ax.set_xticklabels(lab, color=INK); ax.set_ylim(0, 1); ax.set_ylabel("Accuracy"); ax.grid(axis="x", visible=False); ax.legend(loc="lower right", fontsize=7.5); f.tight_layout(); save(f, "fig6_place")
 if __name__ == "__main__":
     import sys
     for g in (sys.argv[1:] or ["audit","artefact","curves","nstar","theory","place","cost","cascade"]): globals()[g]()

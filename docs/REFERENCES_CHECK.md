@@ -5,3 +5,5 @@
 * **From the dataset repository's citation notice:** alam2021, karim2021.
 * **Seen only in other papers' reference lists or written from general knowledge; check once more before submission:** barz2020 (article number 41), pedregosa2011.
 * **google2026:** read from a stored copy of the page whose date is not known. Check the current prices before submission.
+
+Added 28 Dec 2026: `qwen2025` (Qwen3 technical report, arXiv:2505.09388): title, first authors, identifier and date checked against the arXiv abstract page.

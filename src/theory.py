@@ -16,6 +16,10 @@ for k in L.model.unique():
     j = N[N.llm == k].merge(P, on=["cell","method"]); ok = (j["nstar"] > j["first"]) & np.isfinite(j["nstar"]) & np.isfinite(j[f"nstar_{k}"])
     if ok.sum() > 4: OUT.setdefault("iso_vs_powerlaw", {})[k] = dict(abs_log2_median=float(np.median(abs(np.log2(j["nstar"][ok]/j[f"nstar_{k}"][ok])))), n=int(ok.sum()))
 j = N[N.llm == "gemma"].merge(P, on=["cell","method"]); ok = (j["nstar"] > j["first"]) & np.isfinite(j["nstar"]) & np.isfinite(j["nstar_gemma"]); OUT["iso_vs_powerlaw_abs_log2_median"] = float(np.median(abs(np.log2(j["nstar"][ok]/j["nstar_gemma"][ok])))); OUT["iso_vs_powerlaw_n"] = int(ok.sum())
+# swapping the opponent: how much n* moves from Gemma to Qwen, predicted by eq. (2) from the fitted curve and the two scores, against the shape-free estimate
+if "qwen" in set(N.llm):
+    z = N[N.llm == "gemma"].merge(N[N.llm == "qwen"], on=["cell","method"], suffixes=("","_q")).merge(P, on=["cell","method"]); z = z[(z["nstar"] > z["first"]) & (z["nstar_q"] > z["first"]) & np.isfinite(z[["nstar","nstar_q","nstar_gemma","nstar_qwen"]]).all(axis=1)] if "nstar_qwen" in z else z[:0]
+    if len(z) > 4: ob, pr = np.log2(z["nstar_q"]/z["nstar"]), np.log2(z["nstar_qwen"]/z["nstar_gemma"]); OUT["swap"] = dict(n=len(z), corr=float(np.corrcoef(ob, pr)[0,1]), abs_err_median=float(np.median(abs(ob-pr))), observed_median=float(ob.median())); pd.DataFrame(dict(cell=z.cell, method=z.method, observed=ob, predicted=pr)).to_csv(T/"swap.csv", index=False)
 # delta method: sd(log2 n*) ~ sd(F_small(n*) - F_llm) / slope of the curve in log2 n at n*, against the bootstrap interval
 W = weights(TEST_N); DM = []
 for _, r in N[(N.llm == "gemma") & N.method.isin(["lr","e5","ft"])].iterrows():
@@ -46,10 +50,11 @@ for y in ("text_ratio","prompt_ratio"):
 # cascade identity: gain in accuracy = share routed x (LLM accuracy - small-model accuracy) on the routed items
 G = []
 for cell in CELLS:
-    d = llm(cell, "gemma3-4b"); y = y_of(cell)
+  for k_ in [k for k in L.model.unique() if k != "llama"]:
+    d = llm(cell, LOCAL[k_][0] if k_ in LOCAL else k_); y = y_of(cell)
     if d is None: continue
     for m in ("ft","lr"):
         D = small(cell, m)
         if 256 not in D: continue
-        for s, p in enumerate(D[256]): i = np.argsort(p.max(1), kind="stable")[:80]; k = p.argmax(1); G.append(dict(cell=cell, method=m, seed=s, small_routed=(k[i] == y[i]).mean(), llm_routed=(d.pred.values[i] == y[i]).mean(), gain=.2*((d.pred.values[i] == y[i]).mean()-(k[i] == y[i]).mean())))
+        for s, p in enumerate(D[256]): i = np.argsort(p.max(1), kind="stable")[:80]; k = p.argmax(1); G.append(dict(cell=cell, llm=k_, method=m, seed=s, small_routed=(k[i] == y[i]).mean(), llm_routed=(d.pred.values[i] == y[i]).mean(), gain=.2*((d.pred.values[i] == y[i]).mean()-(k[i] == y[i]).mean())))
 pd.DataFrame(G).to_csv(T/"cascade_routed.csv", index=False); json.dump(OUT, open(RESULTS/"theory.json","w"), indent=1); print(json.dumps(OUT, indent=1)); print(pd.DataFrame(res).round(3).T)
