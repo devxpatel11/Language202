@@ -47,6 +47,7 @@ def test_stop_resume_and_no_key_on_disk(server, prov):
         m = json.loads((d/"meta.json").read_text()); assert m["model_reported"] == ["fake-001"] and m["settings"] == ({"temperature": True, "reasoning": "low"} if prov == "gemini" else {"temperature": False, "reasoning": "disabled"})
         assert KEY not in r.stdout+r.stderr+r2.stdout+r2.stderr and not any(KEY in f.read_text() for f in d.iterdir())
     finally: clean(tag)
+@pytest.mark.skipif(not (ROOT/"data/splits/hi-news.test.csv").exists(), reason="corpus not downloaded")
 def test_wrong_key_stops_at_once(server):
     try: r = go(server, "gemini", "zz-bad", "wrong"); assert r.returncode and "HTTP 401" in r.stderr and Fake.n == 1
     finally: clean("zz-bad")
