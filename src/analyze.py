@@ -3,11 +3,11 @@ import warnings, sys
 from scipy import stats as st
 from stats import *
 warnings.filterwarnings("ignore"); T = RESULTS/"tables"; T.mkdir(exist_ok=True); OUT = {}
-METH = {"lr":"TF-IDF + LR","cnb":"TF-IDF + NB","e5":"e5-small + LR","ft":"IndicBERT v2"}; LLMS = {"gemma":"gemma3-4b","llama":"llama3.2-3b"}
+METH = {"lr":"TF-IDF + LR","cnb":"TF-IDF + NB","e5":"e5-small + LR","ft":"IndicBERT v2"}; LLMS = {k: v[0] for k, v in LOCAL.items()} | {t: t for t in hosted()}
 W = weights(TEST_N); rs = np.random.default_rng(SEED+1); BOOT = {}
-def meanseed(F):
+def meanseed(F, g=rs):
     """Average over seeds; seeds are resampled with replacement in every bootstrap row except the observed one."""
-    return (F*seed_weights(F.shape[1], len(F), rs)).sum(1)
+    return (F*seed_weights(F.shape[1], len(F), g)).sum(1)
 ci = lambda v: tuple(np.quantile(v[1:], [.025, .975]))
 curve, llmrows, nstar, H1, H5, cal, acc100 = [], [], [], [], [], [], []
 for cell, c in CELLS.items():
@@ -15,9 +15,9 @@ for cell, c in CELLS.items():
     for k, tag in LLMS.items():
         d = llm(cell, tag)
         if d is None: continue
-        L[k] = f1w(y, d.pred.values, K, W)[:, 0]; a = accw(y, d.pred.values, W)[:, 0]; lo, hi = ci(L[k]); top = d.pred.value_counts(normalize=True)
+        L[k] = f1w(y, d.pred.values, K, W)[:, 0]; a = accw(y, d.pred.values, W)[:, 0]; lo, hi = ci(L[k]); top = d.pred[d.pred >= 0].value_counts(normalize=True)
         llmrows.append(dict(cell=cell, model=k, f1=L[k][0], lo=lo, hi=hi, acc=a[0], fmt=d.format_ok.mean(), tokens=d.tokens.mean(), modal_share=top.iloc[0], modal=list(c["labels"].values())[top.index[0]], chance=1/K))
-    if L: L["best"] = np.max([L[k] for k in L], 0)
+    if L: L["best"] = np.max([L[k] for k in L if k in LOCAL], 0)
     P = {m: small(cell, m) for m in METH}; CV = {}
     for m, D in P.items():
         for n, p in D.items():
@@ -34,13 +34,14 @@ for cell, c in CELLS.items():
             nstar.append(dict(cell=cell, lang=ISO[c["lang"]], task=c["task"], method=m, llm=k, nstar=x[0], lo=q[0], med=q[1], hi=q[2], first=ns[0], last=ns[-1], F_llm=L[k][0]))
     if L:   # H1: best small recipe with at most 512 labels vs best zero-shot local LLM; the choice of recipe is redone in every resample
         s = np.max([v for (m, n), v in CV.items() if n <= 512 and m != "cnb"], 0); d = s-L["best"]; H1.append(dict(cell=cell, small=s[0], llm=L["best"][0], diff=d[0], lo=ci(d)[0], hi=ci(d)[1], p_noninf=(1+(d[1:] <= -MARGIN).sum())/B, p_sup=(1+(d[1:] <= 0).sum())/B))
-        for m, n in [("ft", 256), ("e5", 256), ("lr", 256)]:   # H5: cascade
-            if (m, n) not in CV or "gemma" not in L: continue
-            g = llm(cell, LLMS["gemma"]).pred.values
-            for share in (.1, .2, .3, .5):
-                q = P[m][n].argmax(2).copy(); conf = P[m][n].max(2); k = int(round(share*TEST_N))
-                for s in range(len(q)): i = np.argsort(conf[s], kind="stable")[:k]; q[s, i] = g[i]
-                v = meanseed(f1w(y, q, K, W)); d = v-np.maximum(CV[m, n], L["gemma"]); H5.append(dict(cell=cell, method=m, share=share, cascade=v[0], small=CV[m, n][0], llm=L["gemma"][0], diff=d[0], lo=ci(d)[0], hi=ci(d)[1]))
+        for r_, gen in [("gemma", rs)]+[(k, np.random.default_rng(SEED+10)) for k in LLMS if k not in ("gemma", "llama")]:   # H5: cascade, with each LLM as the second stage
+            for m, n in [("ft", 256), ("e5", 256), ("lr", 256)]:
+                if (m, n) not in CV or r_ not in L: continue
+                g = llm(cell, LLMS[r_]).pred.values
+                for share in (.1, .2, .3, .5):
+                    q = P[m][n].argmax(2).copy(); conf = P[m][n].max(2); k = int(round(share*TEST_N))
+                    for s in range(len(q)): i = np.argsort(conf[s], kind="stable")[:k]; q[s, i] = g[i]
+                    v = meanseed(f1w(y, q, K, W), gen); d = v-np.maximum(CV[m, n], L[r_]); H5.append(dict(cell=cell, llm_name=r_, method=m, share=share, cascade=v[0], small=CV[m, n][0], llm=L[r_][0], diff=d[0], lo=ci(d)[0], hi=ci(d)[1]))
     # frontier labels: first 100 items, every method scored on the same 100
     W1 = weights(100, seed=SEED+2); fr = FR(cell); y1 = y[:100]; F, Ac = f1w(y1, fr, K, W1)[:, 0], accw(y1, fr, W1)[:, 0]; r = dict(cell=cell, fr_acc=Ac[0], fr_acc_lo=ci(Ac)[0], fr_acc_hi=ci(Ac)[1], fr_f1=F[0], fr_lo=ci(F)[0], fr_hi=ci(F)[1])
     for k, tag in LLMS.items():

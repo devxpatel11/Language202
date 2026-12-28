@@ -35,3 +35,12 @@ for k, (l, noun, what, m) in SUBJ.items():
     CELLS[k] = dict(lang=l, noun=noun, what=what, labels=m, task="subjective")
 # Joshi et al. (2020) resource class, 0-5
 JOSHI = {"English":5,"Hindi":4,"Bengali":3,"Tamil":3,"Marathi":2,"Punjabi":2,"Gujarati":1,"Kannada":1,"Malayalam":1,"Odia":1,"Telugu":1}
+# Zero-shot models: short name -> (file tag, name in tables). LOCAL models enter H1 and the "best local LLM"; HOSTED ones are found in results/raw/api.
+LOCAL = {"gemma":("gemma3-4b","Gemma 3 4B"), "qwen":("qwen3-8b","Qwen3 8B"), "llama":("llama3.2-3b","Llama 3.2 3B")}
+def hosted():
+    """Hosted (or Ollama) models with all 16 cells and all 400 items done: tag -> model name reported by the service."""
+    import json; out = {}
+    for f in sorted((RESULTS/"raw/api").glob("*/meta.json")):
+        m = json.loads(f.read_text(encoding="utf8")); t = f.parent.name
+        if m["n"] == TEST_N and all((RESULTS/f"raw/llm_{t}_name_test_{c}.csv").exists() for c in CELLS): out[t] = "/".join(m["model_reported"])
+    return out

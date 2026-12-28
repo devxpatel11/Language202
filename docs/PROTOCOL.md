@@ -14,3 +14,10 @@ This is a dated internal protocol, not an external pre-registration. When it was
 
 * A simulation with a known true answer (`src/simulate.py`) showed that four fine-tuning budgets biased n* upwards and that resampling all of three training draws gave intervals that were too narrow. Budgets 32 (all cells) and 128 (four subjective cells) were added, and the bootstrap now redraws S-1 of S training draws. Both changes were made because of the simulation, not because of their effect on the results; the median n* of the encoder against Gemma was 36 before and 34 after.
 * MuRIL was run on six cells as a check, with two draws because one run collapsed.
+
+## Second set of changes (28 Dec 2026, 16:22 IST, written before any test score of the new models was seen)
+
+* A second capable open model, Qwen3 8B (Ollama library `qwen3:8b`, 4-bit), is added on all 16 cells and all 400 test items, with the same prompt, greedy decoding and grammar as Gemma 3 4B and with its reasoning switched off by an empty reasoning block. On 40 held-out pool items in each of three cells it gave valid names every time (accuracy 0.60 hi-news, 0.60 ta-news, 0.73 bn-hate). It will be reported whatever the test scores are.
+* Gemma 3 4B stays the main zero-shot reference. n* is reported against each model separately and against the better of the open models in each cell.
+* Hosted models are run with `src/run_api.py`: same prompt, one item per request, temperature 0 where the service accepts it, the least hidden reasoning it accepts, no grammar. A reply that names no category, or more than one, counts as wrong. Any hosted model that is run on all 16 cells is reported.
+* The 100-item labels made in an interactive session stay in the paper only as a secondary arm once a repeatable hosted run on all 400 items exists.
