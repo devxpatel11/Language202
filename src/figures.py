@@ -70,7 +70,7 @@ def theory():
     C, N, L, P, D = R("curves"), R("nstar"), R("llm"), R("powerlaw"), R("delta"); f, A = plt.subplots(1, 3, figsize=(7.4, 2.75)); ax = A[0]
     for c, col in (("hi-news", "#6aabf1"), ("bn-sent", "#0f4a96")):
         q = C[(C.cell == c) & (C.method == "lr") & C.n.isin(BUDGETS)].sort_values("n"); p = P[(P.cell == c) & (P.method == "lr")].iloc[0]; x = np.logspace(4, 13, 100, base=2); g = L[(L.cell == c) & (L.model == "gemma")].f1.iloc[0]; n0 = N[(N.cell == c) & (N.method == "lr") & (N.llm == "gemma")].nstar.iloc[0]
-        ax.plot(x, p.a-p.b*x**-p.c, color=col, lw=1.5); ax.plot(q.n, q.f1, "o", ms=3.6, color=col, mec="white", mew=.4); ax.plot([14, n0], [g, g], color=col, lw=.9, ls=(0, (4, 2))); ax.plot([n0, n0], [0, g], color=col, lw=.9, ls=(0, (4, 2))); ax.text(15, g+.015, "Gemma, "+SHORT[c], fontsize=6.3)
+        ax.plot(x, p.a-p.b*x**-p.c, color=col, lw=1.5); ax.plot(q.n, q.f1, "o", ms=3.6, color=col, mec="white", mew=.4); ax.plot([14, n0], [g, g], color=col, lw=.9, ls=(0, (4, 2))); ax.plot([n0, n0], [0, g], color=col, lw=.9, ls=(0, (4, 2))); ax.text(*((15, g+.02) if c == "bn-sent" else (n0*1.25, g-.075)), "Gemma,"+(" " if c == "bn-sent" else chr(10))+SHORT[c], fontsize=6.3, va="bottom" if c == "bn-sent" else "center")
     xb(ax, (16, 256, 4096)); ax.set_ylim(0, 1.03); ax.set_xlabel("Labelled items"); ax.set_ylabel("Macro-F1"); ax.set_title("(a) TF-IDF fits and n*", fontsize=8, loc="left"); ax = A[1]
     for m, (col, mk, lab) in MS.items():
         q = P[(P.method == m) & np.isfinite(P.dlogn_dF_gemma)]
