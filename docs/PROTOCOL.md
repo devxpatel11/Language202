@@ -40,3 +40,9 @@ This is a dated internal protocol, not an external pre-registration. When it was
 * TF-IDF settings had been fixed without tuning. A check on development items and a rerun with C = 100 are reported (`src/run_classical.py --tune`, `src/baseline_check.py`). The settings used in the main tables were not changed.
 * One Marathi news class has a single test item. n* was recomputed without it (`src/small_class.py`).
 * A page for human labels on the first 100 items of each task was added (`human/`). No human labels have been collected yet.
+
+## Two more checks, written on 31 Dec 2026 before they were run
+
+* **SetFit** (`src/run_setfit.py`): contrastive fine-tuning of the same sentence encoder as the frozen recipe, on six cells (bn-hate, en-news, hi-news, mr-hate, or-news, ta-news), 16 and 64 labels, up to three draws, the same draws as the other recipes. Published default settings, no tuning. Word embeddings are frozen to make the run possible on two processor cores. It is reported whatever it scores.
+* **Label errors** (`src/label_noise.py`): how far n* moves (a) if 5, 10 or 20% of the test labels are replaced by a random other class, and (b) if 10, 25 or 50% of the items on which Gemma and Qwen give the same answer against the gold label are assumed to be errors in the gold label and corrected to that answer. (b) is deliberately favourable to the LLMs. n* is computed on macro-F1 with the margin of 0.01 as everywhere else.
+* No labels made by an AI system will be described as human labels.
