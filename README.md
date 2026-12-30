@@ -23,6 +23,8 @@ The study asks how many labelled examples a small model needs before it matches 
 | `results/raw/` | Saved predictions for every run, so all statistics can be recomputed without retraining |
 | `results/tables/` | Tables behind the paper |
 | `docs/PROTOCOL.md` | Dated analysis protocol |
+| `docs/REPRODUCE.md` | Which command makes which table and figure |
+| `human/` | Offline page for human labels on the first 100 items of a task, and its analysis |
 | `tests/` | Unit tests, including a check that no test text occurs in its training pool |
 
 ## Recompute the statistics (minutes)

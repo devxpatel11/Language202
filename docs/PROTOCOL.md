@@ -34,3 +34,9 @@ This is a dated internal protocol, not an external pre-registration. When it was
 
 * No budget is available for a paid model. The repeatable hosted run will use Gemma 4 31B (`gemma-4-31b-it`), an open-weight model, on Google AI Studio's free tier: all 16 cells, 400 items, same prompt, temperature 0, lowest reasoning level. It will be reported whatever it scores.
 * The 100-item Claude labels stay in the paper as a secondary arm with their stated limits.
+
+## Checks added on 31 Dec 2026, after all results above were known
+
+* TF-IDF settings had been fixed without tuning. A check on development items and a rerun with C = 100 are reported (`src/run_classical.py --tune`, `src/baseline_check.py`). The settings used in the main tables were not changed.
+* One Marathi news class has a single test item. n* was recomputed without it (`src/small_class.py`).
+* A page for human labels on the first 100 items of each task was added (`human/`). No human labels have been collected yet.

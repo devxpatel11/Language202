@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Label tool</title>
+<style>
+:root{--bg:#f6f7f8;--card:#fff;--ink:#1b1f23;--sub:#5b636b;--line:#d5dade;--acc:#1f5fbf;--accbg:#e8f0fc}
+@media (prefers-color-scheme:dark){:root{--bg:#15181b;--card:#1e2226;--ink:#eceff1;--sub:#a3abb2;--line:#363c42;--acc:#8ab4f8;--accbg:#22324a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,"Nirmala UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}h1{font-size:22px;margin:0 0 12px}p{margin:0 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin-bottom:16px}
+#text{font-size:24px;line-height:1.6;min-height:120px;overflow-wrap:anywhere}
+label{display:block;margin:12px 0 4px;font-weight:600}input[type=text],select{width:100%;padding:10px;font:inherit;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+button{font:inherit;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px 12px;cursor:pointer;min-height:44px}
+button:hover{border-color:var(--acc)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.main{background:var(--acc);color:var(--card);border-color:var(--acc);font-weight:600}
+#cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px;margin-top:16px}#cats button{text-align:left}#cats b{color:var(--acc);display:inline-block;min-width:22px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}.sub{color:var(--sub);font-size:14px}
+progress{width:100%;height:8px;accent-color:var(--acc)}.tick{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-weight:400}.tick input{width:20px;height:20px;margin-top:2px}
+[hidden]{display:none!important}ul{margin:0 0 12px;padding-left:20px}
+</style></head><body><main>
+<section id="start"><h1>Label tool</h1><div class="card">
+<p>You will see 100 short texts, one at a time. Choose the category that fits best.</p>
+<ul><li>Use only the text. Do not search the web, and do not ask an AI or the other person.</li><li>Only label a language you read well.</li><li>If a second category fits just as well, tick the box, then choose the better one.</li><li>Some tasks contain abusive language. Leave those out if you prefer.</li></ul>
+<label for="who">Your initials (not your full name)</label><input type="text" id="who" maxlength="6" autocomplete="off">
+<label for="cell">Task</label><select id="cell"></select><p id="msg" class="sub" role="alert" style="margin-top:12px"></p>
+<div class="row" style="margin-top:12px"><button class="main" id="go">Start or continue</button><button id="load">Load a saved file</button><input type="file" id="file" accept=".csv" hidden></div></div></section>
+<section id="work" hidden><div class="row"><span class="sub" id="where"></span><span class="sub" id="count"></span></div><progress id="bar" max="100" value="0"></progress>
+<div class="card" style="margin-top:12px"><div id="text"></div></div><div id="ask" class="sub"></div><div id="cats"></div>
+<label class="tick"><input type="checkbox" id="two"><span>Another category fits this text just as well (press space)</span></label>
+<div class="row" style="margin-top:20px"><button id="back">Back one</button><button id="pause">Pause</button><button id="save">Save file so far</button></div></section>
+<section id="done" hidden><h1>All 100 done</h1><div class="card"><p>Save the file and put it in the folder <b>human/labels</b> of the repository.</p><div class="row"><button class="main" id="save2">Save file</button><button id="again">Do another task</button></div></div></section>
+</main><script>
+const D=/*DATA*/null,$=i=>document.getElementById(i),KEY="labels-v1";let S={},cell,who,pos=0,t0=0,paused=0,active=false;
+const store={get(){try{return JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){return S}},put(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}};S=store.get();
+for(const c in D){const o=document.createElement("option");o.value=c;o.textContent=`${D[c].lang}: ${D[c].noun}, by ${D[c].what}`;$("cell").append(o)}
+const id=()=>who+"|"+cell,show=n=>["start","work","done"].forEach(x=>$(x).hidden=x!==n);
+function next(){const a=S[id()],I=D[cell].items;while(pos<I.length&&a[I[pos][0]])pos++;draw()}
+function draw(){const c=D[cell],a=S[id()],n=Object.keys(a).length;$("bar").value=n;$("count").textContent=n+" of 100";$("where").textContent=c.lang+", "+who;if(pos>=c.items.length){if(n>=c.items.length){show("done");active=false;return}pos=0;return next()}
+show("work");$("text").textContent=c.items[pos][1];$("ask").textContent="Category by "+c.what+":";$("two").checked=!!(a[c.items[pos][0]]||{}).two;$("cats").replaceChildren(...c.cats.map((g,k)=>{const b=document.createElement("button"),s=document.createElement("b");s.textContent="1234567890qw"[k]||"";b.append(s," "+g);b.onclick=()=>pick(k);return b}));t0=performance.now();active=true}
+function pick(k){if(!active)return;const it=D[cell].items[pos];S[id()][it[0]]={k,two:$("two").checked?1:0,s:Math.round((performance.now()-t0)/100)/10,n:pos};store.put();pos++;next()}
+function csv(){let r=["who,cell,i,choice,two,seconds,order"];for(const k in S){const[w,c]=k.split("|");for(const i in S[k]){const a=S[k][i];if(w===who&&c===cell)r.push([w,c,i,a.k,a.two,a.s,a.n].join(","))}}
+const b=new Blob([r.join("\n")+"\n"],{type:"text/csv"}),l=document.createElement("a");l.href=URL.createObjectURL(b);l.download=`${cell}_${who}.csv`;l.click();setTimeout(()=>URL.revokeObjectURL(l.href),2000)}
+$("go").onclick=()=>{who=$("who").value.trim().toUpperCase().replace(/[^A-Z0-9]/g,"");cell=$("cell").value;if(!who){$("msg").textContent="Type your initials first.";$("who").focus();return}S[id()]=S[id()]||{};pos=0;next()};
+$("back").onclick=()=>{if(pos>0){pos--;draw()}};$("pause").onclick=()=>{active=false;show("start");$("msg").textContent="Paused. Your answers are kept in this browser."};$("save").onclick=$("save2").onclick=csv;$("again").onclick=()=>show("start");
+$("load").onclick=()=>$("file").click();$("file").onchange=async e=>{const f=e.target.files[0];if(!f)return;let n=0;for(const l of(await f.text()).split(/\r?\n/).slice(1)){const[w,c,i,k,two,s,o]=l.split(",");if(!D[c]||i===undefined)continue;(S[w+"|"+c]=S[w+"|"+c]||{})[i]={k:+k,two:+two,s:+s,n:+o};n++;$("who").value=w;$("cell").value=c}store.put();$("msg").textContent=n+" answers loaded.";e.target.value=""};
+addEventListener("keydown",e=>{if($("work").hidden||e.ctrlKey||e.metaKey||e.altKey)return;const k="1234567890qw".indexOf(e.key.toLowerCase());if(e.key===" "){e.preventDefault();$("two").checked=!$("two").checked}else if(k>=0&&k<D[cell].cats.length&&e.key.length===1)pick(k)});
+</script></body></html>

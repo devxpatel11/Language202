@@ -23,6 +23,13 @@ def one(cell, seed, n):
         out[name] = P
     return (cell, seed, n, out, time.time() - t)
 if __name__ == "__main__":
+    if "--tune" in sys.argv:      # check of C and alpha on the last 400 pool items (never test items); results/tables/tune_classical.csv
+        from sklearn.metrics import f1_score
+        def dev(cell, n, k):
+            d = pd.read_csv(DATA/f"splits/{cell}.pool.csv.gz"); D, H = d.iloc[:-400], d.iloc[-400:]; tr = D.iloc[np.random.default_rng(k).permutation(len(D))[:n]]; v = feats(); X, T = v.fit_transform(tr.text), v.transform(H.text)
+            return [dict(cell=cell, n=n, draw=k, model=m, value=c, f1=f1_score(H.y, M.fit(X, tr.y).predict(T), average="macro")) for m, c, M in [("lr C", c, LogisticRegression(C=c, max_iter=300)) for c in (.1, 1, 10, 100)]+[("cnb alpha", a, ComplementNB(alpha=a)) for a in (.03, .1, .3, 1)]]
+        R = pd.DataFrame(sum(Parallel(n_jobs=2)(delayed(dev)(c, n, k) for c in ("hi-news", "ta-news", "mr-hate", "bn-sent") for n in (64, 512) for k in range(4)), []))
+        R.to_csv(RESULTS/"tables/tune_classical.csv", index=False); print(R.groupby(["model", "n", "value"]).f1.mean().unstack().round(3)); sys.exit()
     for cell in CELLS:
         f = RESULTS/f"raw/classical_{cell}.npz"
         if f.exists(): continue
