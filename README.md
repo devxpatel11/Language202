@@ -2,6 +2,8 @@
 
 Code and results for *How many labels is a zero-shot LLM worth? Break-even points for text classification in ten Indian languages* (Dev Patel).
 
+[![tests](https://github.com/devxpatel11/Language202/actions/workflows/tests.yml/badge.svg)](https://github.com/devxpatel11/Language202/actions/workflows/tests.yml)
+
 The study asks how many labelled examples a small model needs before it matches a zero-shot large language model, for 16 classification problems in 11 languages. It runs on two CPU cores with 8 GB of memory. No GPU is needed, and no paid API for anything in the main results.
 
 ## What is here

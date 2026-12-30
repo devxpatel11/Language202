@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Patel
     given-names: Dev
-repository-code: "https://github.com/devxpatel11/indic-label-breakeven"
+repository-code: "https://github.com/devxpatel11/Language202"
 license: PolyForm-Noncommercial-1.0.0
 version: "1.0.0"
 date-released: "2026-12-30"
