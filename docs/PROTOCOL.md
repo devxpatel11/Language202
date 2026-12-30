@@ -46,3 +46,10 @@ This is a dated internal protocol, not an external pre-registration. When it was
 * **SetFit** (`src/run_setfit.py`): contrastive fine-tuning of the same sentence encoder as the frozen recipe, on six cells (bn-hate, en-news, hi-news, mr-hate, or-news, ta-news), 16 and 64 labels, up to three draws, the same draws as the other recipes. Published default settings, no tuning. Word embeddings are frozen to make the run possible on two processor cores. It is reported whatever it scores.
 * **Label errors** (`src/label_noise.py`): how far n* moves (a) if 5, 10 or 20% of the test labels are replaced by a random other class, and (b) if 10, 25 or 50% of the items on which Gemma and Qwen give the same answer against the gold label are assumed to be errors in the gold label and corrected to that answer. (b) is deliberately favourable to the LLMs. n* is computed on macro-F1 with the margin of 0.01 as everywhere else.
 * No labels made by an AI system will be described as human labels.
+
+## Blind review of disputed labels by an AI system (written 31 Dec 2026, before any item was read)
+
+* Items: 20 per cell (320 in all), drawn at random from the test items on which Gemma and Qwen give the same answer against the gold label.
+* The reviewer is Claude Opus 5.6 in an interactive session, the system that also made the frontier labels. **These are not human labels** and will never be described as such. One pass, no changes after scoring.
+* For each item it sees the text and two category names, the gold label and the LLMs' shared answer, in random order and without being told which is which. It answers 1 (only the first fits), 2 (only the second fits), B (both are defensible) or N (neither fits).
+* Reported: the share of each answer after unblinding, with 95% bootstrap intervals over items within cells. Known bias: a language model may side with other language models, so the share in favour of the LLMs is read as an upper estimate of gold errors. It is used only to judge which of the label-error scenarios in `src/label_noise.py` is plausible.

@@ -4,3 +4,4 @@ __pycache__/
 .pytest_cache/
 *.pyc
 human/label_tool.html
+review/
