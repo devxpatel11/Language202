@@ -8,7 +8,7 @@ def nstar(y, P, ns, FL, K): F = np.array([[f1w(y, P[n], K, W1)[0].mean() for n i
 if __name__ == "__main__":
     for cell in CELLS:
         y0 = y_of(cell); K = len(CELLS[cell]["labels"]); L = {k: llm(cell, LOCAL[k][0]).pred.values for k in ("gemma", "qwen")}
-        dis = np.flatnonzero((L["gemma"] == L["qwen"]) & (L["gemma"] != y0)); S = {m: {n: p.argmax(2) for n, p in small(cell, m).items()} for m in ("lr", "e5", "ft")}; g = np.random.default_rng(SEED)
+        dis = np.flatnonzero((L["gemma"] == L["qwen"]) & (L["gemma"] != y0)); S = {m: {n: p.argmax(2) for n, p in small(cell, m).items() if n in BUDGETS} for m in ("lr", "e5", "ft")}; g = np.random.default_rng(SEED)
         for kind, rates in (("none", [0]), ("random", [.05, .1, .2]), ("towards", [.1, .25, .5])):
             for r in rates:
                 Y = []
