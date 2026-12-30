@@ -2,7 +2,7 @@
 
 Same prompt as the local runs (run_llm.py, mode "name"), one item per request, no examples. Only the Python standard library is used.
   python src/run_api.py                                        asks what to do, step by step
-  python src/run_api.py --provider gemini --model <model id>   direct use; add --dry-run to see the cost estimate without sending anything
+  python src/run_api.py --provider gemini --model gemma-4-31b-it --rpm 25   free Google AI Studio key; add --dry-run to see the cost estimate without sending anything
   python src/run_api.py --provider ollama --model gemma3:12b   no key, no cost, runs on this computer
 
 The key is typed at a hidden prompt (or read from GEMINI_API_KEY / ANTHROPIC_API_KEY / OPENAI_API_KEY). It is never printed or saved.
@@ -37,7 +37,7 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *a, **k): return None      # a redirect could carry the key to another address
 OPEN = urllib.request.build_opener(NoRedirect)
 def post(url, body, head, timeout):
-    q = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json", **head})
+    q = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json", "User-Agent": "indic-label-breakeven/1.0", **head})
     with OPEN.open(q, timeout=timeout) as r: return json.loads(r.read())
 def call(a, key, prompt, opt):
     """One request. Returns reply text, input tokens, output tokens (with reasoning), and the model version the service reports."""
@@ -134,10 +134,16 @@ def ask(q, ok, default=None):
         r = input(q).strip() or (default or "")
         if ok(r): return r
 def wizard(a):
-    print("Which model should label the test items?\n  1  Gemini (needs your Google AI Studio key)\n  2  Claude (needs your Anthropic key)\n  3  Another service with an OpenAI-style address (needs its key)\n  4  Ollama on this computer (free, no key, slower)")
-    a.provider = {"1": "gemini", "2": "anthropic", "3": "openai", "4": "ollama"}[ask("Type 1, 2, 3 or 4: ", lambda r: r in list("1234"))]
-    if a.provider == "openai": a.base = ask("Address of the service, for example https://api.openai.com/v1: ", lambda r: r.startswith("https://"))
-    sug = {"gemini": "gemini-3.6-flash", "anthropic": "claude-opus-5-6", "openai": "", "ollama": "gemma3:12b"}[a.provider]
+    print("Which model should label the test items?\n  1  Gemma 4 31B through Google (free: needs a Google AI Studio key, no payment card)\n  2  Ollama on this computer (free, no key, slow)\n"
+          "  3  Another Gemini model (needs a Google AI Studio key; may cost money)\n  4  Claude (needs an Anthropic key; costs money)\n  5  Another service with an OpenAI-style address (needs its key; may cost money)")
+    k = ask("Type 1, 2, 3, 4 or 5: ", lambda r: r in list("12345"))
+    a.provider = {"1": "gemini", "2": "ollama", "3": "gemini", "4": "anthropic", "5": "openai"}[k]
+    if k == "1":
+        a.model, a.rpm = "gemma-4-31b-it", a.rpm or 25
+        print("\nTo be sure nothing can be charged, make the key in a Google AI Studio project that has no billing set up. The run takes about four to five hours. If the daily limit is reached, start it again the next day.")
+        return
+    if k == "5": a.base = ask("Address of the service, for example https://api.openai.com/v1: ", lambda r: r.startswith("https://"))
+    sug = {"2": "gemma3:12b", "4": "claude-opus-5-6"}.get(k, "")
     a.model = ask(f"Model name{f' (Enter = {sug})' if sug else ''}: ", bool, sug)
 def main():
     p = argparse.ArgumentParser(); A = p.add_argument
@@ -155,6 +161,7 @@ def main():
     tin = chars/2.6                                     # rough and on the high side: local tokenizers gave about 110 to 200 tokens per prompt
     print(f"\n{a.provider} / {a.model}: {left} requests left, about {tin/1e6:.2f} million input tokens.")
     if a.provider == "ollama": print("Runs on this computer. No cost.")
+    elif a.model.startswith("gemma-") and a.provider == "gemini": print("Free on a Google AI Studio project without billing.")
     elif a.model in PRICE: i, o = PRICE[a.model]; usd = tin/1e6*i+left*10/1e6*o; print(f"Rough cost at the list price in this file (${i} in, ${o} out per million tokens): ${usd:.2f}, about Rs {usd*INR:.0f}.")
     else: print("No price stored for this model. Multiply the token count by the input price on the provider's page before you go on.")
     if a.dry_run: return

@@ -29,3 +29,8 @@ This is a dated internal protocol, not an external pre-registration. When it was
 * H2 is tested against both capable models with permutation p values and a Holm correction over the six tests (`src/resources.py`). One uncorrected p value is 0.02 (encoder against Qwen); corrected it is 0.14.
 * Routing results for the frozen-embedding recipe, computed before but not reported, are now in the paper because they differ from the encoder's.
 * No hosted model has been run yet.
+
+## Planned next run (written 30 Dec 2026, before the run)
+
+* No budget is available for a paid model. The repeatable hosted run will use Gemma 4 31B (`gemma-4-31b-it`), an open-weight model, on Google AI Studio's free tier: all 16 cells, 400 items, same prompt, temperature 0, lowest reasoning level. It will be reported whatever it scores.
+* The 100-item Claude labels stay in the paper as a secondary arm with their stated limits.

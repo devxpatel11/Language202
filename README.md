@@ -45,7 +45,7 @@ Finished cells are skipped, so an interrupted run can be restarted.
 
 ```bash
 python src/run_api.py                                             # asks step by step (on Windows: double-click RUN_LLM_LABELS.bat)
-python src/run_api.py --provider gemini --model <id> --dry-run    # number of requests and tokens, nothing is sent
+python src/run_api.py --provider gemini --model gemma-4-31b-it --dry-run    # number of requests and tokens, nothing is sent
 python src/run_api.py --provider ollama --model gemma3:12b        # free, on your own computer
 bash scripts/tables.sh                                            # the new model appears in every table once all 16 cells are done
 ```
@@ -62,7 +62,7 @@ python src/cost.py calc n=128 llm=0.05 w=250 r=2 t=15
 
 ## Data and licences
 
-Corpus texts are **not** included. The L3Cube corpora are CC BY-NC-SA 4.0; the Bengali corpora have their own terms, listed in `docs/DATA.md`. Some of the source texts are abusive. The code is under the MIT licence.
+Corpus texts are **not** included. The L3Cube corpora are CC BY-NC-SA 4.0; the Bengali corpora have their own terms, listed in `docs/DATA.md`. Some of the source texts are abusive. The code and saved results are public under the PolyForm Noncommercial License 1.0.0 (see `LICENSE`): free for research, teaching and other noncommercial use with the copyright notice kept; commercial use needs written permission. `CONTRIBUTING.md` has the rules for changes and `CITATION.cff` the citation.
 
 ## How this was made
 
