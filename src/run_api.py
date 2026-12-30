@@ -67,9 +67,17 @@ SAID = [0]
 def say(msg):
     """Tell the person why nothing seems to happen, at most every 10 seconds."""
     if time.time()-SAID[0] > 10: SAID[0] = time.time(); print("\n  "+msg, flush=True)
-def steady(a, key, prompt, opt, tries=8):
+PATIENCE = 3*3600   # seconds to keep trying one item while the service is busy or the connection is down
+def stay_awake():
+    """Windows only: ask the computer not to go to sleep by itself while this program runs. It ends with the program."""
+    if os.name == "nt":
+        try: import ctypes; ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)
+        except Exception: pass
+def steady(a, key, prompt, opt, patience=None):
     """Retry when the service is busy; stop at once when the key, the model name or the request is refused."""
-    for t in range(tries):
+    t, start = -1, time.time()
+    while t < 0 or time.time()-start < (PATIENCE if patience is None else patience):
+        t += 1
         try: return call(a, key, prompt, opt)
         except urllib.error.HTTPError as e:
             msg = e.read().decode("utf8", "replace")[:600]
@@ -80,7 +88,7 @@ def steady(a, key, prompt, opt, tries=8):
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             if a.provider == "ollama" and t == 0 and "refused" in str(e).lower(): raise Refused("Ollama is not running on this computer. Open the Ollama app and start again.")
             wait = 0; say(f"No answer from the service ({type(e).__name__}). Trying again.")
-        time.sleep(max(wait, min(60, 2**t)))
+        time.sleep(max(wait, min(60, 2**min(t, 6))))
     raise Refused("The service kept failing. Start the same command again later; finished items are kept.")
 def settle(a, key):
     """Find the settings this model accepts: temperature 0 and as little hidden reasoning as it allows. The outcome is written to meta.json."""
@@ -101,6 +109,7 @@ def items(cell, n):
     with open(f, encoding="utf8", newline="") as h: d = list(csv.DictReader(h))
     return [(i, r["text"], int(r["y"])) for i, r in enumerate(d[:n])]
 def run(a, key):
+    stay_awake()
     d = RESULTS/f"raw/api/{a.tag}"; d.mkdir(parents=True, exist_ok=True); mf = d/"meta.json"
     print("Sending one test request (this can take a minute) ...", flush=True); full, a.timeout = a.timeout, 60 if a.provider != "ollama" else a.timeout; opt, probe = settle(a, key); a.timeout = full; now = lambda: datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     conf = {"provider": a.provider, "model_requested": a.model, "settings": opt, "prompt": "run_llm.py mode name", "n": a.n}
@@ -158,7 +167,7 @@ def main():
     if not a.provider: wizard(a)
     if not a.model: p.error("--model is needed")
     a.base = (a.base or HOST[a.provider]).rstrip("/"); a.cells = a.cells.split(","); a.tag = a.tag or re.sub(r"[^a-z0-9.]+", "-", a.model.lower()).strip("-")
-    a.timeout = a.timeout or (600 if a.provider == "ollama" else 120); a.workers = a.workers or (1 if a.provider == "ollama" else 4)
+    a.timeout = a.timeout or (600 if a.provider == "ollama" else 120); a.workers = a.workers or (1 if a.provider == "ollama" else 8 if a.rpm else 4)
     if a.provider != "ollama" and not a.base.startswith("https://") and not re.match(r"http://127\.0\.0\.1(:\d+)?$", a.base): raise SystemExit("The address must start with https://")
     chars = left = 0
     for c in a.cells:
