@@ -63,6 +63,10 @@ def call(a, key, prompt, opt):
     b = {"model": a.model, "stream": False, "keep_alive": "30m", "messages": [{"role": "user", "content": prompt}], "options": {"temperature": 0, "seed": 0, "num_predict": 24, "num_ctx": 2048}}
     if opt["reasoning"]: b["think"] = False
     r = post(f"{a.base}/api/chat", b, {}, a.timeout); return r["message"]["content"], r.get("prompt_eval_count", 0), r.get("eval_count", 0), r["model"]
+SAID = [0]
+def say(msg):
+    """Tell the person why nothing seems to happen, at most every 10 seconds."""
+    if time.time()-SAID[0] > 10: SAID[0] = time.time(); print("\n  "+msg, flush=True)
 def steady(a, key, prompt, opt, tries=8):
     """Retry when the service is busy; stop at once when the key, the model name or the request is refused."""
     for t in range(tries):
@@ -72,9 +76,10 @@ def steady(a, key, prompt, opt, tries=8):
             if e.code == 429 and re.search(r"per ?day|daily|insufficient_quota", msg, re.I): raise Refused("Daily or account limit reached. Start the same command again after it resets; finished items are kept.")
             if e.code not in (408, 409, 429, 500, 502, 503, 504, 529): raise Refused(f"HTTP {e.code}: {msg.replace(key, '[key]') if key else msg}")
             wait = float(e.headers.get("retry-after") or 0) if (e.headers.get("retry-after") or "0").replace(".", "").isdigit() else 0
+            m = re.search(r'"message":\s*"([^"\\]{1,160})', msg); say(f"The service answered HTTP {e.code} ({(m.group(1) if m else 'busy or rate limit').replace(key, '[key]') if key else 'busy'}). Waiting and trying again.")
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             if a.provider == "ollama" and t == 0 and "refused" in str(e).lower(): raise Refused("Ollama is not running on this computer. Open the Ollama app and start again.")
-            wait = 0
+            wait = 0; say(f"No answer from the service ({type(e).__name__}). Trying again.")
         time.sleep(max(wait, min(60, 2**t)))
     raise Refused("The service kept failing. Start the same command again later; finished items are kept.")
 def settle(a, key):
@@ -97,7 +102,7 @@ def items(cell, n):
     return [(i, r["text"], int(r["y"])) for i, r in enumerate(d[:n])]
 def run(a, key):
     d = RESULTS/f"raw/api/{a.tag}"; d.mkdir(parents=True, exist_ok=True); mf = d/"meta.json"
-    opt, probe = settle(a, key); now = lambda: datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+    print("Sending one test request (this can take a minute) ...", flush=True); full, a.timeout = a.timeout, 60 if a.provider != "ollama" else a.timeout; opt, probe = settle(a, key); a.timeout = full; now = lambda: datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     conf = {"provider": a.provider, "model_requested": a.model, "settings": opt, "prompt": "run_llm.py mode name", "n": a.n}
     old = json.loads(mf.read_text(encoding="utf8")) if mf.exists() else {**conf, "started": now(), "model_reported": []}
     if any(old[k] != conf[k] for k in conf): raise SystemExit(f"{mf} was made with other settings. Use another --tag.")
@@ -148,12 +153,12 @@ def wizard(a):
 def main():
     p = argparse.ArgumentParser(); A = p.add_argument
     A("--provider", choices=list(HOST)); A("--model"); A("--tag"); A("--base"); A("--cells", default=",".join(CELLS)); A("--n", type=int, default=TEST_N)
-    A("--rpm", type=float, default=0, help="requests per minute, 0 = no limit"); A("--workers", type=int); A("--timeout", type=float, default=600); A("--dry-run", action="store_true"); A("--yes", action="store_true", help="skip the final question (for a run you have already priced)")
+    A("--rpm", type=float, default=0, help="requests per minute, 0 = no limit"); A("--workers", type=int); A("--timeout", type=float); A("--dry-run", action="store_true"); A("--yes", action="store_true", help="skip the final question (for a run you have already priced)")
     a = p.parse_args()
     if not a.provider: wizard(a)
     if not a.model: p.error("--model is needed")
     a.base = (a.base or HOST[a.provider]).rstrip("/"); a.cells = a.cells.split(","); a.tag = a.tag or re.sub(r"[^a-z0-9.]+", "-", a.model.lower()).strip("-")
-    a.workers = a.workers or (1 if a.provider == "ollama" else 4)
+    a.timeout = a.timeout or (600 if a.provider == "ollama" else 120); a.workers = a.workers or (1 if a.provider == "ollama" else 4)
     if a.provider != "ollama" and not a.base.startswith("https://") and not re.match(r"http://127\.0\.0\.1(:\d+)?$", a.base): raise SystemExit("The address must start with https://")
     chars = left = 0
     for c in a.cells:
