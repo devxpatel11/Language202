@@ -24,6 +24,7 @@ The study asks how many labelled examples a small model needs before it matches 
 | `results/tables/` | Tables behind the paper |
 | `docs/PROTOCOL.md` | Dated analysis protocol |
 | `docs/REPRODUCE.md` | Which command makes which table and figure |
+| `src/label_noise.py`, `src/label_review.py`, `src/run_setfit.py` | Checks: wrong gold labels, a blind review of disputed labels by an AI system (not human labels), and SetFit |
 | `human/` | Offline page for human labels on the first 100 items of a task, and its analysis |
 | `tests/` | Unit tests, including a check that no test text occurs in its training pool |
 
