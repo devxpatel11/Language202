@@ -1,0 +1,400 @@
+{"i": 5, "reply": "Offensive or insulting, but not hate", "in": 99, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:32:52+00:00", "ms": 18299}
+{"i": 6, "reply": "Contains profanity or swear words", "in": 125, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:32:49+00:00", "ms": 13212}
+{"i": 7, "reply": "Not offensive", "in": 105, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:32:43+00:00", "ms": 4955}
+{"i": 0, "reply": "Not offensive", "in": 177, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:32:36+00:00", "ms": 14232}
+{"i": 10, "reply": "Offensive or insulting, but not hate", "in": 99, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:32:48+00:00", "ms": 2281}
+{"i": 15, "reply": "Hate speech against a person or group", "in": 109, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:33:12+00:00", "ms": 14260}
+{"i": 11, "reply": "Hate speech against a person or group", "in": 125, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:32:56+00:00", "ms": 8300}
+{"i": 4, "reply": "Contains profanity or swear words", "in": 129, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:33:01+00:00", "ms": 30082}
+{"i": 14, "reply": "Offensive or insulting, but not hate", "in": 103, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:33:17+00:00", "ms": 22094}
+{"i": 16, "reply": "Not offensive", "in": 117, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:33:19+00:00", "ms": 19308}
+{"i": 19, "reply": "Contains profanity or swear words", "in": 135, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:33:24+00:00", "ms": 11568}
+{"i": 3, "reply": "Not offensive", "in": 156, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:32:31+00:00", "ms": 1887}
+{"i": 9, "reply": "Offensive or insulting, but not hate", "in": 115, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:32:48+00:00", "ms": 4439}
+{"i": 8, "reply": "Offensive or insulting, but not hate", "in": 115, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:32:55+00:00", "ms": 14073}
+{"i": 21, "reply": "Offensive or insulting, but not hate", "in": 103, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:33:32+00:00", "ms": 14562}
+{"i": 2, "reply": "Hate speech against a person or group", "in": 111, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:32:55+00:00", "ms": 28620}
+{"i": 17, "reply": "Contains profanity or swear words", "in": 94, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:33:36+00:00", "ms": 33868}
+{"i": 20, "reply": "Hate speech against a person or group", "in": 132, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:33:35+00:00", "ms": 18288}
+{"i": 13, "reply": "Offensive or insulting, but not hate", "in": 127, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:33:17+00:00", "ms": 24236}
+{"i": 12, "reply": "Contains profanity or swear words", "in": 116, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:33:44+00:00", "ms": 53720}
+{"i": 18, "reply": "Offensive or insulting, but not hate", "in": 86, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:33:50+00:00", "ms": 45076}
+{"i": 22, "reply": "Contains profanity or swear words", "in": 117, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:33:52+00:00", "ms": 32468}
+{"i": 26, "reply": "Not offensive", "in": 113, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:33:52+00:00", "ms": 15352}
+{"i": 24, "reply": "Offensive or insulting, but not hate", "in": 83, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:00+00:00", "ms": 28481}
+{"i": 23, "reply": "Not offensive", "in": 146, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:01+00:00", "ms": 37570}
+{"i": 25, "reply": "Offensive or insulting, but not hate", "in": 123, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:12+00:00", "ms": 36234}
+{"i": 28, "reply": "Not offensive", "in": 154, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:14+00:00", "ms": 23629}
+{"i": 32, "reply": "Offensive or insulting, but not hate", "in": 161, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:14+00:00", "ms": 12499}
+{"i": 31, "reply": "Offensive or insulting, but not hate", "in": 104, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:19+00:00", "ms": 18194}
+{"i": 34, "reply": "Not offensive", "in": 109, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:22+00:00", "ms": 8800}
+{"i": 33, "reply": "Not offensive", "in": 114, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:24+00:00", "ms": 11962}
+{"i": 38, "reply": "Not offensive", "in": 120, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:28+00:00", "ms": 4483}
+{"i": 36, "reply": "Contains profanity or swear words", "in": 91, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:29+00:00", "ms": 10275}
+{"i": 35, "reply": "Offensive or insulting, but not hate", "in": 156, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:31+00:00", "ms": 17153}
+{"i": 29, "reply": "Contains profanity or swear words", "in": 93, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:34+00:00", "ms": 42746}
+{"i": 37, "reply": "Contains profanity or swear words", "in": 162, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:38+00:00", "ms": 15441}
+{"i": 40, "reply": "Offensive or insulting, but not hate", "in": 159, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:38+00:00", "ms": 9002}
+{"i": 27, "reply": "Offensive or insulting, but not hate", "in": 98, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:41+00:00", "ms": 56278}
+{"i": 30, "reply": "Contains profanity or swear words", "in": 105, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:43+00:00", "ms": 50784}
+{"i": 43, "reply": "Contains profanity or swear words", "in": 90, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:40+00:00", "ms": 2034}
+{"i": 46, "reply": "Contains profanity or swear words", "in": 111, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:50+00:00", "ms": 9161}
+{"i": 42, "reply": "Hate speech against a person or group", "in": 115, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:41+00:00", "ms": 6804}
+{"i": 39, "reply": "Not offensive", "in": 100, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:43+00:00", "ms": 14894}
+{"i": 45, "reply": "Offensive or insulting, but not hate", "in": 164, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:34:55+00:00", "ms": 15042}
+{"i": 51, "reply": "Offensive or insulting, but not hate", "in": 121, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:35:01+00:00", "ms": 6269}
+{"i": 47, "reply": "Not offensive", "in": 102, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:35:04+00:00", "ms": 22497}
+{"i": 49, "reply": "Offensive or insulting, but not hate", "in": 123, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:35:05+00:00", "ms": 21942}
+{"i": 48, "reply": "Not offensive", "in": 147, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:35:05+00:00", "ms": 22301}
+{"i": 50, "reply": "Not offensive", "in": 106, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:35:16+00:00", "ms": 26461}
+{"i": 44, "reply": "Contains profanity or swear words", "in": 85, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:35:16+00:00", "ms": 38289}
+{"i": 56, "reply": "Offensive or insulting, but not hate", "in": 154, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:35:36+00:00", "ms": 19983}
+{"i": 55, "reply": "Hate speech against a person or group", "in": 114, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:35:40+00:00", "ms": 35447}
+{"i": 58, "reply": "Offensive or insulting, but not hate", "in": 131, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:35:44+00:00", "ms": 8036}
+{"i": 57, "reply": "Not offensive", "in": 120, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:35:48+00:00", "ms": 31721}
+{"i": 54, "reply": "Offensive or insulting, but not hate", "in": 122, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:35:54+00:00", "ms": 49461}
+{"i": 62, "reply": "Contains profanity or swear words", "in": 96, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:35:58+00:00", "ms": 3226}
+{"i": 41, "reply": "Contains profanity or swear words", "in": 144, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:01+00:00", "ms": 90374}
+{"i": 64, "reply": "Offensive or insulting, but not hate", "in": 112, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:23+00:00", "ms": 21522}
+{"i": 63, "reply": "Not offensive", "in": 100, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:26+00:00", "ms": 28073}
+{"i": 60, "reply": "Contains profanity or swear words", "in": 106, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:30+00:00", "ms": 45496}
+{"i": 61, "reply": "Offensive or insulting, but not hate", "in": 168, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:31+00:00", "ms": 42709}
+{"i": 68, "reply": "Offensive or insulting, but not hate", "in": 108, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:32+00:00", "ms": 1275}
+{"i": 1, "reply": "Contains profanity or swear words", "in": 87, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:35+00:00", "ms": 251106}
+{"i": 70, "reply": "Contains profanity or swear words", "in": 83, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:38+00:00", "ms": 5608}
+{"i": 52, "reply": "Contains profanity or swear words", "in": 142, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:40+00:00", "ms": 98328}
+{"i": 66, "reply": "Offensive or insulting, but not hate", "in": 119, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:41+00:00", "ms": 15737}
+{"i": 65, "reply": "Contains profanity or swear words", "in": 101, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:32+00:00", "ms": 9152}
+{"i": 59, "reply": "Offensive or insulting, but not hate", "in": 123, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:37+00:00", "ms": 56765}
+{"i": 53, "reply": "Not offensive", "in": 105, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:49+00:00", "ms": 105502}
+{"i": 75, "reply": "Contains profanity or swear words", "in": 94, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:53+00:00", "ms": 11147}
+{"i": 67, "reply": "Offensive or insulting, but not hate", "in": 110, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:54+00:00", "ms": 24370}
+{"i": 72, "reply": "Offensive or insulting, but not hate", "in": 146, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:57+00:00", "ms": 20121}
+{"i": 76, "reply": "Hate speech against a person or group", "in": 119, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:56+00:00", "ms": 6871}
+{"i": 69, "reply": "Offensive or insulting, but not hate", "in": 93, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:36:54+00:00", "ms": 22341}
+{"i": 78, "reply": "Not offensive", "in": 108, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:37:07+00:00", "ms": 12744}
+{"i": 81, "reply": "Offensive or insulting, but not hate", "in": 100, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:37:08+00:00", "ms": 10902}
+{"i": 74, "reply": "Contains profanity or swear words", "in": 92, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:37:22+00:00", "ms": 42808}
+{"i": 73, "reply": "Offensive or insulting, but not hate", "in": 158, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:37:34+00:00", "ms": 56774}
+{"i": 77, "reply": "Offensive or insulting, but not hate", "in": 152, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:37:36+00:00", "ms": 43505}
+{"i": 85, "reply": "Contains profanity or swear words", "in": 157, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:37:38+00:00", "ms": 3823}
+{"i": 83, "reply": "Offensive or insulting, but not hate", "in": 104, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:37:41+00:00", "ms": 32558}
+{"i": 79, "reply": "Offensive or insulting, but not hate", "in": 118, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:37:49+00:00", "ms": 54487}
+{"i": 88, "reply": "Not offensive", "in": 145, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:37:50+00:00", "ms": 9454}
+{"i": 87, "reply": "Not offensive", "in": 145, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:37:50+00:00", "ms": 11615}
+{"i": 92, "reply": "Offensive or insulting, but not hate", "in": 85, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:37:55+00:00", "ms": 3364}
+{"i": 86, "reply": "Not offensive", "in": 103, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:37:56+00:00", "ms": 20324}
+{"i": 82, "reply": "Contains profanity or swear words", "in": 122, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:37:52+00:00", "ms": 44900}
+{"i": 80, "reply": "Offensive or insulting, but not hate", "in": 119, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:01+00:00", "ms": 64940}
+{"i": 84, "reply": "Not offensive", "in": 110, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:37:55+00:00", "ms": 33154}
+{"i": 93, "reply": "Offensive or insulting, but not hate", "in": 129, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:14+00:00", "ms": 18985}
+{"i": 97, "reply": "Not offensive", "in": 114, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:23+00:00", "ms": 9208}
+{"i": 95, "reply": "Not offensive", "in": 88, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:25+00:00", "ms": 28684}
+{"i": 90, "reply": "Offensive or insulting, but not hate", "in": 132, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:28+00:00", "ms": 38181}
+{"i": 71, "reply": "Contains profanity or swear words", "in": 92, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:30+00:00", "ms": 114817}
+{"i": 101, "reply": "Contains profanity or swear words", "in": 105, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:37+00:00", "ms": 6611}
+{"i": 91, "reply": "Offensive or insulting, but not hate", "in": 111, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:38+00:00", "ms": 47314}
+{"i": 96, "reply": "Offensive or insulting, but not hate", "in": 160, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:42+00:00", "ms": 41230}
+{"i": 99, "reply": "Offensive or insulting, but not hate", "in": 88, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:43+00:00", "ms": 18030}
+{"i": 94, "reply": "Not offensive", "in": 93, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:43+00:00", "ms": 47757}
+{"i": 102, "reply": "Contains profanity or swear words", "in": 97, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:48+00:00", "ms": 11851}
+{"i": 100, "reply": "Contains profanity or swear words", "in": 107, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:48+00:00", "ms": 20428}
+{"i": 106, "reply": "Contains profanity or swear words", "in": 87, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:48+00:00", "ms": 5082}
+{"i": 104, "reply": "Offensive or insulting, but not hate", "in": 91, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:44+00:00", "ms": 1826}
+{"i": 98, "reply": "Offensive or insulting, but not hate", "in": 106, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:58+00:00", "ms": 35268}
+{"i": 109, "reply": "Offensive or insulting, but not hate", "in": 120, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:39:00+00:00", "ms": 11981}
+{"i": 111, "reply": "Offensive or insulting, but not hate", "in": 143, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:58+00:00", "ms": 9439}
+{"i": 113, "reply": "Contains profanity or swear words", "in": 110, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:59+00:00", "ms": 1244}
+{"i": 114, "reply": "Not offensive", "in": 113, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:39:02+00:00", "ms": 3036}
+{"i": 89, "reply": "Offensive or insulting, but not hate", "in": 167, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:55+00:00", "ms": 66184}
+{"i": 110, "reply": "Contains profanity or swear words", "in": 124, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:39:13+00:00", "ms": 24193}
+{"i": 107, "reply": "Offensive or insulting, but not hate", "in": 86, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:39:13+00:00", "ms": 28758}
+{"i": 116, "reply": "Not offensive", "in": 108, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:39:17+00:00", "ms": 16649}
+{"i": 115, "reply": "Offensive or insulting, but not hate", "in": 100, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:39:12+00:00", "ms": 12863}
+{"i": 105, "reply": "Not offensive", "in": 159, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:38:48+00:00", "ms": 5062}
+{"i": 103, "reply": "Offensive or insulting, but not hate", "in": 155, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:39:38+00:00", "ms": 60610}
+{"i": 118, "reply": "Offensive or insulting, but not hate", "in": 117, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:40:01+00:00", "ms": 48630}
+{"i": 123, "reply": "Offensive or insulting, but not hate", "in": 110, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:40:11+00:00", "ms": 10758}
+{"i": 120, "reply": "Contains profanity or swear words", "in": 146, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:40:13+00:00", "ms": 60034}
+{"i": 112, "reply": "Offensive or insulting, but not hate", "in": 133, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:40:12+00:00", "ms": 77263}
+{"i": 122, "reply": "Offensive or insulting, but not hate", "in": 99, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:40:23+00:00", "ms": 44494}
+{"i": 124, "reply": "Contains profanity or swear words", "in": 112, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:40:23+00:00", "ms": 11279}
+{"i": 126, "reply": "Hate speech against a person or group", "in": 92, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:40:25+00:00", "ms": 12053}
+{"i": 121, "reply": "Offensive or insulting, but not hate", "in": 108, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:40:25+00:00", "ms": 68229}
+{"i": 129, "reply": "Offensive or insulting, but not hate", "in": 122, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:40:39+00:00", "ms": 14495}
+{"i": 125, "reply": "Offensive or insulting, but not hate", "in": 122, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:40:43+00:00", "ms": 31171}
+{"i": 130, "reply": "Not offensive", "in": 191, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:40:44+00:00", "ms": 18545}
+{"i": 127, "reply": "Offensive or insulting, but not hate", "in": 146, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:40:52+00:00", "ms": 29837}
+{"i": 131, "reply": "Hate speech against a person or group", "in": 150, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:40:54+00:00", "ms": 14099}
+{"i": 119, "reply": "Hate speech against a person or group", "in": 159, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:41:11+00:00", "ms": 118457}
+{"i": 136, "reply": "Contains profanity or swear words", "in": 95, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:41:21+00:00", "ms": 9636}
+{"i": 108, "reply": "Offensive or insulting, but not hate", "in": 83, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:41:23+00:00", "ms": 154823}
+{"i": 134, "reply": "Offensive or insulting, but not hate", "in": 130, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:41:25+00:00", "ms": 32086}
+{"i": 128, "reply": "Offensive or insulting, but not hate", "in": 137, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:41:27+00:00", "ms": 63860}
+{"i": 137, "reply": "Hate speech against a person or group", "in": 118, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:41:48+00:00", "ms": 27768}
+{"i": 140, "reply": "Offensive or insulting, but not hate", "in": 137, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:41:58+00:00", "ms": 31543}
+{"i": 138, "reply": "Offensive or insulting, but not hate", "in": 110, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:00+00:00", "ms": 36830}
+{"i": 133, "reply": "Offensive or insulting, but not hate", "in": 103, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:04+00:00", "ms": 79814}
+{"i": 139, "reply": "Offensive or insulting, but not hate", "in": 90, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:05+00:00", "ms": 39962}
+{"i": 132, "reply": "Offensive or insulting, but not hate", "in": 91, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:12+00:00", "ms": 88786}
+{"i": 135, "reply": "Offensive or insulting, but not hate", "in": 139, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:13+00:00", "ms": 79144}
+{"i": 142, "reply": "Offensive or insulting, but not hate", "in": 86, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:14+00:00", "ms": 15501}
+{"i": 148, "reply": "Not offensive", "in": 142, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:20+00:00", "ms": 6125}
+{"i": 141, "reply": "Offensive or insulting, but not hate", "in": 118, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:22+00:00", "ms": 33796}
+{"i": 144, "reply": "Offensive or insulting, but not hate", "in": 92, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:28+00:00", "ms": 24554}
+{"i": 145, "reply": "Offensive or insulting, but not hate", "in": 106, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:31+00:00", "ms": 25980}
+{"i": 146, "reply": "Offensive or insulting, but not hate", "in": 169, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:33+00:00", "ms": 20634}
+{"i": 147, "reply": "Contains profanity or swear words", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:34+00:00", "ms": 21341}
+{"i": 149, "reply": "Contains profanity or swear words", "in": 116, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:37+00:00", "ms": 17662}
+{"i": 152, "reply": "Offensive or insulting, but not hate", "in": 122, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:34+00:00", "ms": 2989}
+{"i": 156, "reply": "Not offensive", "in": 116, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:36+00:00", "ms": 2228}
+{"i": 158, "reply": "Hate speech against a person or group", "in": 113, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:43+00:00", "ms": 5463}
+{"i": 154, "reply": "Offensive or insulting, but not hate", "in": 105, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:46+00:00", "ms": 12459}
+{"i": 143, "reply": "Contains profanity or swear words", "in": 108, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:49+00:00", "ms": 49551}
+{"i": 151, "reply": "Hate speech against a person or group", "in": 97, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:33+00:00", "ms": 5218}
+{"i": 160, "reply": "Contains profanity or swear words", "in": 134, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:42:56+00:00", "ms": 10377}
+{"i": 159, "reply": "Not offensive", "in": 153, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:43:08+00:00", "ms": 25136}
+{"i": 155, "reply": "Hate speech against a person or group", "in": 111, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:43:12+00:00", "ms": 38736}
+{"i": 162, "reply": "Offensive or insulting, but not hate", "in": 94, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:43:12+00:00", "ms": 16267}
+{"i": 163, "reply": "Not offensive", "in": 99, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:43:13+00:00", "ms": 4870}
+{"i": 153, "reply": "Not offensive", "in": 146, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:43:30+00:00", "ms": 56933}
+{"i": 150, "reply": "Offensive or insulting, but not hate", "in": 128, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:43:30+00:00", "ms": 67638}
+{"i": 165, "reply": "Contains profanity or swear words", "in": 112, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:43:31+00:00", "ms": 18917}
+{"i": 164, "reply": "Not offensive", "in": 112, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:43:41+00:00", "ms": 28453}
+{"i": 166, "reply": "Not offensive", "in": 88, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:43:47+00:00", "ms": 33825}
+{"i": 157, "reply": "Hate speech against a person or group", "in": 126, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:43:47+00:00", "ms": 70637}
+{"i": 168, "reply": "Not offensive", "in": 125, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:43:50+00:00", "ms": 20441}
+{"i": 173, "reply": "Contains profanity or swear words", "in": 92, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:43:52+00:00", "ms": 1725}
+{"i": 167, "reply": "Contains profanity or swear words", "in": 113, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:43:57+00:00", "ms": 27110}
+{"i": 175, "reply": "Contains profanity or swear words", "in": 106, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:44:06+00:00", "ms": 8996}
+{"i": 174, "reply": "Not offensive", "in": 96, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:44:06+00:00", "ms": 14072}
+{"i": 176, "reply": "Not offensive", "in": 96, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:44:22+00:00", "ms": 16180}
+{"i": 161, "reply": "Offensive or insulting, but not hate", "in": 125, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:44:23+00:00", "ms": 93641}
+{"i": 171, "reply": "Not offensive", "in": 157, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:44:25+00:00", "ms": 38307}
+{"i": 180, "reply": "Hate speech against a person or group", "in": 116, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:44:28+00:00", "ms": 4257}
+{"i": 178, "reply": "Offensive or insulting, but not hate", "in": 107, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:44:30+00:00", "ms": 7996}
+{"i": 172, "reply": "Offensive or insulting, but not hate", "in": 99, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:44:32+00:00", "ms": 44689}
+{"i": 170, "reply": "Not offensive", "in": 94, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:44:23+00:00", "ms": 42698}
+{"i": 184, "reply": "Not offensive", "in": 149, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:44:37+00:00", "ms": 6294}
+{"i": 185, "reply": "Not offensive", "in": 104, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:44:38+00:00", "ms": 6024}
+{"i": 183, "reply": "Not offensive", "in": 108, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:44:37+00:00", "ms": 6640}
+{"i": 169, "reply": "Hate speech against a person or group", "in": 153, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:44:43+00:00", "ms": 71243}
+{"i": 181, "reply": "Contains profanity or swear words", "in": 115, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:44:31+00:00", "ms": 6133}
+{"i": 189, "reply": "Contains profanity or swear words", "in": 112, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:45:01+00:00", "ms": 18348}
+{"i": 182, "reply": "Not offensive", "in": 119, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:45:01+00:00", "ms": 33548}
+{"i": 186, "reply": "Hate speech against a person or group", "in": 114, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:45:04+00:00", "ms": 27238}
+{"i": 177, "reply": "Hate speech against a person or group", "in": 173, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:45:04+00:00", "ms": 58362}
+{"i": 191, "reply": "Hate speech against a person or group", "in": 113, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:45:04+00:00", "ms": 2909}
+{"i": 188, "reply": "Not offensive", "in": 158, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:45:21+00:00", "ms": 42945}
+{"i": 194, "reply": "Contains profanity or swear words", "in": 98, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:45:22+00:00", "ms": 17917}
+{"i": 193, "reply": "Offensive or insulting, but not hate", "in": 117, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:45:26+00:00", "ms": 21684}
+{"i": 192, "reply": "Offensive or insulting, but not hate", "in": 90, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:45:32+00:00", "ms": 28359}
+{"i": 196, "reply": "Offensive or insulting, but not hate", "in": 135, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:45:49+00:00", "ms": 26647}
+{"i": 190, "reply": "Not offensive", "in": 100, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:45:54+00:00", "ms": 52906}
+{"i": 179, "reply": "Offensive or insulting, but not hate", "in": 150, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:45:56+00:00", "ms": 92981}
+{"i": 195, "reply": "Not offensive", "in": 97, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:45:55+00:00", "ms": 34157}
+{"i": 197, "reply": "Not offensive", "in": 84, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:45:55+00:00", "ms": 29333}
+{"i": 198, "reply": "Offensive or insulting, but not hate", "in": 96, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:45:56+00:00", "ms": 23687}
+{"i": 201, "reply": "Offensive or insulting, but not hate", "in": 106, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:05+00:00", "ms": 10628}
+{"i": 187, "reply": "Not offensive", "in": 98, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:04+00:00", "ms": 86993}
+{"i": 208, "reply": "Offensive or insulting, but not hate", "in": 91, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:11+00:00", "ms": 3617}
+{"i": 203, "reply": "Hate speech against a person or group", "in": 119, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:07+00:00", "ms": 11191}
+{"i": 200, "reply": "Not offensive", "in": 108, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:07+00:00", "ms": 12698}
+{"i": 205, "reply": "Hate speech against a person or group", "in": 93, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:18+00:00", "ms": 13197}
+{"i": 210, "reply": "Contains profanity or swear words", "in": 93, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:19+00:00", "ms": 1551}
+{"i": 211, "reply": "Not offensive", "in": 84, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:21+00:00", "ms": 2330}
+{"i": 207, "reply": "Contains profanity or swear words", "in": 122, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:18+00:00", "ms": 11669}
+{"i": 206, "reply": "Not offensive", "in": 80, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:35+00:00", "ms": 29360}
+{"i": 213, "reply": "Not offensive", "in": 131, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:35+00:00", "ms": 14224}
+{"i": 117, "reply": "Offensive or insulting, but not hate", "in": 124, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:39+00:00", "ms": 457177}
+{"i": 199, "reply": "Not offensive", "in": 113, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:38+00:00", "ms": 48742}
+{"i": 217, "reply": "Offensive or insulting, but not hate", "in": 145, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:42+00:00", "ms": 3356}
+{"i": 204, "reply": "Offensive or insulting, but not hate", "in": 122, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:43+00:00", "ms": 46559}
+{"i": 209, "reply": "Offensive or insulting, but not hate", "in": 112, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:44+00:00", "ms": 33612}
+{"i": 219, "reply": "Not offensive", "in": 104, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:50+00:00", "ms": 7330}
+{"i": 214, "reply": "Not offensive", "in": 96, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:52+00:00", "ms": 17413}
+{"i": 215, "reply": "Offensive or insulting, but not hate", "in": 88, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:53+00:00", "ms": 18687}
+{"i": 220, "reply": "Offensive or insulting, but not hate", "in": 139, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:53+00:00", "ms": 8867}
+{"i": 221, "reply": "Offensive or insulting, but not hate", "in": 116, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:57+00:00", "ms": 6658}
+{"i": 216, "reply": "Offensive or insulting, but not hate", "in": 110, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:47:02+00:00", "ms": 24137}
+{"i": 222, "reply": "Contains profanity or swear words", "in": 96, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:46:56+00:00", "ms": 3863}
+{"i": 227, "reply": "Contains profanity or swear words", "in": 100, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:47:23+00:00", "ms": 21401}
+{"i": 224, "reply": "Not offensive", "in": 147, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:47:32+00:00", "ms": 38198}
+{"i": 218, "reply": "Offensive or insulting, but not hate", "in": 104, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:47:32+00:00", "ms": 49723}
+{"i": 225, "reply": "Offensive or insulting, but not hate", "in": 109, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:47:37+00:00", "ms": 40805}
+{"i": 223, "reply": "Contains profanity or swear words", "in": 99, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:47:44+00:00", "ms": 50587}
+{"i": 226, "reply": "Offensive or insulting, but not hate", "in": 96, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:47:46+00:00", "ms": 49341}
+{"i": 212, "reply": "Offensive or insulting, but not hate", "in": 165, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:47:49+00:00", "ms": 89467}
+{"i": 233, "reply": "Contains profanity or swear words", "in": 96, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:47:53+00:00", "ms": 6609}
+{"i": 231, "reply": "Offensive or insulting, but not hate", "in": 148, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:47:55+00:00", "ms": 17900}
+{"i": 235, "reply": "Not offensive", "in": 113, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:47:58+00:00", "ms": 5837}
+{"i": 228, "reply": "Not offensive", "in": 127, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:07+00:00", "ms": 44087}
+{"i": 232, "reply": "Offensive or insulting, but not hate", "in": 89, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:09+00:00", "ms": 24847}
+{"i": 234, "reply": "Offensive or insulting, but not hate", "in": 141, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:22+00:00", "ms": 33491}
+{"i": 202, "reply": "Not offensive", "in": 111, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:23+00:00", "ms": 148096}
+{"i": 239, "reply": "Not offensive", "in": 107, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:29+00:00", "ms": 20823}
+{"i": 242, "reply": "Hate speech against a person or group", "in": 142, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:31+00:00", "ms": 1711}
+{"i": 238, "reply": "Hate speech against a person or group", "in": 158, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:31+00:00", "ms": 24133}
+{"i": 236, "reply": "Contains profanity or swear words", "in": 120, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:37+00:00", "ms": 42188}
+{"i": 243, "reply": "Contains profanity or swear words", "in": 103, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:38+00:00", "ms": 6891}
+{"i": 237, "reply": "Offensive or insulting, but not hate", "in": 103, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:45+00:00", "ms": 46177}
+{"i": 240, "reply": "Not offensive", "in": 109, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:45+00:00", "ms": 22565}
+{"i": 248, "reply": "Offensive or insulting, but not hate", "in": 95, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:49+00:00", "ms": 4556}
+{"i": 229, "reply": "Not offensive", "in": 135, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:52+00:00", "ms": 80742}
+{"i": 230, "reply": "Contains profanity or swear words", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:53+00:00", "ms": 80856}
+{"i": 245, "reply": "Contains profanity or swear words", "in": 104, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:53+00:00", "ms": 16100}
+{"i": 250, "reply": "Contains profanity or swear words", "in": 133, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:48:56+00:00", "ms": 3930}
+{"i": 244, "reply": "Hate speech against a person or group", "in": 107, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:49:01+00:00", "ms": 29493}
+{"i": 255, "reply": "Contains profanity or swear words", "in": 140, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:49:04+00:00", "ms": 3386}
+{"i": 249, "reply": "Offensive or insulting, but not hate", "in": 158, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:49:01+00:00", "ms": 11352}
+{"i": 241, "reply": "Hate speech against a person or group", "in": 130, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:49:06+00:00", "ms": 43065}
+{"i": 253, "reply": "Contains profanity or swear words", "in": 98, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:49:01+00:00", "ms": 4734}
+{"i": 251, "reply": "Not offensive", "in": 109, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:49:13+00:00", "ms": 20588}
+{"i": 247, "reply": "Not offensive", "in": 83, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:49:23+00:00", "ms": 38265}
+{"i": 256, "reply": "Not offensive", "in": 119, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:49:23+00:00", "ms": 22366}
+{"i": 259, "reply": "Contains profanity or swear words", "in": 113, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:49:24+00:00", "ms": 11093}
+{"i": 252, "reply": "Contains profanity or swear words", "in": 94, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:49:28+00:00", "ms": 35117}
+{"i": 254, "reply": "Offensive or insulting, but not hate", "in": 94, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:49:34+00:00", "ms": 33542}
+{"i": 262, "reply": "Not offensive", "in": 132, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:49:35+00:00", "ms": 10833}
+{"i": 265, "reply": "Contains profanity or swear words", "in": 102, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:49:46+00:00", "ms": 11100}
+{"i": 261, "reply": "Not offensive", "in": 133, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:49:46+00:00", "ms": 22909}
+{"i": 266, "reply": "Offensive or insulting, but not hate", "in": 97, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:02+00:00", "ms": 15744}
+{"i": 257, "reply": "Offensive or insulting, but not hate", "in": 99, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:04+00:00", "ms": 59199}
+{"i": 260, "reply": "Not offensive", "in": 107, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:05+00:00", "ms": 42539}
+{"i": 263, "reply": "Offensive or insulting, but not hate", "in": 124, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:06+00:00", "ms": 37583}
+{"i": 246, "reply": "Hate speech against a person or group", "in": 126, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:04+00:00", "ms": 85830}
+{"i": 267, "reply": "Offensive or insulting, but not hate", "in": 96, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:04+00:00", "ms": 17242}
+{"i": 258, "reply": "Not offensive", "in": 149, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:19+00:00", "ms": 72571}
+{"i": 273, "reply": "Contains profanity or swear words", "in": 82, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:21+00:00", "ms": 15498}
+{"i": 264, "reply": "Not offensive", "in": 91, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:23+00:00", "ms": 49302}
+{"i": 272, "reply": "Hate speech against a person or group", "in": 103, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:29+00:00", "ms": 23832}
+{"i": 271, "reply": "Contains profanity or swear words", "in": 100, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:32+00:00", "ms": 27838}
+{"i": 274, "reply": "Not offensive", "in": 87, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:32+00:00", "ms": 13472}
+{"i": 269, "reply": "Hate speech against a person or group", "in": 123, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:35+00:00", "ms": 31787}
+{"i": 276, "reply": "Contains profanity or swear words", "in": 109, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:39+00:00", "ms": 15342}
+{"i": 277, "reply": "Offensive or insulting, but not hate", "in": 140, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:37+00:00", "ms": 8250}
+{"i": 268, "reply": "Contains profanity or swear words", "in": 116, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:40+00:00", "ms": 37871}
+{"i": 282, "reply": "Contains profanity or swear words", "in": 131, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:40+00:00", "ms": 1437}
+{"i": 284, "reply": "Offensive or insulting, but not hate", "in": 159, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:50+00:00", "ms": 9851}
+{"i": 279, "reply": "Offensive or insulting, but not hate", "in": 92, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:52+00:00", "ms": 20137}
+{"i": 288, "reply": "Offensive or insulting, but not hate", "in": 86, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:55+00:00", "ms": 1191}
+{"i": 285, "reply": "Contains profanity or swear words", "in": 127, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:56+00:00", "ms": 6255}
+{"i": 283, "reply": "Not offensive", "in": 161, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:57+00:00", "ms": 16818}
+{"i": 280, "reply": "Offensive or insulting, but not hate", "in": 103, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:55+00:00", "ms": 19784}
+{"i": 275, "reply": "Not offensive", "in": 118, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:51:04+00:00", "ms": 43038}
+{"i": 278, "reply": "Not offensive", "in": 91, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:52+00:00", "ms": 20610}
+{"i": 281, "reply": "Offensive or insulting, but not hate", "in": 117, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:50:54+00:00", "ms": 16150}
+{"i": 286, "reply": "Offensive or insulting, but not hate", "in": 98, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:51:15+00:00", "ms": 22685}
+{"i": 289, "reply": "Not offensive", "in": 109, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:51:16+00:00", "ms": 21180}
+{"i": 291, "reply": "Hate speech against a person or group", "in": 133, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:51:16+00:00", "ms": 20094}
+{"i": 293, "reply": "Not offensive", "in": 100, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:51:33+00:00", "ms": 28404}
+{"i": 295, "reply": "Offensive or insulting, but not hate", "in": 161, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:51:42+00:00", "ms": 25759}
+{"i": 270, "reply": "Offensive or insulting, but not hate", "in": 96, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:51:45+00:00", "ms": 101365}
+{"i": 297, "reply": "Offensive or insulting, but not hate", "in": 149, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:51:52+00:00", "ms": 19826}
+{"i": 290, "reply": "Not offensive", "in": 102, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:51:53+00:00", "ms": 57523}
+{"i": 298, "reply": "Contains profanity or swear words", "in": 83, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:51:55+00:00", "ms": 12818}
+{"i": 296, "reply": "Contains profanity or swear words", "in": 87, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:51:57+00:00", "ms": 40270}
+{"i": 287, "reply": "Offensive or insulting, but not hate", "in": 99, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:51:53+00:00", "ms": 60088}
+{"i": 301, "reply": "Contains profanity or swear words", "in": 96, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:04+00:00", "ms": 11427}
+{"i": 292, "reply": "Not offensive", "in": 87, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:04+00:00", "ms": 67373}
+{"i": 299, "reply": "Offensive or insulting, but not hate", "in": 101, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:08+00:00", "ms": 22585}
+{"i": 304, "reply": "Offensive or insulting, but not hate", "in": 153, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:08+00:00", "ms": 11462}
+{"i": 294, "reply": "Contains profanity or swear words", "in": 116, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:13+00:00", "ms": 58331}
+{"i": 303, "reply": "Not offensive", "in": 124, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:14+00:00", "ms": 19767}
+{"i": 306, "reply": "Contains profanity or swear words", "in": 85, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:13+00:00", "ms": 8768}
+{"i": 305, "reply": "Offensive or insulting, but not hate", "in": 97, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:36+00:00", "ms": 31939}
+{"i": 309, "reply": "Not offensive", "in": 172, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:36+00:00", "ms": 23220}
+{"i": 308, "reply": "Offensive or insulting, but not hate", "in": 172, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:39+00:00", "ms": 31112}
+{"i": 310, "reply": "Offensive or insulting, but not hate", "in": 112, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:42+00:00", "ms": 29018}
+{"i": 307, "reply": "Offensive or insulting, but not hate", "in": 82, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:44+00:00", "ms": 36474}
+{"i": 311, "reply": "Offensive or insulting, but not hate", "in": 125, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:46+00:00", "ms": 31840}
+{"i": 300, "reply": "Not offensive", "in": 165, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:49+00:00", "ms": 56766}
+{"i": 302, "reply": "Contains profanity or swear words", "in": 132, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:42+00:00", "ms": 49173}
+{"i": 316, "reply": "Contains profanity or swear words", "in": 118, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:54+00:00", "ms": 12200}
+{"i": 315, "reply": "Not offensive", "in": 125, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:53+00:00", "ms": 11323}
+{"i": 312, "reply": "Contains profanity or swear words", "in": 94, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:53+00:00", "ms": 16977}
+{"i": 317, "reply": "Hate speech against a person or group", "in": 110, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:56+00:00", "ms": 11961}
+{"i": 322, "reply": "Offensive or insulting, but not hate", "in": 150, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:53:05+00:00", "ms": 11712}
+{"i": 327, "reply": "Offensive or insulting, but not hate", "in": 106, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:53:06+00:00", "ms": 10226}
+{"i": 323, "reply": "Offensive or insulting, but not hate", "in": 90, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:53:04+00:00", "ms": 10532}
+{"i": 314, "reply": "Offensive or insulting, but not hate", "in": 94, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:54+00:00", "ms": 14467}
+{"i": 319, "reply": "Contains profanity or swear words", "in": 95, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:51+00:00", "ms": 2817}
+{"i": 318, "reply": "Offensive or insulting, but not hate", "in": 147, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:48+00:00", "ms": 2327}
+{"i": 313, "reply": "Offensive or insulting, but not hate", "in": 110, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:52:55+00:00", "ms": 19440}
+{"i": 330, "reply": "Not offensive", "in": 110, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:53:23+00:00", "ms": 16882}
+{"i": 329, "reply": "Contains profanity or swear words", "in": 88, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:53:23+00:00", "ms": 18483}
+{"i": 328, "reply": "Not offensive", "in": 119, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:53:25+00:00", "ms": 21451}
+{"i": 321, "reply": "Offensive or insulting, but not hate", "in": 108, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:53:29+00:00", "ms": 37468}
+{"i": 325, "reply": "Contains profanity or swear words", "in": 150, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:53:45+00:00", "ms": 50105}
+{"i": 333, "reply": "Contains profanity or swear words", "in": 136, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:53:45+00:00", "ms": 20080}
+{"i": 324, "reply": "Offensive or insulting, but not hate", "in": 94, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:53:52+00:00", "ms": 58628}
+{"i": 326, "reply": "Not offensive", "in": 109, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:53:53+00:00", "ms": 57272}
+{"i": 337, "reply": "Not offensive", "in": 146, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:53:55+00:00", "ms": 2826}
+{"i": 332, "reply": "Contains profanity or swear words", "in": 94, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:53:58+00:00", "ms": 35334}
+{"i": 339, "reply": "Offensive or insulting, but not hate", "in": 88, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:53:58+00:00", "ms": 2648}
+{"i": 336, "reply": "Contains profanity or swear words", "in": 102, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:05+00:00", "ms": 19506}
+{"i": 320, "reply": "Offensive or insulting, but not hate", "in": 90, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:07+00:00", "ms": 77798}
+{"i": 334, "reply": "Offensive or insulting, but not hate", "in": 108, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:15+00:00", "ms": 46155}
+{"i": 344, "reply": "Offensive or insulting, but not hate", "in": 119, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:16+00:00", "ms": 1318}
+{"i": 343, "reply": "Offensive or insulting, but not hate", "in": 118, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:19+00:00", "ms": 11781}
+{"i": 335, "reply": "Offensive or insulting, but not hate", "in": 95, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:20+00:00", "ms": 35528}
+{"i": 342, "reply": "Not offensive", "in": 118, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:23+00:00", "ms": 17997}
+{"i": 331, "reply": "Contains profanity or swear words", "in": 137, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:25+00:00", "ms": 61981}
+{"i": 340, "reply": "Not offensive", "in": 118, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:28+00:00", "ms": 30267}
+{"i": 347, "reply": "Not offensive", "in": 90, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:35+00:00", "ms": 15175}
+{"i": 345, "reply": "Offensive or insulting, but not hate", "in": 144, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:36+00:00", "ms": 19389}
+{"i": 338, "reply": "Offensive or insulting, but not hate", "in": 130, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:36+00:00", "ms": 42901}
+{"i": 346, "reply": "Offensive or insulting, but not hate", "in": 78, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:41+00:00", "ms": 22206}
+{"i": 349, "reply": "Contains profanity or swear words", "in": 109, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:44+00:00", "ms": 18764}
+{"i": 354, "reply": "Offensive or insulting, but not hate", "in": 112, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:41+00:00", "ms": 5835}
+{"i": 351, "reply": "Offensive or insulting, but not hate", "in": 103, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:41+00:00", "ms": 5357}
+{"i": 348, "reply": "Contains profanity or swear words", "in": 123, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:41+00:00", "ms": 18543}
+{"i": 350, "reply": "Contains profanity or swear words", "in": 136, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:54:36+00:00", "ms": 7500}
+{"i": 341, "reply": "Hate speech against a person or group", "in": 100, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:55:02+00:00", "ms": 63496}
+{"i": 352, "reply": "Contains profanity or swear words", "in": 145, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:55:13+00:00", "ms": 37520}
+{"i": 353, "reply": "Contains profanity or swear words", "in": 146, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:55:14+00:00", "ms": 38668}
+{"i": 360, "reply": "Contains profanity or swear words", "in": 121, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:55:13+00:00", "ms": 11285}
+{"i": 357, "reply": "Offensive or insulting, but not hate", "in": 135, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:55:14+00:00", "ms": 32756}
+{"i": 356, "reply": "Offensive or insulting, but not hate", "in": 108, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:55:15+00:00", "ms": 34241}
+{"i": 365, "reply": "Contains profanity or swear words", "in": 112, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:55:25+00:00", "ms": 9523}
+{"i": 358, "reply": "Contains profanity or swear words", "in": 124, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:55:28+00:00", "ms": 46603}
+{"i": 363, "reply": "Contains profanity or swear words", "in": 155, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:55:30+00:00", "ms": 16198}
+{"i": 359, "reply": "Offensive or insulting, but not hate", "in": 138, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:55:37+00:00", "ms": 52920}
+{"i": 362, "reply": "Not offensive", "in": 125, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:55:43+00:00", "ms": 29691}
+{"i": 368, "reply": "Offensive or insulting, but not hate", "in": 102, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:55:44+00:00", "ms": 13758}
+{"i": 372, "reply": "Contains profanity or swear words", "in": 147, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:55:47+00:00", "ms": 1992}
+{"i": 366, "reply": "Hate speech against a person or group", "in": 121, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:55:48+00:00", "ms": 23256}
+{"i": 364, "reply": "Offensive or insulting, but not hate", "in": 110, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:55:45+00:00", "ms": 31141}
+{"i": 355, "reply": "Offensive or insulting, but not hate", "in": 195, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:03+00:00", "ms": 81992}
+{"i": 371, "reply": "Hate speech against a person or group", "in": 95, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:04+00:00", "ms": 20114}
+{"i": 361, "reply": "Not offensive", "in": 103, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:06+00:00", "ms": 52624}
+{"i": 367, "reply": "Not offensive", "in": 93, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:12+00:00", "ms": 43662}
+{"i": 375, "reply": "Hate speech against a person or group", "in": 102, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:12+00:00", "ms": 9437}
+{"i": 377, "reply": "Hate speech against a person or group", "in": 117, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:13+00:00", "ms": 7674}
+{"i": 374, "reply": "Offensive or insulting, but not hate", "in": 139, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:13+00:00", "ms": 24502}
+{"i": 376, "reply": "Contains profanity or swear words", "in": 112, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:29+00:00", "ms": 24648}
+{"i": 379, "reply": "Not offensive", "in": 160, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:29+00:00", "ms": 17009}
+{"i": 382, "reply": "Hate speech against a person or group", "in": 109, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:37+00:00", "ms": 8202}
+{"i": 373, "reply": "Contains profanity or swear words", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:44+00:00", "ms": 56725}
+{"i": 383, "reply": "Offensive or insulting, but not hate", "in": 86, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:45+00:00", "ms": 15461}
+{"i": 369, "reply": "Contains profanity or swear words", "in": 99, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:47+00:00", "ms": 70223}
+{"i": 387, "reply": "Offensive or insulting, but not hate", "in": 148, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:50+00:00", "ms": 3434}
+{"i": 384, "reply": "Offensive or insulting, but not hate", "in": 115, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:50+00:00", "ms": 13034}
+{"i": 385, "reply": "Not offensive", "in": 89, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:56:56+00:00", "ms": 11406}
+{"i": 389, "reply": "Not offensive", "in": 141, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:57:01+00:00", "ms": 10202}
+{"i": 378, "reply": "Hate speech against a person or group", "in": 107, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:57:07+00:00", "ms": 54839}
+{"i": 381, "reply": "Offensive or insulting, but not hate", "in": 108, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:57:12+00:00", "ms": 58270}
+{"i": 370, "reply": "Offensive or insulting, but not hate", "in": 113, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:57:23+00:00", "ms": 100115}
+{"i": 388, "reply": "Offensive or insulting, but not hate", "in": 136, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:57:31+00:00", "ms": 40726}
+{"i": 393, "reply": "Contains profanity or swear words", "in": 159, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:57:31+00:00", "ms": 19597}
+{"i": 390, "reply": "Contains profanity or swear words", "in": 100, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:57:32+00:00", "ms": 36158}
+{"i": 397, "reply": "Not offensive", "in": 84, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:57:36+00:00", "ms": 3963}
+{"i": 394, "reply": "Offensive or insulting, but not hate", "in": 87, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:57:44+00:00", "ms": 21222}
+{"i": 386, "reply": "Offensive or insulting, but not hate", "in": 137, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:58:06+00:00", "ms": 81279}
+{"i": 391, "reply": "Offensive or insulting, but not hate", "in": 96, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:58:07+00:00", "ms": 66851}
+{"i": 380, "reply": "Not offensive", "in": 115, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-31T00:58:07+00:00", "ms": 114882}
+{"i": 399, "reply": "Offensive or insulting, but not hate", "in": 101, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:58:08+00:00", "ms": 23832}
+{"i": 392, "reply": "Offensive or insulting, but not hate", "in": 107, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:58:19+00:00", "ms": 72409}
+{"i": 395, "reply": "Contains profanity or swear words", "in": 104, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:58:24+00:00", "ms": 53749}
+{"i": 396, "reply": "Hate speech against a person or group", "in": 146, "out": 8, "model": "gemma-4-31b-it", "time": "2026-12-31T00:58:27+00:00", "ms": 55992}
+{"i": 398, "reply": "Contains profanity or swear words", "in": 116, "out": 6, "model": "gemma-4-31b-it", "time": "2026-12-31T00:58:44+00:00", "ms": 68053}

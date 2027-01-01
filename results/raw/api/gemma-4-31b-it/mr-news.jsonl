@@ -1,0 +1,400 @@
+{"i": 1, "reply": "Automobiles", "in": 118, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:29:09+00:00", "ms": 11434}
+{"i": 2, "reply": "Sports", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:29:26+00:00", "ms": 26400}
+{"i": 8, "reply": "Sports", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:29:19+00:00", "ms": 4815}
+{"i": 3, "reply": "Automobiles", "in": 109, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:29:16+00:00", "ms": 14312}
+{"i": 5, "reply": "International news", "in": 107, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:29:33+00:00", "ms": 26385}
+{"i": 12, "reply": "Sports", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:29:45+00:00", "ms": 18718}
+{"i": 13, "reply": "Crime", "in": 97, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:29:45+00:00", "ms": 11823}
+{"i": 7, "reply": "Crime", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:29:48+00:00", "ms": 36889}
+{"i": 4, "reply": "Health", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:29:50+00:00", "ms": 46142}
+{"i": 0, "reply": "Education", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:29:20+00:00", "ms": 25192}
+{"i": 15, "reply": "Crime", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:29:58+00:00", "ms": 12867}
+{"i": 18, "reply": "Automobiles", "in": 108, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:00+00:00", "ms": 2075}
+{"i": 19, "reply": "Education", "in": 90, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:01+00:00", "ms": 1066}
+{"i": 20, "reply": "Politics", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:08+00:00", "ms": 6648}
+{"i": 10, "reply": "Technology", "in": 95, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:08+00:00", "ms": 49181}
+{"i": 9, "reply": "Automobiles", "in": 105, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:12+00:00", "ms": 55881}
+{"i": 16, "reply": "Sports", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:10+00:00", "ms": 22057}
+{"i": 6, "reply": "Politics", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:14+00:00", "ms": 64872}
+{"i": 11, "reply": "Entertainment", "in": 91, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:12+00:00", "ms": 51330}
+{"i": 14, "reply": "Crime", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:17+00:00", "ms": 32773}
+{"i": 22, "reply": "International news", "in": 109, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:18+00:00", "ms": 9841}
+{"i": 30, "reply": "Entertainment", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:25+00:00", "ms": 6915}
+{"i": 21, "reply": "Crime", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:11+00:00", "ms": 3805}
+{"i": 25, "reply": "Education", "in": 97, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:17+00:00", "ms": 4351}
+{"i": 23, "reply": "Politics", "in": 118, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:36+00:00", "ms": 25329}
+{"i": 29, "reply": "Health", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:36+00:00", "ms": 18697}
+{"i": 17, "reply": "International news", "in": 104, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:39+00:00", "ms": 48804}
+{"i": 33, "reply": "International news", "in": 106, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:40+00:00", "ms": 4365}
+{"i": 35, "reply": "Crime", "in": 98, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:45+00:00", "ms": 5338}
+{"i": 28, "reply": "Education", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:47+00:00", "ms": 30493}
+{"i": 34, "reply": "International news", "in": 105, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:45+00:00", "ms": 9403}
+{"i": 26, "reply": "Crime", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:36+00:00", "ms": 23660}
+{"i": 43, "reply": "International news", "in": 98, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:53+00:00", "ms": 5098}
+{"i": 36, "reply": "International news", "in": 95, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:57+00:00", "ms": 17371}
+{"i": 41, "reply": "Entertainment", "in": 98, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:58+00:00", "ms": 10772}
+{"i": 48, "reply": "Entertainment", "in": 89, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:31:01+00:00", "ms": 4236}
+{"i": 32, "reply": "Education", "in": 94, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:47+00:00", "ms": 11260}
+{"i": 27, "reply": "Health", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:40+00:00", "ms": 25642}
+{"i": 40, "reply": "Technology", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:52+00:00", "ms": 4774}
+{"i": 38, "reply": "Technology", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:31:10+00:00", "ms": 25376}
+{"i": 45, "reply": "Technology", "in": 93, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:31:14+00:00", "ms": 22092}
+{"i": 46, "reply": "Crime", "in": 97, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:31:15+00:00", "ms": 21773}
+{"i": 47, "reply": "Politics", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:31:18+00:00", "ms": 25489}
+{"i": 44, "reply": "Health", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:31:12+00:00", "ms": 20187}
+{"i": 42, "reply": "Entertainment", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:51+00:00", "ms": 3623}
+{"i": 31, "reply": "Technology", "in": 115, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:53+00:00", "ms": 28314}
+{"i": 37, "reply": "Sports", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:48+00:00", "ms": 7333}
+{"i": 24, "reply": "Religion and devotion", "in": 109, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:30:48+00:00", "ms": 36449}
+{"i": 39, "reply": "Education", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:31:10+00:00", "ms": 24866}
+{"i": 49, "reply": "Politics", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:31:35+00:00", "ms": 37308}
+{"i": 54, "reply": "Religion and devotion", "in": 109, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:31:36+00:00", "ms": 22136}
+{"i": 50, "reply": "Politics", "in": 110, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:31:41+00:00", "ms": 39448}
+{"i": 52, "reply": "Technology", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:31:44+00:00", "ms": 33591}
+{"i": 55, "reply": "Health", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:31:54+00:00", "ms": 39147}
+{"i": 57, "reply": "Religion and devotion", "in": 109, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:31:58+00:00", "ms": 22808}
+{"i": 56, "reply": "International news", "in": 107, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:01+00:00", "ms": 42535}
+{"i": 60, "reply": "Entertainment", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:06+00:00", "ms": 22516}
+{"i": 53, "reply": "Crime", "in": 99, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:16+00:00", "ms": 64284}
+{"i": 51, "reply": "Religion and devotion", "in": 102, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:19+00:00", "ms": 69167}
+{"i": 63, "reply": "Religion and devotion", "in": 103, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:23+00:00", "ms": 22086}
+{"i": 62, "reply": "Education", "in": 110, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:30+00:00", "ms": 32113}
+{"i": 59, "reply": "Crime", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:32+00:00", "ms": 50863}
+{"i": 68, "reply": "Politics", "in": 117, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:35+00:00", "ms": 5378}
+{"i": 64, "reply": "Technology", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:36+00:00", "ms": 29212}
+{"i": 69, "reply": "Sports", "in": 110, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:38+00:00", "ms": 6258}
+{"i": 65, "reply": "Health", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:41+00:00", "ms": 25472}
+{"i": 67, "reply": "Entertainment", "in": 95, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:45+00:00", "ms": 22045}
+{"i": 74, "reply": "Politics", "in": 117, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:46+00:00", "ms": 1357}
+{"i": 73, "reply": "International news", "in": 109, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:50+00:00", "ms": 8176}
+{"i": 58, "reply": "Politics", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:47+00:00", "ms": 70623}
+{"i": 70, "reply": "Health", "in": 99, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:48+00:00", "ms": 12706}
+{"i": 71, "reply": "Politics", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:54+00:00", "ms": 18478}
+{"i": 66, "reply": "Crime", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:32:58+00:00", "ms": 38732}
+{"i": 76, "reply": "Technology", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:33:06+00:00", "ms": 19326}
+{"i": 75, "reply": "Health", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:33:11+00:00", "ms": 24789}
+{"i": 72, "reply": "Education", "in": 95, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:33:18+00:00", "ms": 39834}
+{"i": 79, "reply": "Education", "in": 96, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:33:29+00:00", "ms": 35022}
+{"i": 81, "reply": "Automobiles", "in": 92, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:33:31+00:00", "ms": 25252}
+{"i": 78, "reply": "Sports", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:33:42+00:00", "ms": 52022}
+{"i": 83, "reply": "Crime", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:33:46+00:00", "ms": 28270}
+{"i": 77, "reply": "Automobiles", "in": 97, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:33:47+00:00", "ms": 59174}
+{"i": 85, "reply": "Politics", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:33:56+00:00", "ms": 24334}
+{"i": 84, "reply": "Health", "in": 97, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:03+00:00", "ms": 33698}
+{"i": 61, "reply": "International news", "in": 110, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:09+00:00", "ms": 135317}
+{"i": 86, "reply": "Crime", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:12+00:00", "ms": 30369}
+{"i": 87, "reply": "Politics", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:14+00:00", "ms": 27889}
+{"i": 93, "reply": "Crime", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:24+00:00", "ms": 10485}
+{"i": 82, "reply": "Politics", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:27+00:00", "ms": 76095}
+{"i": 95, "reply": "Technology", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:29+00:00", "ms": 1390}
+{"i": 88, "reply": "Automobiles", "in": 101, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:32+00:00", "ms": 44253}
+{"i": 80, "reply": "Sports", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:35+00:00", "ms": 96974}
+{"i": 94, "reply": "Health", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:37+00:00", "ms": 12891}
+{"i": 89, "reply": "Crime", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:39+00:00", "ms": 43890}
+{"i": 97, "reply": "Crime", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:41+00:00", "ms": 9198}
+{"i": 92, "reply": "Politics", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:39+00:00", "ms": 27493}
+{"i": 103, "reply": "Crime", "in": 95, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:46+00:00", "ms": 4658}
+{"i": 98, "reply": "Travel", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:47+00:00", "ms": 12126}
+{"i": 96, "reply": "Politics", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:50+00:00", "ms": 20793}
+{"i": 101, "reply": "Politics", "in": 115, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:42+00:00", "ms": 2064}
+{"i": 91, "reply": "Technology", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:44+00:00", "ms": 34582}
+{"i": 90, "reply": "Politics", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:34:59+00:00", "ms": 56151}
+{"i": 102, "reply": "International news", "in": 102, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:35:02+00:00", "ms": 21276}
+{"i": 104, "reply": "Health", "in": 93, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:35:03+00:00", "ms": 19192}
+{"i": 99, "reply": "Crime", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:35:06+00:00", "ms": 28607}
+{"i": 106, "reply": "Fashion and beauty", "in": 86, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:35:10+00:00", "ms": 22915}
+{"i": 105, "reply": "Crime", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:35:16+00:00", "ms": 30016}
+{"i": 110, "reply": "International news", "in": 92, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:35:37+00:00", "ms": 34557}
+{"i": 100, "reply": "Crime", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:35:40+00:00", "ms": 60453}
+{"i": 113, "reply": "Technology", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:35:41+00:00", "ms": 25216}
+{"i": 108, "reply": "Automobiles", "in": 104, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:35:41+00:00", "ms": 41704}
+{"i": 116, "reply": "Technology", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:36:01+00:00", "ms": 19955}
+{"i": 114, "reply": "Health", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:36:01+00:00", "ms": 23782}
+{"i": 112, "reply": "Religion and devotion", "in": 110, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:36:05+00:00", "ms": 55446}
+{"i": 117, "reply": "Travel", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:36:08+00:00", "ms": 26243}
+{"i": 120, "reply": "Politics", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:36:10+00:00", "ms": 4226}
+{"i": 111, "reply": "Politics", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:36:10+00:00", "ms": 63878}
+{"i": 119, "reply": "Health", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:36:06+00:00", "ms": 4911}
+{"i": 122, "reply": "Technology", "in": 110, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:36:15+00:00", "ms": 7753}
+{"i": 115, "reply": "Automobiles", "in": 98, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:36:14+00:00", "ms": 34042}
+{"i": 118, "reply": "Travel", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:36:24+00:00", "ms": 23154}
+{"i": 121, "reply": "Technology", "in": 120, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:36:32+00:00", "ms": 25733}
+{"i": 123, "reply": "Crime", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:36:50+00:00", "ms": 40296}
+{"i": 125, "reply": "Travel", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:36:54+00:00", "ms": 39790}
+{"i": 129, "reply": "Sports", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:36:55+00:00", "ms": 4798}
+{"i": 130, "reply": "Religion and devotion", "in": 119, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:37:01+00:00", "ms": 7803}
+{"i": 107, "reply": "Religion and devotion", "in": 127, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:37:05+00:00", "ms": 135601}
+{"i": 133, "reply": "Technology", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:37:09+00:00", "ms": 3630}
+{"i": 127, "reply": "Fashion and beauty", "in": 115, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:37:21+00:00", "ms": 56795}
+{"i": 126, "reply": "Technology", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:37:24+00:00", "ms": 68824}
+{"i": 136, "reply": "Crime", "in": 99, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:37:28+00:00", "ms": 4083}
+{"i": 134, "reply": "Health", "in": 116, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:37:31+00:00", "ms": 22028}
+{"i": 132, "reply": "Religion and devotion", "in": 109, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:37:35+00:00", "ms": 33574}
+{"i": 139, "reply": "Travel", "in": 96, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:37:37+00:00", "ms": 2416}
+{"i": 128, "reply": "Travel", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:37:38+00:00", "ms": 66133}
+{"i": 140, "reply": "Technology", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:37:43+00:00", "ms": 5620}
+{"i": 124, "reply": "Health", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:37:48+00:00", "ms": 98423}
+{"i": 135, "reply": "Health", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:37:52+00:00", "ms": 31632}
+{"i": 137, "reply": "Fashion and beauty", "in": 104, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:06+00:00", "ms": 38034}
+{"i": 144, "reply": "Technology", "in": 98, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:06+00:00", "ms": 14080}
+{"i": 145, "reply": "Crime", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:12+00:00", "ms": 5727}
+{"i": 146, "reply": "Education", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:13+00:00", "ms": 6545}
+{"i": 138, "reply": "Fashion and beauty", "in": 109, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:16+00:00", "ms": 44811}
+{"i": 141, "reply": "Entertainment", "in": 121, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:15+00:00", "ms": 36488}
+{"i": 149, "reply": "Technology", "in": 94, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:17+00:00", "ms": 2573}
+{"i": 150, "reply": "Automobiles", "in": 110, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:19+00:00", "ms": 3018}
+{"i": 147, "reply": "Sports", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:26+00:00", "ms": 13838}
+{"i": 151, "reply": "Health", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:28+00:00", "ms": 11209}
+{"i": 142, "reply": "Automobiles", "in": 98, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:22+00:00", "ms": 38666}
+{"i": 155, "reply": "International news", "in": 101, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:33+00:00", "ms": 7563}
+{"i": 143, "reply": "Politics", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:19+00:00", "ms": 31208}
+{"i": 157, "reply": "Health", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:37+00:00", "ms": 8791}
+{"i": 160, "reply": "Politics", "in": 99, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:39+00:00", "ms": 2201}
+{"i": 158, "reply": "Religion and devotion", "in": 102, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:42+00:00", "ms": 8339}
+{"i": 152, "reply": "Crime", "in": 96, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:45+00:00", "ms": 26130}
+{"i": 162, "reply": "Travel", "in": 88, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:46+00:00", "ms": 3795}
+{"i": 161, "reply": "Fashion and beauty", "in": 108, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:49+00:00", "ms": 9780}
+{"i": 154, "reply": "Politics", "in": 92, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:51+00:00", "ms": 29702}
+{"i": 156, "reply": "Health", "in": 99, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:37+00:00", "ms": 8445}
+{"i": 131, "reply": "Religion and devotion", "in": 113, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:53+00:00", "ms": 118280}
+{"i": 167, "reply": "Sports", "in": 116, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:52+00:00", "ms": 1018}
+{"i": 164, "reply": "Education", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:53+00:00", "ms": 7139}
+{"i": 148, "reply": "Politics", "in": 120, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:50+00:00", "ms": 36917}
+{"i": 153, "reply": "International news", "in": 112, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:38:28+00:00", "ms": 9066}
+{"i": 165, "reply": "Travel", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:39:25+00:00", "ms": 36118}
+{"i": 163, "reply": "Sports", "in": 119, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:39:26+00:00", "ms": 41186}
+{"i": 171, "reply": "Health", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:39:26+00:00", "ms": 1188}
+{"i": 172, "reply": "Technology", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:39:29+00:00", "ms": 2830}
+{"i": 174, "reply": "Travel", "in": 96, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:39:34+00:00", "ms": 4798}
+{"i": 169, "reply": "Education", "in": 90, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:39:44+00:00", "ms": 51002}
+{"i": 109, "reply": "Fashion and beauty", "in": 90, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:39:48+00:00", "ms": 285919}
+{"i": 175, "reply": "Crime", "in": 86, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:39:57+00:00", "ms": 23082}
+{"i": 170, "reply": "Technology", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:39:59+00:00", "ms": 65949}
+{"i": 177, "reply": "Health", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:00+00:00", "ms": 11858}
+{"i": 159, "reply": "Politics", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:06+00:00", "ms": 88963}
+{"i": 166, "reply": "Health", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:06+00:00", "ms": 76168}
+{"i": 178, "reply": "Education", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:10+00:00", "ms": 12917}
+{"i": 181, "reply": "Automobiles", "in": 106, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:09+00:00", "ms": 3618}
+{"i": 183, "reply": "Politics", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:15+00:00", "ms": 5982}
+{"i": 179, "reply": "Entertainment", "in": 94, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:17+00:00", "ms": 18074}
+{"i": 185, "reply": "International news", "in": 113, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:20+00:00", "ms": 4457}
+{"i": 184, "reply": "Automobiles", "in": 106, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:19+00:00", "ms": 9585}
+{"i": 186, "reply": "Sports", "in": 110, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:25+00:00", "ms": 7898}
+{"i": 176, "reply": "Fashion and beauty", "in": 101, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:24+00:00", "ms": 40628}
+{"i": 190, "reply": "Health", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:28+00:00", "ms": 3615}
+{"i": 187, "reply": "Crime", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:30+00:00", "ms": 10574}
+{"i": 189, "reply": "Fashion and beauty", "in": 87, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:30+00:00", "ms": 5322}
+{"i": 168, "reply": "Automobiles", "in": 106, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:35+00:00", "ms": 102619}
+{"i": 192, "reply": "Sports", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:38+00:00", "ms": 8750}
+{"i": 191, "reply": "Religion and devotion", "in": 112, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:41+00:00", "ms": 12390}
+{"i": 196, "reply": "Sports", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:44+00:00", "ms": 3201}
+{"i": 173, "reply": "Fashion and beauty", "in": 94, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:43+00:00", "ms": 76157}
+{"i": 199, "reply": "Technology", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:49+00:00", "ms": 5419}
+{"i": 193, "reply": "Automobiles", "in": 105, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:43+00:00", "ms": 12996}
+{"i": 195, "reply": "International news", "in": 106, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:43+00:00", "ms": 4658}
+{"i": 197, "reply": "Automobiles", "in": 94, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:40:49+00:00", "ms": 6608}
+{"i": 188, "reply": "Sports", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:41:01+00:00", "ms": 41494}
+{"i": 202, "reply": "Entertainment", "in": 89, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:41:04+00:00", "ms": 14446}
+{"i": 182, "reply": "Religion and devotion", "in": 103, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:41:09+00:00", "ms": 62937}
+{"i": 200, "reply": "Travel", "in": 88, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:41:14+00:00", "ms": 29532}
+{"i": 203, "reply": "Religion and devotion", "in": 115, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:41:22+00:00", "ms": 20567}
+{"i": 204, "reply": "Crime", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:41:34+00:00", "ms": 30629}
+{"i": 201, "reply": "Religion and devotion", "in": 102, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:41:34+00:00", "ms": 45856}
+{"i": 206, "reply": "Crime", "in": 99, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:41:39+00:00", "ms": 25441}
+{"i": 205, "reply": "Politics", "in": 95, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:41:41+00:00", "ms": 31991}
+{"i": 198, "reply": "Technology", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:41:49+00:00", "ms": 66031}
+{"i": 180, "reply": "Crime", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:41:57+00:00", "ms": 117688}
+{"i": 211, "reply": "Health", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:02+00:00", "ms": 21093}
+{"i": 194, "reply": "Technology", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:06+00:00", "ms": 91375}
+{"i": 209, "reply": "Sports", "in": 115, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:13+00:00", "ms": 38646}
+{"i": 207, "reply": "Sports", "in": 127, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:15+00:00", "ms": 53030}
+{"i": 217, "reply": "Health", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:18+00:00", "ms": 3524}
+{"i": 216, "reply": "Health", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:24+00:00", "ms": 11203}
+{"i": 213, "reply": "Politics", "in": 112, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:36+00:00", "ms": 38918}
+{"i": 220, "reply": "Technology", "in": 88, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:38+00:00", "ms": 1189}
+{"i": 212, "reply": "Religion and devotion", "in": 114, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:39+00:00", "ms": 50248}
+{"i": 221, "reply": "Health", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:40+00:00", "ms": 2214}
+{"i": 214, "reply": "Entertainment", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:44+00:00", "ms": 41802}
+{"i": 222, "reply": "Health", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:48+00:00", "ms": 8938}
+{"i": 210, "reply": "Sports", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:40+00:00", "ms": 61393}
+{"i": 223, "reply": "Sports", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:41+00:00", "ms": 1590}
+{"i": 219, "reply": "Automobiles", "in": 97, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:55+00:00", "ms": 31205}
+{"i": 208, "reply": "Health", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:54+00:00", "ms": 80136}
+{"i": 227, "reply": "Technology", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:42:54+00:00", "ms": 6114}
+{"i": 225, "reply": "Crime", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:43:09+00:00", "ms": 27211}
+{"i": 224, "reply": "Politics", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:43:16+00:00", "ms": 35963}
+{"i": 228, "reply": "Crime", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:43:17+00:00", "ms": 22815}
+{"i": 233, "reply": "Technology", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:43:23+00:00", "ms": 5817}
+{"i": 226, "reply": "Politics", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:43:29+00:00", "ms": 45274}
+{"i": 218, "reply": "Health", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:43:30+00:00", "ms": 71916}
+{"i": 234, "reply": "Crime", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:43:34+00:00", "ms": 11636}
+{"i": 215, "reply": "Sports", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:43:36+00:00", "ms": 89756}
+{"i": 235, "reply": "International news", "in": 100, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:43:36+00:00", "ms": 7125}
+{"i": 237, "reply": "Sports", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:43:49+00:00", "ms": 15152}
+{"i": 229, "reply": "Politics", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:43:56+00:00", "ms": 61620}
+{"i": 230, "reply": "Religion and devotion", "in": 110, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:00+00:00", "ms": 64167}
+{"i": 236, "reply": "Automobiles", "in": 110, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:02+00:00", "ms": 31280}
+{"i": 231, "reply": "Politics", "in": 112, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:04+00:00", "ms": 55179}
+{"i": 241, "reply": "Entertainment", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:06+00:00", "ms": 10425}
+{"i": 238, "reply": "Technology", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:07+00:00", "ms": 30815}
+{"i": 245, "reply": "Health", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:10+00:00", "ms": 3090}
+{"i": 239, "reply": "Crime", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:08+00:00", "ms": 32069}
+{"i": 243, "reply": "Technology", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:16+00:00", "ms": 14873}
+{"i": 232, "reply": "Travel", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:16+00:00", "ms": 60103}
+{"i": 251, "reply": "Crime", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:20+00:00", "ms": 3055}
+{"i": 242, "reply": "International news\n", "in": 99, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:23+00:00", "ms": 23128}
+{"i": 244, "reply": "Politics", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:17+00:00", "ms": 13129}
+{"i": 247, "reply": "Entertainment", "in": 93, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:28+00:00", "ms": 19975}
+{"i": 250, "reply": "International news", "in": 105, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:29+00:00", "ms": 12095}
+{"i": 246, "reply": "Education", "in": 97, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:30+00:00", "ms": 22906}
+{"i": 240, "reply": "Religion and devotion", "in": 104, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:30+00:00", "ms": 40269}
+{"i": 248, "reply": "Religion and devotion", "in": 114, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:25+00:00", "ms": 15912}
+{"i": 249, "reply": "Automobiles", "in": 103, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:40+00:00", "ms": 23474}
+{"i": 254, "reply": "Technology", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:42+00:00", "ms": 17948}
+{"i": 252, "reply": "Politics", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:24+00:00", "ms": 3758}
+{"i": 257, "reply": "Fashion and beauty", "in": 108, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:47+00:00", "ms": 18862}
+{"i": 261, "reply": "Health", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:51+00:00", "ms": 9381}
+{"i": 263, "reply": "Sports", "in": 88, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:44:55+00:00", "ms": 4078}
+{"i": 259, "reply": "Technology", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:45:00+00:00", "ms": 30520}
+{"i": 258, "reply": "Travel", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:45:12+00:00", "ms": 42133}
+{"i": 260, "reply": "Fashion and beauty", "in": 110, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:45:16+00:00", "ms": 35709}
+{"i": 262, "reply": "Entertainment", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:45:22+00:00", "ms": 34592}
+{"i": 264, "reply": "Politics", "in": 116, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:45:31+00:00", "ms": 35375}
+{"i": 253, "reply": "Technology", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:45:36+00:00", "ms": 73455}
+{"i": 266, "reply": "Crime", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:45:45+00:00", "ms": 33510}
+{"i": 268, "reply": "Fashion and beauty", "in": 97, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:45:48+00:00", "ms": 25570}
+{"i": 265, "reply": "Sports", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:45:46+00:00", "ms": 45494}
+{"i": 267, "reply": "Sports", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:04+00:00", "ms": 47889}
+{"i": 255, "reply": "Automobiles", "in": 106, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:06+00:00", "ms": 100867}
+{"i": 273, "reply": "Crime", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:10+00:00", "ms": 22821}
+{"i": 274, "reply": "Politics", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:11+00:00", "ms": 7748}
+{"i": 276, "reply": "Sports", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:21+00:00", "ms": 10268}
+{"i": 272, "reply": "Health", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:26+00:00", "ms": 39961}
+{"i": 278, "reply": "Health", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:28+00:00", "ms": 7097}
+{"i": 269, "reply": "Crime", "in": 94, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:30+00:00", "ms": 59609}
+{"i": 275, "reply": "Automobiles", "in": 104, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:30+00:00", "ms": 23416}
+{"i": 277, "reply": "Automobiles", "in": 104, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:34+00:00", "ms": 22785}
+{"i": 283, "reply": "Health", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:37+00:00", "ms": 6407}
+{"i": 281, "reply": "Technology", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:39+00:00", "ms": 11402}
+{"i": 271, "reply": "Health", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:41+00:00", "ms": 55509}
+{"i": 284, "reply": "Entertainment", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:45+00:00", "ms": 11053}
+{"i": 282, "reply": "Sports", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:45+00:00", "ms": 15099}
+{"i": 288, "reply": "Crime", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:49+00:00", "ms": 4845}
+{"i": 280, "reply": "Automobiles", "in": 101, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:44+00:00", "ms": 15902}
+{"i": 287, "reply": "Health", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:46+00:00", "ms": 5463}
+{"i": 270, "reply": "Health", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:28+00:00", "ms": 51745}
+{"i": 289, "reply": "Politics", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:57+00:00", "ms": 12402}
+{"i": 286, "reply": "Technology\n", "in": 94, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:59+00:00", "ms": 19271}
+{"i": 292, "reply": "Technology", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:47:00+00:00", "ms": 11774}
+{"i": 285, "reply": "Crime", "in": 98, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:46:57+00:00", "ms": 20626}
+{"i": 290, "reply": "Politics", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:47:04+00:00", "ms": 19121}
+{"i": 297, "reply": "Technology", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:47:14+00:00", "ms": 9850}
+{"i": 294, "reply": "Health", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:47:19+00:00", "ms": 22230}
+{"i": 296, "reply": "Politics", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:47:29+00:00", "ms": 28519}
+{"i": 291, "reply": "Technology", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:47:30+00:00", "ms": 43938}
+{"i": 295, "reply": "Technology", "in": 112, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:47:31+00:00", "ms": 32685}
+{"i": 299, "reply": "Fashion and beauty", "in": 106, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:47:36+00:00", "ms": 16888}
+{"i": 256, "reply": "Religion and devotion", "in": 113, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:47:38+00:00", "ms": 189560}
+{"i": 301, "reply": "Automobiles", "in": 99, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:47:40+00:00", "ms": 10120}
+{"i": 304, "reply": "Politics", "in": 115, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:47:47+00:00", "ms": 9041}
+{"i": 298, "reply": "International news", "in": 107, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:47:47+00:00", "ms": 33238}
+{"i": 305, "reply": "Politics", "in": 98, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:47:59+00:00", "ms": 18380}
+{"i": 303, "reply": "Politics", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:00+00:00", "ms": 23376}
+{"i": 279, "reply": "Fashion and beauty", "in": 92, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:47:59+00:00", "ms": 93447}
+{"i": 306, "reply": "Education", "in": 119, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:11+00:00", "ms": 23778}
+{"i": 307, "reply": "Fashion and beauty", "in": 102, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:12+00:00", "ms": 25049}
+{"i": 308, "reply": "Education", "in": 87, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:15+00:00", "ms": 15930}
+{"i": 302, "reply": "International news", "in": 119, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:14+00:00", "ms": 43136}
+{"i": 309, "reply": "Politics", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:16+00:00", "ms": 16711}
+{"i": 293, "reply": "Sports", "in": 95, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:14+00:00", "ms": 77096}
+{"i": 314, "reply": "Religion and devotion", "in": 110, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:20+00:00", "ms": 5410}
+{"i": 312, "reply": "International news", "in": 103, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:26+00:00", "ms": 13472}
+{"i": 311, "reply": "Technology", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:30+00:00", "ms": 19418}
+{"i": 318, "reply": "Technology", "in": 119, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:31+00:00", "ms": 4775}
+{"i": 313, "reply": "Religion and devotion", "in": 109, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:33+00:00", "ms": 18512}
+{"i": 310, "reply": "Sports", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:33+00:00", "ms": 33163}
+{"i": 319, "reply": "Crime", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:40+00:00", "ms": 9420}
+{"i": 316, "reply": "International news", "in": 100, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:39+00:00", "ms": 23042}
+{"i": 320, "reply": "Technology", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:36+00:00", "ms": 4898}
+{"i": 315, "reply": "Health", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:44+00:00", "ms": 29185}
+{"i": 324, "reply": "International news", "in": 111, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:43+00:00", "ms": 4148}
+{"i": 329, "reply": "Technology", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:51+00:00", "ms": 4371}
+{"i": 327, "reply": "Health", "in": 97, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:51+00:00", "ms": 7971}
+{"i": 322, "reply": "Crime", "in": 95, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:49+00:00", "ms": 15866}
+{"i": 323, "reply": "Technology", "in": 97, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:58+00:00", "ms": 22128}
+{"i": 317, "reply": "Crime", "in": 98, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:59+00:00", "ms": 39550}
+{"i": 300, "reply": "Politics", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:43+00:00", "ms": 74154}
+{"i": 332, "reply": "Health", "in": 93, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:04+00:00", "ms": 12958}
+{"i": 331, "reply": "Technology", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:08+00:00", "ms": 19467}
+{"i": 328, "reply": "Religion and devotion", "in": 121, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:48+00:00", "ms": 3823}
+{"i": 325, "reply": "Automobiles", "in": 87, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:48:47+00:00", "ms": 7577}
+{"i": 337, "reply": "Automobiles", "in": 102, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:14+00:00", "ms": 6243}
+{"i": 326, "reply": "International news", "in": 111, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:17+00:00", "ms": 33799}
+{"i": 335, "reply": "Sports", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:21+00:00", "ms": 21724}
+{"i": 336, "reply": "Politics", "in": 119, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:27+00:00", "ms": 22985}
+{"i": 333, "reply": "Crime", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:32+00:00", "ms": 40323}
+{"i": 338, "reply": "Technology", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:38+00:00", "ms": 23476}
+{"i": 340, "reply": "Entertainment", "in": 85, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:40+00:00", "ms": 19017}
+{"i": 330, "reply": "Technology", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:41+00:00", "ms": 53419}
+{"i": 334, "reply": "Crime", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:40+00:00", "ms": 42194}
+{"i": 344, "reply": "Health", "in": 97, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:45+00:00", "ms": 5414}
+{"i": 341, "reply": "Crime", "in": 102, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:44+00:00", "ms": 16392}
+{"i": 351, "reply": "Automobiles", "in": 92, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:52+00:00", "ms": 5027}
+{"i": 321, "reply": "Sports", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:47+00:00", "ms": 74053}
+{"i": 343, "reply": "Sports", "in": 117, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:57+00:00", "ms": 19076}
+{"i": 347, "reply": "Entertainment", "in": 95, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:59+00:00", "ms": 15121}
+{"i": 345, "reply": "Automobiles", "in": 99, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:44+00:00", "ms": 3464}
+{"i": 352, "reply": "International news", "in": 103, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:04+00:00", "ms": 12482}
+{"i": 353, "reply": "Crime", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:06+00:00", "ms": 8845}
+{"i": 342, "reply": "Entertainment", "in": 83, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:07+00:00", "ms": 35687}
+{"i": 346, "reply": "Politics", "in": 110, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:49:45+00:00", "ms": 3499}
+{"i": 356, "reply": "Sports", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:12+00:00", "ms": 7885}
+{"i": 358, "reply": "Automobiles", "in": 120, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:13+00:00", "ms": 6014}
+{"i": 348, "reply": "Automobiles", "in": 101, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:01+00:00", "ms": 16965}
+{"i": 357, "reply": "Technology", "in": 118, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:26+00:00", "ms": 20112}
+{"i": 339, "reply": "Religion and devotion", "in": 107, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:29+00:00", "ms": 72581}
+{"i": 349, "reply": "Sports", "in": 124, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:35+00:00", "ms": 50470}
+{"i": 354, "reply": "Technology", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:36+00:00", "ms": 37300}
+{"i": 362, "reply": "International news", "in": 105, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:38+00:00", "ms": 8385}
+{"i": 360, "reply": "Education", "in": 87, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:41+00:00", "ms": 27434}
+{"i": 361, "reply": "Crime", "in": 87, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:44+00:00", "ms": 17540}
+{"i": 355, "reply": "Crime", "in": 96, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:43+00:00", "ms": 42206}
+{"i": 364, "reply": "Politics", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:47+00:00", "ms": 11037}
+{"i": 363, "reply": "Crime", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:48+00:00", "ms": 12427}
+{"i": 367, "reply": "Travel", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:51+00:00", "ms": 8472}
+{"i": 359, "reply": "Health", "in": 99, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:55+00:00", "ms": 42814}
+{"i": 350, "reply": "Fashion and beauty", "in": 86, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:44+00:00", "ms": 58290}
+{"i": 372, "reply": "Crime", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:01+00:00", "ms": 13257}
+{"i": 376, "reply": "Technology", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:04+00:00", "ms": 8869}
+{"i": 374, "reply": "Technology", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:56+00:00", "ms": 4801}
+{"i": 365, "reply": "Health\n", "in": 105, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:58+00:00", "ms": 20299}
+{"i": 370, "reply": "Health", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:50+00:00", "ms": 4848}
+{"i": 368, "reply": "Sports", "in": 94, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:51+00:00", "ms": 7453}
+{"i": 378, "reply": "Religion and devotion", "in": 100, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:15+00:00", "ms": 16519}
+{"i": 380, "reply": "Fashion and beauty", "in": 102, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:14+00:00", "ms": 10413}
+{"i": 383, "reply": "Politics", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:20+00:00", "ms": 4984}
+{"i": 381, "reply": "Crime", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:17+00:00", "ms": 12648}
+{"i": 377, "reply": "International news", "in": 104, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:15+00:00", "ms": 19365}
+{"i": 379, "reply": "Entertainment", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:28+00:00", "ms": 26725}
+{"i": 369, "reply": "Health", "in": 115, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:23+00:00", "ms": 39048}
+{"i": 371, "reply": "Politics", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:21+00:00", "ms": 33717}
+{"i": 382, "reply": "Crime", "in": 98, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:28+00:00", "ms": 13642}
+{"i": 385, "reply": "Entertainment", "in": 84, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:36+00:00", "ms": 19394}
+{"i": 373, "reply": "Sports", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:04+00:00", "ms": 14175}
+{"i": 375, "reply": "Travel", "in": 99, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:41+00:00", "ms": 49870}
+{"i": 388, "reply": "Education", "in": 95, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:41+00:00", "ms": 18275}
+{"i": 366, "reply": "International news", "in": 102, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:50:45+00:00", "ms": 4309}
+{"i": 386, "reply": "Fashion and beauty", "in": 91, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:46+00:00", "ms": 26381}
+{"i": 387, "reply": "Crime", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:48+00:00", "ms": 27450}
+{"i": 389, "reply": "Entertainment", "in": 117, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:50+00:00", "ms": 22371}
+{"i": 394, "reply": "Politics", "in": 110, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:50+00:00", "ms": 4013}
+{"i": 391, "reply": "Education", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:51+00:00", "ms": 14292}
+{"i": 395, "reply": "Crime", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:51:53+00:00", "ms": 5245}
+{"i": 398, "reply": "Sports", "in": 110, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:52:00+00:00", "ms": 9230}
+{"i": 396, "reply": "Health", "in": 112, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:52:00+00:00", "ms": 9945}
+{"i": 392, "reply": "Health", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:52:01+00:00", "ms": 20044}
+{"i": 384, "reply": "Religion and devotion", "in": 105, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:52:01+00:00", "ms": 46344}
+{"i": 397, "reply": "Health", "in": 98, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:52:02+00:00", "ms": 11804}
+{"i": 393, "reply": "Automobiles", "in": 102, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:52:03+00:00", "ms": 22208}
+{"i": 399, "reply": "International news", "in": 120, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:52:18+00:00", "ms": 25072}
+{"i": 390, "reply": "Crime", "in": 99, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:53:58+00:00", "ms": 150325}

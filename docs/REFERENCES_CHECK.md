@@ -9,3 +9,5 @@
 Added 28 Dec 2026: `qwen2025` (Qwen3 technical report, arXiv:2505.09388): title, first authors, identifier and date checked against the arXiv abstract page.
 
 Added 31 Dec 2026: `imran2013` (arXiv:1310.5463): title, authors and the labelling times (7 to 13 seconds per label on average) read in the paper's PDF. The annotation details and agreement values quoted in Section 3.1 were read in the PDFs of patil2022, kulkarni2021, pingle2023, karim2021 and sazzed2020.
+
+Added 1 Jan 2027: `gemma4` (Google's model card for Gemma 4, ai.google.dev): publisher, model name, size (31B, dense) and open licence seen on the card.

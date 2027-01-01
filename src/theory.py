@@ -24,6 +24,13 @@ if "qwen" in set(N.llm):
 for h in hosted():
     z = N[N.llm == "gemma"].merge(N[N.llm == h], on=["cell","method"], suffixes=("","_q")).merge(P, on=["cell","method"]); ph = f"nstar_{h}"; z = z[(z["nstar"] > z["first"]) & (z["nstar_q"] > z["first"]) & np.isfinite(z[["nstar","nstar_q","nstar_gemma",ph]]).all(axis=1)]
     if len(z) > 4: ob, pr = np.log2(z["nstar_q"]/z["nstar"]), np.log2(z[ph]/z["nstar_gemma"]); OUT.setdefault("swap_hosted", {})[h] = dict(n=len(z), corr=float(np.corrcoef(ob, pr)[0,1]), abs_err_median=float(np.median(abs(ob-pr))), observed_median=float(ob.median()))
+# unplanned: which orders the cells better, the LLM's score or its distance to the small model's score at the largest budget (the headroom of equation (2) as observed)?
+from scipy.stats import spearmanr as _sp
+_L, _C = pd.read_csv(RESULTS/"tables/llm.csv"), pd.read_csv(RESULTS/"tables/curves.csv"); OUT["order"] = {}
+for k in ("gemma", "qwen", *hosted()):
+    for m, top in (("ft", 1024), ("lr", 4096), ("e5", 4096)):
+        d = N[(N.llm == k) & (N.method == m)].set_index("cell"); z = np.log2(d["nstar"].where(np.isfinite(d["nstar"]), 2*d["last"])); f = _L[_L.model == k].set_index("cell").f1[z.index]; c = _C[(_C.method == m) & (_C.n == top)].set_index("cell").f1[z.index]
+        OUT["order"][f"{k}|{m}"] = dict(score=float(_sp(z, f)[0]), headroom=float(_sp(z, c-f)[0]))
 # delta method: sd(log2 n*) ~ sd(F_small(n*) - F_llm) / slope of the curve in log2 n at n*, against the bootstrap interval
 W = weights(TEST_N); DM = []
 for _, r in N[(N.llm == "gemma") & N.method.isin(["lr","e5","ft"])].iterrows():

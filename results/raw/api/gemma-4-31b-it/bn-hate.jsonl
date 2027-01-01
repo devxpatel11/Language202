@@ -1,0 +1,400 @@
+{"i": 5, "reply": "A person (personal attack)", "in": 104, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:37:56+00:00", "ms": 4632}
+{"i": 1, "reply": "A religion or religious group", "in": 92, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:09+00:00", "ms": 26601}
+{"i": 7, "reply": "A person (personal attack)", "in": 83, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:23+00:00", "ms": 26171}
+{"i": 2, "reply": "A political party or politician", "in": 86, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:09+00:00", "ms": 24289}
+{"i": 12, "reply": "A person (personal attack)", "in": 89, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:25+00:00", "ms": 6935}
+{"i": 13, "reply": "A person (personal attack)", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:26+00:00", "ms": 3213}
+{"i": 3, "reply": "A political party or politician", "in": 84, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:37:59+00:00", "ms": 12330}
+{"i": 15, "reply": "A political party or politician", "in": 82, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:33+00:00", "ms": 7788}
+{"i": 0, "reply": "A religion or religious group", "in": 90, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:33+00:00", "ms": 53105}
+{"i": 6, "reply": "A religion or religious group", "in": 84, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:38+00:00", "ms": 44313}
+{"i": 8, "reply": "A person (personal attack)", "in": 92, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:19+00:00", "ms": 19722}
+{"i": 10, "reply": "A person (personal attack)", "in": 89, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:44+00:00", "ms": 35237}
+{"i": 9, "reply": "A political party or politician", "in": 93, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:23+00:00", "ms": 21738}
+{"i": 18, "reply": "A person (personal attack)", "in": 85, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:47+00:00", "ms": 14179}
+{"i": 17, "reply": "A person (personal attack)", "in": 96, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:51+00:00", "ms": 18747}
+{"i": 16, "reply": "A person (personal attack)", "in": 90, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:52+00:00", "ms": 26154}
+{"i": 24, "reply": "A person (personal attack)", "in": 167, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:56+00:00", "ms": 4260}
+{"i": 11, "reply": "A country or geopolitical group", "in": 85, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:57+00:00", "ms": 47978}
+{"i": 22, "reply": "A political party or politician", "in": 88, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:57+00:00", "ms": 6311}
+{"i": 21, "reply": "A religion or religious group", "in": 209, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:58+00:00", "ms": 10861}
+{"i": 14, "reply": "A political party or politician", "in": 108, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:38:50+00:00", "ms": 27260}
+{"i": 19, "reply": "A person (personal attack)", "in": 113, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:39:09+00:00", "ms": 30426}
+{"i": 20, "reply": "A political party or politician", "in": 79, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:39:15+00:00", "ms": 31128}
+{"i": 26, "reply": "A country or geopolitical group", "in": 82, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:39:15+00:00", "ms": 18628}
+{"i": 4, "reply": "A political party or politician", "in": 86, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:39:19+00:00", "ms": 89954}
+{"i": 23, "reply": "A religion or religious group", "in": 86, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:39:15+00:00", "ms": 23986}
+{"i": 32, "reply": "A country or geopolitical group", "in": 86, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:39:27+00:00", "ms": 11228}
+{"i": 34, "reply": "A person (personal attack)", "in": 87, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:39:32+00:00", "ms": 5503}
+{"i": 35, "reply": "A country or geopolitical group", "in": 97, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:39:35+00:00", "ms": 2510}
+{"i": 25, "reply": "A person (personal attack)", "in": 85, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:39:41+00:00", "ms": 45267}
+{"i": 27, "reply": "A religion or religious group", "in": 84, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:39:43+00:00", "ms": 46471}
+{"i": 29, "reply": "A country or geopolitical group", "in": 140, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:39:44+00:00", "ms": 34914}
+{"i": 36, "reply": "A political party or politician", "in": 85, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:39:49+00:00", "ms": 14534}
+{"i": 31, "reply": "A person (personal attack)", "in": 83, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:39:57+00:00", "ms": 41414}
+{"i": 40, "reply": "A person (personal attack)", "in": 91, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:40:03+00:00", "ms": 14002}
+{"i": 38, "reply": "A religion or religious group", "in": 89, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:40:04+00:00", "ms": 20567}
+{"i": 30, "reply": "A political party or politician", "in": 82, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:40:05+00:00", "ms": 50085}
+{"i": 37, "reply": "A religion or religious group", "in": 82, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:40:09+00:00", "ms": 27905}
+{"i": 43, "reply": "A religion or religious group", "in": 88, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:40:25+00:00", "ms": 21703}
+{"i": 28, "reply": "A country or geopolitical group", "in": 114, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:40:28+00:00", "ms": 89480}
+{"i": 42, "reply": "A political party or politician", "in": 84, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:40:26+00:00", "ms": 22642}
+{"i": 41, "reply": "A political party or politician", "in": 194, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:40:37+00:00", "ms": 40179}
+{"i": 33, "reply": "A person (personal attack)", "in": 84, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:40:38+00:00", "ms": 78682}
+{"i": 48, "reply": "A political party or politician", "in": 85, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:40:52+00:00", "ms": 24066}
+{"i": 47, "reply": "A person (personal attack)", "in": 84, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:40:55+00:00", "ms": 29540}
+{"i": 44, "reply": "A person (personal attack)", "in": 90, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:41:04+00:00", "ms": 58794}
+{"i": 39, "reply": "A person (personal attack)", "in": 83, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:41:09+00:00", "ms": 85324}
+{"i": 49, "reply": "A person (personal attack)", "in": 85, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:41:14+00:00", "ms": 37544}
+{"i": 51, "reply": "A person (personal attack)", "in": 83, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:41:16+00:00", "ms": 23878}
+{"i": 46, "reply": "A person (personal attack)", "in": 88, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:41:18+00:00", "ms": 52977}
+{"i": 52, "reply": "A person (personal attack)", "in": 95, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:41:31+00:00", "ms": 35549}
+{"i": 50, "reply": "A person (personal attack)", "in": 97, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:41:31+00:00", "ms": 53466}
+{"i": 56, "reply": "A person (personal attack)", "in": 110, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:41:33+00:00", "ms": 17512}
+{"i": 53, "reply": "A person (personal attack)", "in": 89, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:41:32+00:00", "ms": 28342}
+{"i": 60, "reply": "A political party or politician", "in": 85, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:41:43+00:00", "ms": 10519}
+{"i": 45, "reply": "A religion or religious group", "in": 83, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:41:44+00:00", "ms": 95013}
+{"i": 63, "reply": "A religion or religious group", "in": 82, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:41:58+00:00", "ms": 13898}
+{"i": 57, "reply": "A country or geopolitical group", "in": 100, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:41:59+00:00", "ms": 40961}
+{"i": 61, "reply": "A person (personal attack)", "in": 179, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:42:02+00:00", "ms": 29185}
+{"i": 54, "reply": "A person (personal attack)", "in": 85, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:42:05+00:00", "ms": 55750}
+{"i": 58, "reply": "A person (personal attack)", "in": 80, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:42:16+00:00", "ms": 44659}
+{"i": 55, "reply": "A person (personal attack)", "in": 92, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:42:19+00:00", "ms": 64821}
+{"i": 59, "reply": "A political party or politician", "in": 94, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:42:28+00:00", "ms": 57179}
+{"i": 65, "reply": "A country or geopolitical group", "in": 116, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:42:31+00:00", "ms": 31405}
+{"i": 69, "reply": "A person (personal attack)", "in": 94, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:42:44+00:00", "ms": 24954}
+{"i": 64, "reply": "A political party or politician", "in": 86, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:42:44+00:00", "ms": 45825}
+{"i": 73, "reply": "A person (personal attack)", "in": 80, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:42:50+00:00", "ms": 6227}
+{"i": 70, "reply": "A country or geopolitical group", "in": 78, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:43:03+00:00", "ms": 34917}
+{"i": 72, "reply": "A person (personal attack)", "in": 90, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:43:04+00:00", "ms": 20295}
+{"i": 71, "reply": "A religion or religious group", "in": 100, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:43:19+00:00", "ms": 48633}
+{"i": 74, "reply": "A person (personal attack)", "in": 84, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:43:30+00:00", "ms": 39428}
+{"i": 75, "reply": "A political party or politician", "in": 86, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:43:31+00:00", "ms": 28039}
+{"i": 76, "reply": "A person (personal attack)", "in": 82, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:43:37+00:00", "ms": 32475}
+{"i": 68, "reply": "A political party or politician", "in": 89, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:43:39+00:00", "ms": 83607}
+{"i": 67, "reply": "A religion or religious group", "in": 149, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:43:38+00:00", "ms": 93481}
+{"i": 81, "reply": "A person (personal attack)", "in": 88, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:43:41+00:00", "ms": 2743}
+{"i": 66, "reply": "A political party or politician", "in": 91, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:43:44+00:00", "ms": 101175}
+{"i": 83, "reply": "A person (personal attack)", "in": 81, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:43:42+00:00", "ms": 1178}
+{"i": 80, "reply": "A person (personal attack)", "in": 96, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:43:58+00:00", "ms": 20789}
+{"i": 77, "reply": "A country or geopolitical group", "in": 79, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:44:05+00:00", "ms": 45161}
+{"i": 79, "reply": "A person (personal attack)", "in": 96, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:44:06+00:00", "ms": 34359}
+{"i": 82, "reply": "A person (personal attack)", "in": 104, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:44:07+00:00", "ms": 27565}
+{"i": 86, "reply": "A religion or religious group", "in": 80, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:44:10+00:00", "ms": 12435}
+{"i": 85, "reply": "A religion or religious group", "in": 87, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:44:14+00:00", "ms": 30516}
+{"i": 87, "reply": "A country or geopolitical group", "in": 178, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:44:26+00:00", "ms": 21043}
+{"i": 84, "reply": "A political party or politician", "in": 95, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:44:26+00:00", "ms": 43854}
+{"i": 88, "reply": "A country or geopolitical group", "in": 101, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:44:31+00:00", "ms": 25521}
+{"i": 91, "reply": "A country or geopolitical group", "in": 85, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:44:36+00:00", "ms": 22119}
+{"i": 90, "reply": "A political party or politician", "in": 89, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:44:50+00:00", "ms": 39585}
+{"i": 89, "reply": "A person (personal attack)", "in": 94, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:45:00+00:00", "ms": 53217}
+{"i": 78, "reply": "A country or geopolitical group", "in": 83, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:45:20+00:00", "ms": 109975}
+{"i": 94, "reply": "A country or geopolitical group", "in": 90, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:45:31+00:00", "ms": 59961}
+{"i": 97, "reply": "A person (personal attack)", "in": 93, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:45:32+00:00", "ms": 31844}
+{"i": 92, "reply": "A political party or politician", "in": 105, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:45:39+00:00", "ms": 73200}
+{"i": 93, "reply": "A religion or religious group", "in": 79, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:45:41+00:00", "ms": 75482}
+{"i": 62, "reply": "A country or geopolitical group", "in": 130, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:45:59+00:00", "ms": 255829}
+{"i": 101, "reply": "A country or geopolitical group", "in": 104, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:46:08+00:00", "ms": 28882}
+{"i": 100, "reply": "A political party or politician", "in": 82, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:46:18+00:00", "ms": 46370}
+{"i": 98, "reply": "A country or geopolitical group", "in": 87, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:46:20+00:00", "ms": 59905}
+{"i": 104, "reply": "None of the above", "in": 100, "out": 4, "model": "gemma-4-31b-it", "time": "2027-01-01T05:46:37+00:00", "ms": 28955}
+{"i": 99, "reply": "A person (personal attack)", "in": 90, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:46:44+00:00", "ms": 72506}
+{"i": 96, "reply": "A political party or politician", "in": 91, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:46:58+00:00", "ms": 128488}
+{"i": 102, "reply": "A person (personal attack)", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:47:04+00:00", "ms": 82212}
+{"i": 107, "reply": "A person (personal attack)", "in": 101, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:47:09+00:00", "ms": 32016}
+{"i": 108, "reply": "A political party or politician", "in": 85, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:47:16+00:00", "ms": 31937}
+{"i": 105, "reply": "A religion or religious group", "in": 106, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:47:17+00:00", "ms": 58386}
+{"i": 106, "reply": "A country or geopolitical group", "in": 79, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:47:44+00:00", "ms": 84456}
+{"i": 110, "reply": "A religion or religious group", "in": 100, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:47:55+00:00", "ms": 51394}
+{"i": 109, "reply": "A country or geopolitical group", "in": 91, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:47:58+00:00", "ms": 59713}
+{"i": 103, "reply": "A political party or politician", "in": 85, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:48:08+00:00", "ms": 129155}
+{"i": 111, "reply": "A person (personal attack)", "in": 83, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:48:20+00:00", "ms": 71850}
+{"i": 112, "reply": "A person (personal attack)", "in": 85, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:48:26+00:00", "ms": 69820}
+{"i": 115, "reply": "A person (personal attack)", "in": 101, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:48:28+00:00", "ms": 32495}
+{"i": 120, "reply": "A person (personal attack)", "in": 88, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:48:29+00:00", "ms": 1190}
+{"i": 113, "reply": "A religion or religious group", "in": 80, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:48:29+00:00", "ms": 72810}
+{"i": 95, "reply": "A person (personal attack)", "in": 90, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:48:39+00:00", "ms": 242639}
+{"i": 122, "reply": "A country or geopolitical group", "in": 89, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:48:59+00:00", "ms": 29376}
+{"i": 119, "reply": "A political party or politician", "in": 87, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:49:01+00:00", "ms": 35704}
+{"i": 116, "reply": "A person (personal attack)", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:49:02+00:00", "ms": 64388}
+{"i": 118, "reply": "A person (personal attack)", "in": 81, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:49:19+00:00", "ms": 58882}
+{"i": 123, "reply": "A person (personal attack)", "in": 93, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:49:23+00:00", "ms": 44558}
+{"i": 114, "reply": "A religion or religious group", "in": 81, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:49:26+00:00", "ms": 101502}
+{"i": 127, "reply": "A person (personal attack)", "in": 92, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:49:24+00:00", "ms": 4562}
+{"i": 126, "reply": "A political party or politician", "in": 98, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:49:43+00:00", "ms": 40444}
+{"i": 121, "reply": "A religion or religious group", "in": 97, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:49:44+00:00", "ms": 75384}
+{"i": 130, "reply": "A country or geopolitical group", "in": 154, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:49:48+00:00", "ms": 22888}
+{"i": 117, "reply": "A political party or politician", "in": 93, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:49:51+00:00", "ms": 103158}
+{"i": 128, "reply": "A country or geopolitical group", "in": 92, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:49:52+00:00", "ms": 28886}
+{"i": 133, "reply": "A person (personal attack)", "in": 94, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:50:10+00:00", "ms": 21863}
+{"i": 129, "reply": "A person (personal attack)", "in": 90, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:50:19+00:00", "ms": 54776}
+{"i": 135, "reply": "A person (personal attack)", "in": 84, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:50:19+00:00", "ms": 27089}
+{"i": 134, "reply": "A person (personal attack)", "in": 84, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:50:19+00:00", "ms": 28289}
+{"i": 138, "reply": "A religion or religious group", "in": 94, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:50:25+00:00", "ms": 5877}
+{"i": 136, "reply": "A political party or politician", "in": 105, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:50:39+00:00", "ms": 28884}
+{"i": 125, "reply": "A person (personal attack)", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:50:39+00:00", "ms": 98194}
+{"i": 137, "reply": "A political party or politician", "in": 87, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:50:43+00:00", "ms": 24717}
+{"i": 139, "reply": "A country or geopolitical group", "in": 89, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:50:44+00:00", "ms": 24831}
+{"i": 131, "reply": "A religion or religious group", "in": 82, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:50:44+00:00", "ms": 60988}
+{"i": 140, "reply": "A religion or religious group", "in": 91, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:50:50+00:00", "ms": 25274}
+{"i": 147, "reply": "A country or geopolitical group", "in": 124, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:50:53+00:00", "ms": 2886}
+{"i": 142, "reply": "A person (personal attack)", "in": 80, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:50:54+00:00", "ms": 14766}
+{"i": 124, "reply": "A country or geopolitical group", "in": 81, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:50:49+00:00", "ms": 110532}
+{"i": 143, "reply": "A person (personal attack)", "in": 84, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:51:06+00:00", "ms": 22987}
+{"i": 149, "reply": "A religion or religious group", "in": 95, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:51:08+00:00", "ms": 14082}
+{"i": 132, "reply": "A political party or politician", "in": 112, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:51:10+00:00", "ms": 85692}
+{"i": 141, "reply": "A person (personal attack)", "in": 98, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:51:13+00:00", "ms": 33561}
+{"i": 151, "reply": "A country or geopolitical group", "in": 134, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:51:15+00:00", "ms": 6379}
+{"i": 150, "reply": "A political party or politician", "in": 82, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:51:15+00:00", "ms": 8775}
+{"i": 153, "reply": "A country or geopolitical group", "in": 80, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:51:20+00:00", "ms": 7537}
+{"i": 144, "reply": "A person (personal attack)", "in": 95, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:51:27+00:00", "ms": 43609}
+{"i": 152, "reply": "A country or geopolitical group", "in": 88, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:51:27+00:00", "ms": 17493}
+{"i": 146, "reply": "A political party or politician", "in": 92, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:51:36+00:00", "ms": 47182}
+{"i": 156, "reply": "A person (personal attack)", "in": 81, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:51:50+00:00", "ms": 29733}
+{"i": 145, "reply": "A political party or politician", "in": 83, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:51:51+00:00", "ms": 66275}
+{"i": 154, "reply": "A person (personal attack)", "in": 89, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:51:59+00:00", "ms": 44726}
+{"i": 160, "reply": "A person (personal attack)", "in": 95, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:52:13+00:00", "ms": 22457}
+{"i": 159, "reply": "A country or geopolitical group", "in": 101, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:52:19+00:00", "ms": 42542}
+{"i": 157, "reply": "A person (personal attack)", "in": 87, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:52:20+00:00", "ms": 52545}
+{"i": 158, "reply": "A religion or religious group", "in": 84, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:52:20+00:00", "ms": 52770}
+{"i": 148, "reply": "A political party or politician", "in": 91, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:52:46+00:00", "ms": 113325}
+{"i": 161, "reply": "A person (personal attack)", "in": 85, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:52:48+00:00", "ms": 57259}
+{"i": 165, "reply": "A person (personal attack)", "in": 93, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:00+00:00", "ms": 39908}
+{"i": 163, "reply": "A person (personal attack)", "in": 125, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:00+00:00", "ms": 47514}
+{"i": 168, "reply": "A religion or religious group", "in": 87, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:11+00:00", "ms": 23429}
+{"i": 155, "reply": "A person (personal attack)", "in": 79, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:11+00:00", "ms": 116259}
+{"i": 164, "reply": "A person (personal attack)", "in": 85, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:14+00:00", "ms": 55237}
+{"i": 169, "reply": "A person (personal attack)", "in": 93, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:18+00:00", "ms": 18625}
+{"i": 162, "reply": "A religion or religious group", "in": 107, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:19+00:00", "ms": 80008}
+{"i": 172, "reply": "A political party or politician", "in": 92, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:22+00:00", "ms": 10827}
+{"i": 167, "reply": "A person (personal attack)", "in": 83, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:23+00:00", "ms": 36848}
+{"i": 166, "reply": "A political party or politician", "in": 88, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:26+00:00", "ms": 66336}
+{"i": 171, "reply": "A person (personal attack)", "in": 84, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:23+00:00", "ms": 12102}
+{"i": 173, "reply": "A political party or politician", "in": 112, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:37+00:00", "ms": 22875}
+{"i": 178, "reply": "A person (personal attack)", "in": 82, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:51+00:00", "ms": 28112}
+{"i": 170, "reply": "A person (personal attack)", "in": 103, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:52+00:00", "ms": 51833}
+{"i": 179, "reply": "A political party or politician", "in": 90, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:57+00:00", "ms": 30646}
+{"i": 174, "reply": "A political party or politician", "in": 81, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:57+00:00", "ms": 39121}
+{"i": 182, "reply": "A person (personal attack)", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:53:58+00:00", "ms": 5762}
+{"i": 175, "reply": "A person (personal attack)", "in": 90, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:54:04+00:00", "ms": 44658}
+{"i": 184, "reply": "A religion or religious group", "in": 86, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:54:04+00:00", "ms": 6842}
+{"i": 176, "reply": "A country or geopolitical group", "in": 144, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:54:06+00:00", "ms": 43279}
+{"i": 181, "reply": "A political party or politician", "in": 97, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:54:12+00:00", "ms": 20891}
+{"i": 189, "reply": "A political party or politician", "in": 87, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:54:20+00:00", "ms": 7351}
+{"i": 183, "reply": "A religion or religious group", "in": 105, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:54:30+00:00", "ms": 32756}
+{"i": 177, "reply": "A country or geopolitical group", "in": 181, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:54:33+00:00", "ms": 69228}
+{"i": 190, "reply": "A country or geopolitical group", "in": 83, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:54:45+00:00", "ms": 24933}
+{"i": 187, "reply": "A political party or politician", "in": 94, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:54:48+00:00", "ms": 43355}
+{"i": 186, "reply": "A country or geopolitical group", "in": 88, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:54:59+00:00", "ms": 55390}
+{"i": 193, "reply": "A country or geopolitical group", "in": 84, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:55:15+00:00", "ms": 30097}
+{"i": 194, "reply": "A country or geopolitical group", "in": 117, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:55:15+00:00", "ms": 27235}
+{"i": 191, "reply": "A country or geopolitical group", "in": 86, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:55:22+00:00", "ms": 51931}
+{"i": 197, "reply": "A country or geopolitical group", "in": 92, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:55:37+00:00", "ms": 21618}
+{"i": 196, "reply": "A political party or politician", "in": 88, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:55:42+00:00", "ms": 27697}
+{"i": 180, "reply": "A person (personal attack)", "in": 93, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:55:44+00:00", "ms": 127171}
+{"i": 188, "reply": "A political party or politician", "in": 92, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:55:47+00:00", "ms": 101852}
+{"i": 195, "reply": "A country or geopolitical group", "in": 90, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:02+00:00", "ms": 62626}
+{"i": 200, "reply": "A person (personal attack)", "in": 83, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:02+00:00", "ms": 19744}
+{"i": 192, "reply": "A religion or religious group", "in": 102, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:07+00:00", "ms": 94689}
+{"i": 199, "reply": "A person (personal attack)", "in": 91, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:14+00:00", "ms": 37903}
+{"i": 203, "reply": "A person (personal attack)", "in": 98, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:14+00:00", "ms": 12395}
+{"i": 204, "reply": "A country or geopolitical group", "in": 102, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:15+00:00", "ms": 12457}
+{"i": 207, "reply": "A person (personal attack)", "in": 83, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:21+00:00", "ms": 6108}
+{"i": 198, "reply": "A person (personal attack)", "in": 109, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:19+00:00", "ms": 57538}
+{"i": 208, "reply": "A person (personal attack)", "in": 89, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:26+00:00", "ms": 11637}
+{"i": 201, "reply": "A religion or religious group", "in": 99, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:20+00:00", "ms": 35502}
+{"i": 209, "reply": "A person (personal attack)", "in": 95, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:37+00:00", "ms": 17588}
+{"i": 211, "reply": "A person (personal attack)", "in": 89, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:49+00:00", "ms": 28732}
+{"i": 213, "reply": "A political party or politician", "in": 86, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:50+00:00", "ms": 13555}
+{"i": 202, "reply": "A person (personal attack)", "in": 93, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:51+00:00", "ms": 63160}
+{"i": 210, "reply": "A country or geopolitical group", "in": 81, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:55+00:00", "ms": 35653}
+{"i": 205, "reply": "A country or geopolitical group", "in": 81, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:56:58+00:00", "ms": 50720}
+{"i": 217, "reply": "A person (personal attack)", "in": 79, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:57:28+00:00", "ms": 32321}
+{"i": 218, "reply": "A country or geopolitical group", "in": 91, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:57:30+00:00", "ms": 32014}
+{"i": 216, "reply": "A religion or religious group", "in": 86, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:57:31+00:00", "ms": 40794}
+{"i": 185, "reply": "A person (personal attack)", "in": 87, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:57:29+00:00", "ms": 211790}
+{"i": 219, "reply": "A country or geopolitical group", "in": 84, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:57:34+00:00", "ms": 5799}
+{"i": 220, "reply": "A country or geopolitical group", "in": 101, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:57:36+00:00", "ms": 7197}
+{"i": 206, "reply": "A political party or politician", "in": 87, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:57:29+00:00", "ms": 74086}
+{"i": 215, "reply": "A person (personal attack)", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:57:39+00:00", "ms": 48436}
+{"i": 214, "reply": "A person (personal attack)", "in": 92, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:57:51+00:00", "ms": 61725}
+{"i": 226, "reply": "A political party or politician", "in": 89, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:57:52+00:00", "ms": 12656}
+{"i": 221, "reply": "A religion or religious group", "in": 92, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:57:58+00:00", "ms": 29017}
+{"i": 224, "reply": "A person (personal attack)", "in": 89, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:57:59+00:00", "ms": 25672}
+{"i": 227, "reply": "A person (personal attack)", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:58:01+00:00", "ms": 10358}
+{"i": 223, "reply": "A person (personal attack)", "in": 89, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:58:02+00:00", "ms": 30160}
+{"i": 212, "reply": "A country or geopolitical group", "in": 90, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:58:12+00:00", "ms": 105606}
+{"i": 228, "reply": "A political party or politician", "in": 87, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:58:30+00:00", "ms": 38414}
+{"i": 233, "reply": "A religion or religious group", "in": 92, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:58:35+00:00", "ms": 23144}
+{"i": 229, "reply": "A political party or politician", "in": 106, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:58:40+00:00", "ms": 41910}
+{"i": 231, "reply": "A religion or religious group", "in": 100, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:58:52+00:00", "ms": 50526}
+{"i": 235, "reply": "A religion or religious group", "in": 133, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:58:54+00:00", "ms": 19380}
+{"i": 236, "reply": "A person (personal attack)", "in": 114, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:59:05+00:00", "ms": 25100}
+{"i": 234, "reply": "A person (personal attack)", "in": 85, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:59:09+00:00", "ms": 39333}
+{"i": 230, "reply": "A person (personal attack)", "in": 112, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:59:12+00:00", "ms": 73128}
+{"i": 222, "reply": "A religion or religious group", "in": 90, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:59:13+00:00", "ms": 102819}
+{"i": 225, "reply": "A person (personal attack)", "in": 87, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:59:14+00:00", "ms": 98232}
+{"i": 238, "reply": "A person (personal attack)", "in": 85, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:59:21+00:00", "ms": 26362}
+{"i": 242, "reply": "A religion or religious group", "in": 87, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:59:26+00:00", "ms": 12989}
+{"i": 239, "reply": "A person (personal attack)", "in": 87, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:59:33+00:00", "ms": 27510}
+{"i": 232, "reply": "A country or geopolitical group", "in": 87, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:59:50+00:00", "ms": 108349}
+{"i": 240, "reply": "A person (personal attack)", "in": 132, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:59:54+00:00", "ms": 45183}
+{"i": 237, "reply": "A person (personal attack)", "in": 84, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:59:56+00:00", "ms": 64394}
+{"i": 244, "reply": "A person (personal attack)", "in": 92, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T05:59:58+00:00", "ms": 36894}
+{"i": 241, "reply": "A political party or politician", "in": 91, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T05:59:57+00:00", "ms": 44451}
+{"i": 246, "reply": "A country or geopolitical group", "in": 84, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:00:07+00:00", "ms": 34281}
+{"i": 245, "reply": "A country or geopolitical group", "in": 134, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:00:10+00:00", "ms": 44204}
+{"i": 248, "reply": "A country or geopolitical group", "in": 86, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:00:15+00:00", "ms": 20133}
+{"i": 251, "reply": "A religion or religious group", "in": 113, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:00:15+00:00", "ms": 17282}
+{"i": 253, "reply": "A person (personal attack)", "in": 91, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:00:27+00:00", "ms": 16842}
+{"i": 255, "reply": "A political party or politician", "in": 106, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:00:27+00:00", "ms": 12445}
+{"i": 257, "reply": "A religion or religious group", "in": 95, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:00:45+00:00", "ms": 17687}
+{"i": 249, "reply": "A political party or politician", "in": 87, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:00:47+00:00", "ms": 50587}
+{"i": 243, "reply": "A religion or religious group", "in": 100, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:00:48+00:00", "ms": 94133}
+{"i": 250, "reply": "A person (personal attack)", "in": 102, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:00:45+00:00", "ms": 48273}
+{"i": 247, "reply": "None of the above", "in": 105, "out": 4, "model": "gemma-4-31b-it", "time": "2027-01-01T06:00:48+00:00", "ms": 57960}
+{"i": 258, "reply": "A religion or religious group", "in": 81, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:00+00:00", "ms": 14951}
+{"i": 254, "reply": "A political party or politician", "in": 82, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:01+00:00", "ms": 46835}
+{"i": 262, "reply": "A political party or politician", "in": 100, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:03+00:00", "ms": 14898}
+{"i": 260, "reply": "A religion or religious group", "in": 96, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:11+00:00", "ms": 23656}
+{"i": 252, "reply": "A religion or religious group", "in": 91, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:13+00:00", "ms": 65458}
+{"i": 259, "reply": "A person (personal attack)", "in": 90, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:15+00:00", "ms": 29889}
+{"i": 265, "reply": "A religion or religious group", "in": 90, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:21+00:00", "ms": 17625}
+{"i": 264, "reply": "A person (personal attack)", "in": 82, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:21+00:00", "ms": 19274}
+{"i": 261, "reply": "A person (personal attack)", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:29+00:00", "ms": 41283}
+{"i": 256, "reply": "A person (personal attack)", "in": 94, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:30+00:00", "ms": 63113}
+{"i": 270, "reply": "A person (personal attack)", "in": 95, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:35+00:00", "ms": 13904}
+{"i": 268, "reply": "A person (personal attack)", "in": 88, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:37+00:00", "ms": 22388}
+{"i": 269, "reply": "A religion or religious group", "in": 84, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:48+00:00", "ms": 27060}
+{"i": 271, "reply": "A political party or politician", "in": 88, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:52+00:00", "ms": 23231}
+{"i": 267, "reply": "A political party or politician", "in": 88, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:54+00:00", "ms": 41535}
+{"i": 273, "reply": "A person (personal attack)", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:01:54+00:00", "ms": 19328}
+{"i": 274, "reply": "A country or geopolitical group", "in": 89, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:02:20+00:00", "ms": 42573}
+{"i": 272, "reply": "A political party or politician", "in": 100, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:02:21+00:00", "ms": 51174}
+{"i": 263, "reply": "A country or geopolitical group", "in": 96, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:02:34+00:00", "ms": 94211}
+{"i": 275, "reply": "A person (personal attack)", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:02:49+00:00", "ms": 61530}
+{"i": 266, "reply": "A person (personal attack)", "in": 81, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:02:50+00:00", "ms": 99196}
+{"i": 278, "reply": "A political party or politician", "in": 80, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:02:55+00:00", "ms": 60322}
+{"i": 283, "reply": "A religion or religious group", "in": 91, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:03:05+00:00", "ms": 15036}
+{"i": 276, "reply": "A person (personal attack)", "in": 89, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:03:07+00:00", "ms": 75113}
+{"i": 277, "reply": "A religion or religious group", "in": 124, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:03:12+00:00", "ms": 78192}
+{"i": 282, "reply": "A person (personal attack)", "in": 87, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:03:12+00:00", "ms": 23269}
+{"i": 280, "reply": "A person (personal attack)", "in": 95, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:03:15+00:00", "ms": 53587}
+{"i": 281, "reply": "A political party or politician", "in": 95, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:03:28+00:00", "ms": 54232}
+{"i": 289, "reply": "A person (personal attack)", "in": 79, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:03:37+00:00", "ms": 22746}
+{"i": 287, "reply": "A political party or politician", "in": 86, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:03:45+00:00", "ms": 32501}
+{"i": 284, "reply": "A person (personal attack)", "in": 89, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:03:49+00:00", "ms": 54616}
+{"i": 279, "reply": "A religion or religious group", "in": 101, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:03:50+00:00", "ms": 89723}
+{"i": 292, "reply": "A religion or religious group", "in": 115, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:03:57+00:00", "ms": 12109}
+{"i": 293, "reply": "A political party or politician", "in": 212, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:04:00+00:00", "ms": 11207}
+{"i": 286, "reply": "None of the above", "in": 112, "out": 4, "model": "gemma-4-31b-it", "time": "2027-01-01T06:04:12+00:00", "ms": 64230}
+{"i": 288, "reply": "A religion or religious group", "in": 95, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:04:14+00:00", "ms": 61511}
+{"i": 296, "reply": "A country or geopolitical group", "in": 90, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:04:20+00:00", "ms": 20022}
+{"i": 285, "reply": "A country or geopolitical group", "in": 144, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:04:26+00:00", "ms": 81449}
+{"i": 294, "reply": "A political party or politician", "in": 96, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:04:28+00:00", "ms": 37833}
+{"i": 297, "reply": "A country or geopolitical group", "in": 101, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:04:39+00:00", "ms": 26897}
+{"i": 298, "reply": "A person (personal attack)", "in": 83, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:04:39+00:00", "ms": 25028}
+{"i": 299, "reply": "A person (personal attack)", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:04:43+00:00", "ms": 22289}
+{"i": 295, "reply": "A political party or politician", "in": 101, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:04:46+00:00", "ms": 49099}
+{"i": 290, "reply": "A person (personal attack)", "in": 82, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:04:49+00:00", "ms": 80529}
+{"i": 300, "reply": "A country or geopolitical group", "in": 138, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:04:57+00:00", "ms": 30374}
+{"i": 305, "reply": "A political party or politician", "in": 96, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:05:22+00:00", "ms": 36128}
+{"i": 291, "reply": "A political party or politician", "in": 86, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:05:31+00:00", "ms": 113259}
+{"i": 301, "reply": "A religion or religious group", "in": 137, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:05:32+00:00", "ms": 64168}
+{"i": 308, "reply": "A country or geopolitical group", "in": 86, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:05:38+00:00", "ms": 16482}
+{"i": 307, "reply": "A country or geopolitical group", "in": 116, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:05:52+00:00", "ms": 55174}
+{"i": 302, "reply": "A religion or religious group", "in": 97, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:06:08+00:00", "ms": 89869}
+{"i": 310, "reply": "A political party or politician", "in": 92, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:06:13+00:00", "ms": 41756}
+{"i": 303, "reply": "A country or geopolitical group", "in": 93, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:06:13+00:00", "ms": 94478}
+{"i": 312, "reply": "A person (personal attack)", "in": 89, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:06:31+00:00", "ms": 38817}
+{"i": 306, "reply": "A person (personal attack)", "in": 85, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:06:33+00:00", "ms": 104106}
+{"i": 309, "reply": "A country or geopolitical group", "in": 109, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:06:35+00:00", "ms": 63883}
+{"i": 317, "reply": "A religion or religious group", "in": 101, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:06:49+00:00", "ms": 15604}
+{"i": 313, "reply": "A person (personal attack)", "in": 152, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:07:16+00:00", "ms": 67093}
+{"i": 314, "reply": "A person (personal attack)", "in": 94, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:07:21+00:00", "ms": 67919}
+{"i": 316, "reply": "None of the above", "in": 91, "out": 4, "model": "gemma-4-31b-it", "time": "2027-01-01T06:07:25+00:00", "ms": 54510}
+{"i": 315, "reply": "A religion or religious group", "in": 92, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:08:06+00:00", "ms": 112768}
+{"i": 319, "reply": "A political party or politician", "in": 90, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:08:09+00:00", "ms": 80224}
+{"i": 321, "reply": "A political party or politician", "in": 153, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:08:13+00:00", "ms": 51777}
+{"i": 322, "reply": "A religion or religious group", "in": 99, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:08:20+00:00", "ms": 54663}
+{"i": 311, "reply": "A political party or politician", "in": 84, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:08:20+00:00", "ms": 161482}
+{"i": 304, "reply": "A political party or politician", "in": 88, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:08:30+00:00", "ms": 226808}
+{"i": 318, "reply": "A person (personal attack)", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:08:39+00:00", "ms": 124059}
+{"i": 324, "reply": "A political party or politician", "in": 200, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:08:39+00:00", "ms": 30373}
+{"i": 326, "reply": "A person (personal attack)", "in": 83, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:08:45+00:00", "ms": 25183}
+{"i": 328, "reply": "A country or geopolitical group", "in": 96, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:08:50+00:00", "ms": 20190}
+{"i": 320, "reply": "A political party or politician", "in": 91, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:09:12+00:00", "ms": 116078}
+{"i": 329, "reply": "A person (personal attack)", "in": 92, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:09:26+00:00", "ms": 47568}
+{"i": 323, "reply": "A person (personal attack)", "in": 89, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:09:27+00:00", "ms": 81193}
+{"i": 327, "reply": "A religion or religious group", "in": 89, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:09:29+00:00", "ms": 69382}
+{"i": 325, "reply": "A person (personal attack)", "in": 92, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:09:31+00:00", "ms": 78112}
+{"i": 331, "reply": "A country or geopolitical group", "in": 91, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:09:32+00:00", "ms": 47347}
+{"i": 330, "reply": "A person (personal attack)", "in": 84, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:09:49+00:00", "ms": 70012}
+{"i": 333, "reply": "A religion or religious group", "in": 94, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:09:50+00:00", "ms": 38198}
+{"i": 332, "reply": "None of the above", "in": 111, "out": 4, "model": "gemma-4-31b-it", "time": "2027-01-01T06:09:55+00:00", "ms": 65527}
+{"i": 337, "reply": "A person (personal attack)", "in": 84, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:10:22+00:00", "ms": 51025}
+{"i": 334, "reply": "A political party or politician", "in": 198, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:10:27+00:00", "ms": 60422}
+{"i": 335, "reply": "A political party or politician", "in": 111, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:10:30+00:00", "ms": 62659}
+{"i": 341, "reply": "A religion or religious group", "in": 92, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:10:34+00:00", "ms": 38305}
+{"i": 344, "reply": "A political party or politician", "in": 91, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:10:50+00:00", "ms": 20143}
+{"i": 343, "reply": "A country or geopolitical group", "in": 88, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:11:12+00:00", "ms": 45444}
+{"i": 338, "reply": "A person (personal attack)", "in": 86, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:11:31+00:00", "ms": 118368}
+{"i": 345, "reply": "A person (personal attack)", "in": 84, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:11:38+00:00", "ms": 64064}
+{"i": 340, "reply": "A political party or politician", "in": 82, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:11:40+00:00", "ms": 110149}
+{"i": 347, "reply": "A person (personal attack)", "in": 80, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:11:43+00:00", "ms": 30947}
+{"i": 342, "reply": "A political party or politician", "in": 96, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:11:50+00:00", "ms": 87971}
+{"i": 351, "reply": "A religion or religious group", "in": 84, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:11:56+00:00", "ms": 12593}
+{"i": 346, "reply": "A political party or politician", "in": 84, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:12:10+00:00", "ms": 79570}
+{"i": 349, "reply": "A person (personal attack)", "in": 105, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:12:11+00:00", "ms": 33569}
+{"i": 336, "reply": "A political party or politician", "in": 88, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:12:11+00:00", "ms": 161934}
+{"i": 350, "reply": "A political party or politician", "in": 87, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:12:30+00:00", "ms": 50188}
+{"i": 355, "reply": "A political party or politician", "in": 91, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:12:31+00:00", "ms": 19464}
+{"i": 354, "reply": "A country or geopolitical group", "in": 100, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:12:33+00:00", "ms": 23639}
+{"i": 356, "reply": "A person (personal attack)", "in": 85, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:12:46+00:00", "ms": 35097}
+{"i": 359, "reply": "A political party or politician", "in": 91, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:12:49+00:00", "ms": 15201}
+{"i": 348, "reply": "A political party or politician", "in": 101, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:13:03+00:00", "ms": 92574}
+{"i": 361, "reply": "A political party or politician", "in": 95, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:13:10+00:00", "ms": 21167}
+{"i": 360, "reply": "A country or geopolitical group", "in": 84, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:13:13+00:00", "ms": 26930}
+{"i": 362, "reply": "A person (personal attack)", "in": 87, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:13:14+00:00", "ms": 11128}
+{"i": 357, "reply": "A religion or religious group", "in": 99, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:13:19+00:00", "ms": 48679}
+{"i": 358, "reply": "A country or geopolitical group", "in": 90, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:13:21+00:00", "ms": 49965}
+{"i": 363, "reply": "A political party or politician", "in": 106, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:13:27+00:00", "ms": 16792}
+{"i": 364, "reply": "A religion or religious group", "in": 81, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:13:36+00:00", "ms": 22388}
+{"i": 368, "reply": "A political party or politician", "in": 84, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:13:36+00:00", "ms": 9660}
+{"i": 352, "reply": "A person (personal attack)", "in": 89, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:13:40+00:00", "ms": 110025}
+{"i": 353, "reply": "A political party or politician", "in": 90, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:13:45+00:00", "ms": 109231}
+{"i": 339, "reply": "A political party or politician", "in": 104, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:13:45+00:00", "ms": 235682}
+{"i": 367, "reply": "A religion or religious group", "in": 79, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:13:52+00:00", "ms": 31132}
+{"i": 370, "reply": "A political party or politician", "in": 95, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:14:09+00:00", "ms": 32479}
+{"i": 366, "reply": "A political party or politician", "in": 99, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:14:09+00:00", "ms": 50655}
+{"i": 372, "reply": "A person (personal attack)", "in": 90, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:14:09+00:00", "ms": 24405}
+{"i": 373, "reply": "A religion or religious group", "in": 90, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:14:10+00:00", "ms": 24537}
+{"i": 371, "reply": "A religion or religious group", "in": 88, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:14:09+00:00", "ms": 28607}
+{"i": 365, "reply": "A religion or religious group", "in": 199, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:14:10+00:00", "ms": 55377}
+{"i": 374, "reply": "A political party or politician", "in": 80, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:14:25+00:00", "ms": 33035}
+{"i": 381, "reply": "None of the above", "in": 173, "out": 4, "model": "gemma-4-31b-it", "time": "2027-01-01T06:14:32+00:00", "ms": 7458}
+{"i": 377, "reply": "A person (personal attack)", "in": 88, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:14:33+00:00", "ms": 23586}
+{"i": 378, "reply": "A person (personal attack)", "in": 92, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:14:34+00:00", "ms": 24339}
+{"i": 380, "reply": "A religion or religious group", "in": 96, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:14:48+00:00", "ms": 38361}
+{"i": 383, "reply": "A political party or politician", "in": 80, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:14:50+00:00", "ms": 17456}
+{"i": 369, "reply": "A political party or politician", "in": 93, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:14:54+00:00", "ms": 78573}
+{"i": 385, "reply": "A political party or politician", "in": 123, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:15:05+00:00", "ms": 16914}
+{"i": 375, "reply": "A political party or politician", "in": 83, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:15:16+00:00", "ms": 66986}
+{"i": 389, "reply": "A country or geopolitical group", "in": 78, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:15:25+00:00", "ms": 9687}
+{"i": 386, "reply": "A person (personal attack)", "in": 109, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:15:39+00:00", "ms": 48278}
+{"i": 384, "reply": "A country or geopolitical group", "in": 99, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:15:40+00:00", "ms": 66408}
+{"i": 390, "reply": "A political party or politician", "in": 97, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:15:51+00:00", "ms": 25404}
+{"i": 382, "reply": "A person (personal attack)", "in": 89, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:15:52+00:00", "ms": 79468}
+{"i": 388, "reply": "A political party or politician", "in": 159, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:15:55+00:00", "ms": 50345}
+{"i": 391, "reply": "A political party or politician", "in": 86, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:16:23+00:00", "ms": 44895}
+{"i": 387, "reply": "A person (personal attack)", "in": 89, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:16:38+00:00", "ms": 103743}
+{"i": 393, "reply": "A person (personal attack)", "in": 88, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:16:54+00:00", "ms": 62742}
+{"i": 392, "reply": "A country or geopolitical group", "in": 95, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:16:55+00:00", "ms": 74944}
+{"i": 379, "reply": "A political party or politician", "in": 96, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:16:58+00:00", "ms": 168556}
+{"i": 394, "reply": "A political party or politician", "in": 91, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:17:01+00:00", "ms": 69013}
+{"i": 398, "reply": "A person (personal attack)", "in": 83, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:17:12+00:00", "ms": 18258}
+{"i": 397, "reply": "A person (personal attack)", "in": 134, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:17:13+00:00", "ms": 35035}
+{"i": 376, "reply": "A person (personal attack)", "in": 80, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:17:21+00:00", "ms": 191836}
+{"i": 399, "reply": "A person (personal attack)", "in": 95, "out": 6, "model": "gemma-4-31b-it", "time": "2027-01-01T06:17:52+00:00", "ms": 56610}
+{"i": 395, "reply": "A religion or religious group", "in": 100, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:18:17+00:00", "ms": 141790}
+{"i": 396, "reply": "A country or geopolitical group", "in": 173, "out": 5, "model": "gemma-4-31b-it", "time": "2027-01-01T06:19:50+00:00", "ms": 206907}

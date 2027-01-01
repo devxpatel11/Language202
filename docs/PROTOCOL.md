@@ -28,7 +28,7 @@ This is a dated internal protocol, not an external pre-registration. When it was
 * H1 now uses the best of three local models, which is stricter: 14 of 16 cells instead of 15.
 * H2 is tested against both capable models with permutation p values and a Holm correction over the six tests (`src/resources.py`). One uncorrected p value is 0.02 (encoder against Qwen); corrected it is 0.14.
 * Routing results for the frozen-embedding recipe, computed before but not reported, are now in the paper because they differ from the encoder's.
-* No hosted model has been run yet.
+* No hosted model had been run when this entry was written (Gemma 4 31B followed, see below).
 
 ## Planned next run (written 30 Dec 2026, before the run)
 
@@ -61,3 +61,5 @@ This is a dated internal protocol, not an external pre-registration. When it was
 * H2 now has nine tests (three LLMs, three recipes) and the Holm correction is over all nine.
 * Equation (2) is checked again by predicting n* against this model from the curves already fitted.
 * The label-error scenarios are run against it with the same disputed items as before (those on which Gemma 3 4B and Qwen3 8B agree against the gold label).
+
+Added on 1 Jan 2027 after the scores of Gemma 4 31B were seen: the rank correlation between n* and the distance from the LLM to the small model's score at the largest budget (`order` in `results/theory.json`). It is reported as unplanned.

@@ -1,0 +1,400 @@
+{"i": 1, "reply": "State news (Kerala)", "in": 108, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:01:42+00:00", "ms": 7601}
+{"i": 10, "reply": "State news (Kerala)", "in": 108, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:11+00:00", "ms": 4918}
+{"i": 3, "reply": "Lifestyle", "in": 95, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:06+00:00", "ms": 26580}
+{"i": 7, "reply": "Crime", "in": 115, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:06+00:00", "ms": 17586}
+{"i": 15, "reply": "Sports", "in": 142, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:16+00:00", "ms": 5282}
+{"i": 18, "reply": "State news (Kerala)", "in": 105, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:21+00:00", "ms": 2808}
+{"i": 2, "reply": "Gulf news (Middle East and expatriates)", "in": 117, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:08+00:00", "ms": 31502}
+{"i": 0, "reply": "Technology", "in": 117, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:18+00:00", "ms": 46059}
+{"i": 6, "reply": "State news (Kerala)", "in": 102, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:05+00:00", "ms": 18138}
+{"i": 20, "reply": "Entertainment", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:31+00:00", "ms": 1199}
+{"i": 12, "reply": "Technology", "in": 119, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:30+00:00", "ms": 21934}
+{"i": 19, "reply": "State news (Kerala)", "in": 120, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:36+00:00", "ms": 15332}
+{"i": 17, "reply": "Crime", "in": 118, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:38+00:00", "ms": 22220}
+{"i": 8, "reply": "Crime", "in": 124, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:38+00:00", "ms": 46964}
+{"i": 16, "reply": "Crime", "in": 112, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:30+00:00", "ms": 16333}
+{"i": 24, "reply": "International news", "in": 107, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:43+00:00", "ms": 10424}
+{"i": 22, "reply": "Crime", "in": 115, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:47+00:00", "ms": 16769}
+{"i": 27, "reply": "Editorial or opinion", "in": 102, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:51+00:00", "ms": 12540}
+{"i": 30, "reply": "Editorial or opinion", "in": 109, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:53+00:00", "ms": 8879}
+{"i": 29, "reply": "Entertainment", "in": 119, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:55+00:00", "ms": 11395}
+{"i": 26, "reply": "Crime", "in": 119, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:50+00:00", "ms": 14192}
+{"i": 28, "reply": "Sports", "in": 125, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:51+00:00", "ms": 11904}
+{"i": 31, "reply": "Crime", "in": 120, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:48+00:00", "ms": 1091}
+{"i": 32, "reply": "Gulf news (Middle East and expatriates)", "in": 121, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:50+00:00", "ms": 1357}
+{"i": 21, "reply": "Sports", "in": 123, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:33+00:00", "ms": 2986}
+{"i": 5, "reply": "Entertainment", "in": 129, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:08+00:00", "ms": 23738}
+{"i": 38, "reply": "National news (India)", "in": 108, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:12+00:00", "ms": 8235}
+{"i": 14, "reply": "Gulf news (Middle East and expatriates)", "in": 114, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:34+00:00", "ms": 25426}
+{"i": 34, "reply": "Gulf news (Middle East and expatriates)", "in": 163, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:17+00:00", "ms": 23128}
+{"i": 4, "reply": "State news (Kerala)", "in": 94, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:09+00:00", "ms": 27290}
+{"i": 25, "reply": "National news (India)", "in": 110, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:44+00:00", "ms": 9424}
+{"i": 9, "reply": "Technology", "in": 98, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:13+00:00", "ms": 8760}
+{"i": 36, "reply": "Technology", "in": 128, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:25+00:00", "ms": 26879}
+{"i": 11, "reply": "National news (India)", "in": 114, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:48+00:00", "ms": 41677}
+{"i": 23, "reply": "Gulf news (Middle East and expatriates)", "in": 113, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:31+00:00", "ms": 59793}
+{"i": 13, "reply": "Lifestyle", "in": 121, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:02:30+00:00", "ms": 21597}
+{"i": 35, "reply": "Entertainment", "in": 126, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:25+00:00", "ms": 29006}
+{"i": 42, "reply": "Gulf news (Middle East and expatriates)", "in": 131, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:33+00:00", "ms": 7718}
+{"i": 39, "reply": "Editorial or opinion", "in": 103, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:36+00:00", "ms": 30587}
+{"i": 37, "reply": "Sports", "in": 117, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:30+00:00", "ms": 28803}
+{"i": 41, "reply": "Editorial or opinion", "in": 106, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:44+00:00", "ms": 27622}
+{"i": 45, "reply": "Sports", "in": 121, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:45+00:00", "ms": 14549}
+{"i": 33, "reply": "Sports", "in": 130, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:52+00:00", "ms": 60509}
+{"i": 40, "reply": "International news", "in": 114, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:52+00:00", "ms": 40804}
+{"i": 47, "reply": "National news (India)", "in": 146, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:52+00:00", "ms": 16011}
+{"i": 43, "reply": "State news (Kerala)", "in": 93, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:53+00:00", "ms": 27248}
+{"i": 44, "reply": "Sports", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:52+00:00", "ms": 22131}
+{"i": 53, "reply": "Crime", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:03:57+00:00", "ms": 4717}
+{"i": 49, "reply": "International news", "in": 146, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:05+00:00", "ms": 19856}
+{"i": 50, "reply": "Gulf news (Middle East and expatriates)", "in": 94, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:07+00:00", "ms": 14921}
+{"i": 54, "reply": "International news", "in": 110, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:06+00:00", "ms": 13573}
+{"i": 46, "reply": "Crime", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:12+00:00", "ms": 39064}
+{"i": 56, "reply": "National news (India)", "in": 114, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:15+00:00", "ms": 10171}
+{"i": 59, "reply": "National news (India)", "in": 109, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:16+00:00", "ms": 9237}
+{"i": 62, "reply": "National news (India)", "in": 112, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:20+00:00", "ms": 4380}
+{"i": 51, "reply": "Technology", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:21+00:00", "ms": 29635}
+{"i": 48, "reply": "State news (Kerala)", "in": 102, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:24+00:00", "ms": 39240}
+{"i": 57, "reply": "Sports", "in": 98, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:24+00:00", "ms": 19281}
+{"i": 61, "reply": "Entertainment", "in": 124, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:22+00:00", "ms": 6407}
+{"i": 66, "reply": "International news", "in": 107, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:30+00:00", "ms": 6666}
+{"i": 55, "reply": "Lifestyle", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:05+00:00", "ms": 8148}
+{"i": 60, "reply": "National news (India)", "in": 128, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:36+00:00", "ms": 23895}
+{"i": 63, "reply": "Entertainment", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:38+00:00", "ms": 17908}
+{"i": 71, "reply": "International news", "in": 123, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:42+00:00", "ms": 3614}
+{"i": 69, "reply": "Entertainment", "in": 118, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:40+00:00", "ms": 9178}
+{"i": 67, "reply": "Crime", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:46+00:00", "ms": 21240}
+{"i": 70, "reply": "Lifestyle", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:47+00:00", "ms": 10748}
+{"i": 74, "reply": "Editorial or opinion", "in": 132, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:51+00:00", "ms": 4999}
+{"i": 72, "reply": "Entertainment", "in": 133, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:47+00:00", "ms": 7713}
+{"i": 52, "reply": "Entertainment", "in": 112, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:56+00:00", "ms": 63358}
+{"i": 64, "reply": "State news (Kerala)", "in": 119, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:04:30+00:00", "ms": 8968}
+{"i": 75, "reply": "Lifestyle", "in": 129, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:04+00:00", "ms": 17199}
+{"i": 79, "reply": "Sports", "in": 132, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:12+00:00", "ms": 8411}
+{"i": 68, "reply": "Crime", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:14+00:00", "ms": 44124}
+{"i": 58, "reply": "Gulf news (Middle East and expatriates)", "in": 103, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:17+00:00", "ms": 70589}
+{"i": 73, "reply": "National news (India)", "in": 126, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:22+00:00", "ms": 40320}
+{"i": 80, "reply": "State news (Kerala)", "in": 112, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:25+00:00", "ms": 13214}
+{"i": 83, "reply": "Editorial or opinion", "in": 99, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:29+00:00", "ms": 7267}
+{"i": 76, "reply": "Sports", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:31+00:00", "ms": 43978}
+{"i": 78, "reply": "Sports", "in": 130, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:32+00:00", "ms": 36255}
+{"i": 84, "reply": "Crime", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:33+00:00", "ms": 8084}
+{"i": 77, "reply": "Entertainment", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:34+00:00", "ms": 43574}
+{"i": 81, "reply": "State news (Kerala)", "in": 137, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:39+00:00", "ms": 24456}
+{"i": 88, "reply": "State news (Kerala)", "in": 118, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:46+00:00", "ms": 12634}
+{"i": 87, "reply": "International news", "in": 109, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:54+00:00", "ms": 22399}
+{"i": 86, "reply": "Technology", "in": 125, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:55+00:00", "ms": 23290}
+{"i": 82, "reply": "Technology", "in": 122, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:05:55+00:00", "ms": 38131}
+{"i": 92, "reply": "Technology", "in": 110, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:06:06+00:00", "ms": 11723}
+{"i": 90, "reply": "Technology", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:06:10+00:00", "ms": 30992}
+{"i": 95, "reply": "Technology", "in": 123, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:06:27+00:00", "ms": 21159}
+{"i": 93, "reply": "National news (India)", "in": 107, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:06:30+00:00", "ms": 35048}
+{"i": 85, "reply": "Gulf news (Middle East and expatriates)", "in": 118, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:06:34+00:00", "ms": 64215}
+{"i": 97, "reply": "Entertainment", "in": 97, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:06:42+00:00", "ms": 14748}
+{"i": 99, "reply": "Lifestyle", "in": 115, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:06:46+00:00", "ms": 11989}
+{"i": 101, "reply": "Crime", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:06:48+00:00", "ms": 2777}
+{"i": 100, "reply": "State news (Kerala)", "in": 107, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:06:52+00:00", "ms": 9875}
+{"i": 94, "reply": "National news (India)", "in": 126, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:06:57+00:00", "ms": 62462}
+{"i": 102, "reply": "Technology", "in": 132, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:07:17+00:00", "ms": 28855}
+{"i": 104, "reply": "Sports", "in": 101, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:07:17+00:00", "ms": 19909}
+{"i": 91, "reply": "International news", "in": 95, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:07:24+00:00", "ms": 98088}
+{"i": 89, "reply": "Lifestyle", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:07:24+00:00", "ms": 109957}
+{"i": 98, "reply": "Gulf news (Middle East and expatriates)", "in": 113, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:07:31+00:00", "ms": 61529}
+{"i": 103, "reply": "International news", "in": 121, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:07:32+00:00", "ms": 40557}
+{"i": 106, "reply": "Sports", "in": 97, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:07:41+00:00", "ms": 23640}
+{"i": 109, "reply": "National news (India)", "in": 129, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:07:43+00:00", "ms": 11441}
+{"i": 112, "reply": "Crime", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:07:46+00:00", "ms": 3468}
+{"i": 105, "reply": "Crime", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:12+00:00", "ms": 54598}
+{"i": 111, "reply": "Crime", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:17+00:00", "ms": 36011}
+{"i": 65, "reply": "Technology", "in": 116, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:18+00:00", "ms": 236633}
+{"i": 113, "reply": "Crime", "in": 98, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:18+00:00", "ms": 31488}
+{"i": 114, "reply": "International news", "in": 109, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:22+00:00", "ms": 10094}
+{"i": 118, "reply": "International news", "in": 105, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:33+00:00", "ms": 10939}
+{"i": 117, "reply": "National news (India)", "in": 119, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:39+00:00", "ms": 20693}
+{"i": 119, "reply": "State news (Kerala)", "in": 110, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:39+00:00", "ms": 6460}
+{"i": 120, "reply": "Sports", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:42+00:00", "ms": 3337}
+{"i": 121, "reply": "Sports", "in": 116, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:45+00:00", "ms": 5743}
+{"i": 123, "reply": "Entertainment", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:47+00:00", "ms": 5159}
+{"i": 125, "reply": "Entertainment", "in": 126, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:49+00:00", "ms": 1143}
+{"i": 127, "reply": "International news", "in": 119, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:52+00:00", "ms": 1885}
+{"i": 107, "reply": "Gulf news (Middle East and expatriates)", "in": 131, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:40+00:00", "ms": 75990}
+{"i": 122, "reply": "Editorial or opinion", "in": 130, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:57+00:00", "ms": 16668}
+{"i": 126, "reply": "National news (India)", "in": 128, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:08:50+00:00", "ms": 1293}
+{"i": 110, "reply": "Crime", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:09:08+00:00", "ms": 95607}
+{"i": 128, "reply": "Gulf news (Middle East and expatriates)", "in": 116, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:09:10+00:00", "ms": 17927}
+{"i": 131, "reply": "Entertainment", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:09:12+00:00", "ms": 2499}
+{"i": 108, "reply": "State news (Kerala)", "in": 123, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:09:35+00:00", "ms": 131220}
+{"i": 129, "reply": "Gulf news (Middle East and expatriates)", "in": 120, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:09:43+00:00", "ms": 46456}
+{"i": 115, "reply": "International news", "in": 132, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:09:44+00:00", "ms": 86711}
+{"i": 132, "reply": "International news", "in": 105, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:09:46+00:00", "ms": 34231}
+{"i": 133, "reply": "Crime", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:09:46+00:00", "ms": 10753}
+{"i": 116, "reply": "Entertainment", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:09:44+00:00", "ms": 86343}
+{"i": 124, "reply": "National news (India)", "in": 115, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:09:49+00:00", "ms": 63407}
+{"i": 137, "reply": "Sports", "in": 117, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:10:03+00:00", "ms": 16851}
+{"i": 135, "reply": "State news (Kerala)", "in": 125, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:10:07+00:00", "ms": 23847}
+{"i": 141, "reply": "Crime", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:10:10+00:00", "ms": 2963}
+{"i": 130, "reply": "State news (Kerala)", "in": 116, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:10:11+00:00", "ms": 62663}
+{"i": 139, "reply": "Sports", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:10:17+00:00", "ms": 28436}
+{"i": 140, "reply": "International news", "in": 105, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:10:17+00:00", "ms": 14003}
+{"i": 144, "reply": "National news (India)", "in": 125, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:10:26+00:00", "ms": 9435}
+{"i": 142, "reply": "Technology", "in": 119, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:10:28+00:00", "ms": 17483}
+{"i": 138, "reply": "State news (Kerala)", "in": 121, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:10:31+00:00", "ms": 44330}
+{"i": 145, "reply": "State news (Kerala)", "in": 140, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:10:38+00:00", "ms": 20786}
+{"i": 146, "reply": "State news (Kerala)", "in": 105, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:10:39+00:00", "ms": 12228}
+{"i": 150, "reply": "Crime", "in": 115, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:10:53+00:00", "ms": 14772}
+{"i": 147, "reply": "Lifestyle", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:10:58+00:00", "ms": 30080}
+{"i": 149, "reply": "Gulf news (Middle East and expatriates)", "in": 126, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:11:04+00:00", "ms": 25731}
+{"i": 136, "reply": "Crime", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:11:05+00:00", "ms": 81534}
+{"i": 148, "reply": "Entertainment", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:11:11+00:00", "ms": 39946}
+{"i": 155, "reply": "Gulf news (Middle East and expatriates)", "in": 105, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:11:19+00:00", "ms": 7884}
+{"i": 96, "reply": "Entertainment", "in": 99, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:11:30+00:00", "ms": 319930}
+{"i": 151, "reply": "State news (Kerala)", "in": 97, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:11:32+00:00", "ms": 38720}
+{"i": 143, "reply": "Gulf news (Middle East and expatriates)", "in": 114, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:11:33+00:00", "ms": 82523}
+{"i": 152, "reply": "International news", "in": 102, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:11:40+00:00", "ms": 42278}
+{"i": 159, "reply": "National news (India)", "in": 111, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:11:41+00:00", "ms": 8333}
+{"i": 158, "reply": "Gulf news (Middle East and expatriates)", "in": 120, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:11:46+00:00", "ms": 13802}
+{"i": 160, "reply": "Technology", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:11:51+00:00", "ms": 10378}
+{"i": 156, "reply": "Editorial or opinion", "in": 118, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:11:56+00:00", "ms": 37833}
+{"i": 161, "reply": "Editorial or opinion", "in": 105, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:12:04+00:00", "ms": 22287}
+{"i": 134, "reply": "National news (India)", "in": 112, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:12:04+00:00", "ms": 140781}
+{"i": 163, "reply": "Sports", "in": 120, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:12:06+00:00", "ms": 15003}
+{"i": 166, "reply": "Crime", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:12:11+00:00", "ms": 7041}
+{"i": 153, "reply": "International news", "in": 113, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:12:04+00:00", "ms": 60300}
+{"i": 164, "reply": "International news", "in": 108, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:12:20+00:00", "ms": 23148}
+{"i": 169, "reply": "Technology", "in": 115, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:12:26+00:00", "ms": 15018}
+{"i": 168, "reply": "International news", "in": 112, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:12:31+00:00", "ms": 24955}
+{"i": 162, "reply": "Editorial or opinion", "in": 101, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:12:33+00:00", "ms": 47121}
+{"i": 167, "reply": "Gulf news (Middle East and expatriates)", "in": 102, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:12:37+00:00", "ms": 32821}
+{"i": 172, "reply": "Technology", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:12:38+00:00", "ms": 7048}
+{"i": 170, "reply": "Crime", "in": 124, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:12:42+00:00", "ms": 22592}
+{"i": 171, "reply": "Technology", "in": 117, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:12:44+00:00", "ms": 18027}
+{"i": 154, "reply": "Sports", "in": 110, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:12:59+00:00", "ms": 113482}
+{"i": 157, "reply": "International news", "in": 103, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:00+00:00", "ms": 90620}
+{"i": 173, "reply": "Sports", "in": 120, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:04+00:00", "ms": 30623}
+{"i": 177, "reply": "Crime", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:17+00:00", "ms": 33230}
+{"i": 165, "reply": "Technology", "in": 121, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:28+00:00", "ms": 84237}
+{"i": 174, "reply": "State news (Kerala)", "in": 98, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:28+00:00", "ms": 51213}
+{"i": 181, "reply": "Gulf news (Middle East and expatriates)", "in": 116, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:31+00:00", "ms": 13569}
+{"i": 178, "reply": "Crime", "in": 109, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:31+00:00", "ms": 31860}
+{"i": 179, "reply": "International news", "in": 111, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:34+00:00", "ms": 33328}
+{"i": 180, "reply": "Sports", "in": 119, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:40+00:00", "ms": 35909}
+{"i": 185, "reply": "National news (India)", "in": 102, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:41+00:00", "ms": 10488}
+{"i": 186, "reply": "Editorial or opinion", "in": 101, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:42+00:00", "ms": 7818}
+{"i": 187, "reply": "Editorial or opinion", "in": 104, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:47+00:00", "ms": 7652}
+{"i": 184, "reply": "Technology", "in": 116, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:47+00:00", "ms": 16667}
+{"i": 176, "reply": "Lifestyle", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:49+00:00", "ms": 66590}
+{"i": 183, "reply": "National news (India)", "in": 150, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:57+00:00", "ms": 29124}
+{"i": 189, "reply": "Sports", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:13:58+00:00", "ms": 16538}
+{"i": 192, "reply": "Editorial or opinion", "in": 100, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:00+00:00", "ms": 11300}
+{"i": 193, "reply": "International news", "in": 115, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:07+00:00", "ms": 10111}
+{"i": 191, "reply": "Crime", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:08+00:00", "ms": 20387}
+{"i": 188, "reply": "National news (India)", "in": 115, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:12+00:00", "ms": 31032}
+{"i": 196, "reply": "International news", "in": 111, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:13+00:00", "ms": 5241}
+{"i": 198, "reply": "Technology", "in": 130, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:16+00:00", "ms": 3623}
+{"i": 199, "reply": "Crime", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:17+00:00", "ms": 4264}
+{"i": 195, "reply": "State news (Kerala)", "in": 135, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:25+00:00", "ms": 24563}
+{"i": 200, "reply": "Gulf news (Middle East and expatriates)", "in": 111, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:28+00:00", "ms": 12466}
+{"i": 194, "reply": "Entertainment", "in": 133, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:34+00:00", "ms": 35515}
+{"i": 201, "reply": "International news", "in": 136, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:35+00:00", "ms": 18006}
+{"i": 203, "reply": "Technology", "in": 126, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:39+00:00", "ms": 10542}
+{"i": 190, "reply": "State news (Kerala)", "in": 120, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:42+00:00", "ms": 54447}
+{"i": 175, "reply": "State news (Kerala)", "in": 115, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:42+00:00", "ms": 124681}
+{"i": 205, "reply": "Lifestyle", "in": 118, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:45+00:00", "ms": 10354}
+{"i": 209, "reply": "Lifestyle", "in": 100, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:54+00:00", "ms": 8377}
+{"i": 197, "reply": "Editorial or opinion", "in": 96, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:14:54+00:00", "ms": 45900}
+{"i": 182, "reply": "Lifestyle", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:15:02+00:00", "ms": 94203}
+{"i": 204, "reply": "Technology", "in": 127, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:15:09+00:00", "ms": 35461}
+{"i": 202, "reply": "National news (India)", "in": 121, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:15:17+00:00", "ms": 52236}
+{"i": 208, "reply": "Sports", "in": 112, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:15:27+00:00", "ms": 44474}
+{"i": 207, "reply": "International news", "in": 124, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:15:41+00:00", "ms": 58922}
+{"i": 215, "reply": "Editorial or opinion", "in": 102, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:15:41+00:00", "ms": 14047}
+{"i": 211, "reply": "Sports", "in": 121, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:15:42+00:00", "ms": 48555}
+{"i": 210, "reply": "Sports", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:15:48+00:00", "ms": 54236}
+{"i": 206, "reply": "Sports", "in": 124, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:15:49+00:00", "ms": 69740}
+{"i": 212, "reply": "International news", "in": 114, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:15:52+00:00", "ms": 49545}
+{"i": 214, "reply": "Crime", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:15:49+00:00", "ms": 32209}
+{"i": 222, "reply": "Crime", "in": 112, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:15:57+00:00", "ms": 5433}
+{"i": 218, "reply": "Editorial or opinion", "in": 114, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:00+00:00", "ms": 17993}
+{"i": 219, "reply": "Entertainment", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:04+00:00", "ms": 16143}
+{"i": 220, "reply": "Crime", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:05+00:00", "ms": 15967}
+{"i": 216, "reply": "International news", "in": 120, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:06+00:00", "ms": 25589}
+{"i": 221, "reply": "Technology", "in": 127, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:11+00:00", "ms": 21721}
+{"i": 213, "reply": "International news", "in": 112, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:05+00:00", "ms": 55512}
+{"i": 227, "reply": "State news (Kerala)", "in": 100, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:16+00:00", "ms": 10894}
+{"i": 225, "reply": "Editorial or opinion", "in": 120, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:20+00:00", "ms": 15954}
+{"i": 223, "reply": "State news (Kerala)", "in": 128, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:23+00:00", "ms": 26269}
+{"i": 229, "reply": "Entertainment", "in": 96, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:25+00:00", "ms": 14528}
+{"i": 228, "reply": "International news", "in": 126, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:34+00:00", "ms": 27701}
+{"i": 217, "reply": "Sports", "in": 126, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:34+00:00", "ms": 53368}
+{"i": 233, "reply": "State news (Kerala)", "in": 112, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:40+00:00", "ms": 15004}
+{"i": 230, "reply": "Sports", "in": 123, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:43+00:00", "ms": 26995}
+{"i": 234, "reply": "Gulf news (Middle East and expatriates)", "in": 129, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:43+00:00", "ms": 9128}
+{"i": 232, "reply": "State news (Kerala)", "in": 121, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:47+00:00", "ms": 23497}
+{"i": 236, "reply": "International news", "in": 135, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:49+00:00", "ms": 8172}
+{"i": 226, "reply": "National news (India)", "in": 128, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:16:47+00:00", "ms": 42450}
+{"i": 237, "reply": "State news (Kerala)", "in": 114, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:17:07+00:00", "ms": 24519}
+{"i": 238, "reply": "Sports", "in": 130, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:17:07+00:00", "ms": 24046}
+{"i": 239, "reply": "International news", "in": 105, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:17:10+00:00", "ms": 23297}
+{"i": 242, "reply": "International news", "in": 112, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:17:12+00:00", "ms": 5424}
+{"i": 240, "reply": "Crime", "in": 112, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:17:13+00:00", "ms": 25804}
+{"i": 245, "reply": "State news (Kerala)", "in": 114, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:17:27+00:00", "ms": 14211}
+{"i": 241, "reply": "Crime", "in": 118, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:17:31+00:00", "ms": 42465}
+{"i": 244, "reply": "State news (Kerala)", "in": 118, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:17:32+00:00", "ms": 21330}
+{"i": 243, "reply": "Sports", "in": 122, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:17:34+00:00", "ms": 26646}
+{"i": 246, "reply": "State news (Kerala)", "in": 120, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:17:54+00:00", "ms": 40805}
+{"i": 251, "reply": "Entertainment", "in": 110, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:17:58+00:00", "ms": 4224}
+{"i": 248, "reply": "Editorial or opinion", "in": 118, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:02+00:00", "ms": 30700}
+{"i": 231, "reply": "Crime", "in": 110, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:03+00:00", "ms": 102615}
+{"i": 250, "reply": "Sports", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:04+00:00", "ms": 30793}
+{"i": 252, "reply": "International news", "in": 103, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:02+00:00", "ms": 4148}
+{"i": 235, "reply": "Editorial or opinion", "in": 100, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:10+00:00", "ms": 95264}
+{"i": 255, "reply": "State news (Kerala)", "in": 117, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:10+00:00", "ms": 7778}
+{"i": 249, "reply": "Crime", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:14+00:00", "ms": 42778}
+{"i": 254, "reply": "Editorial or opinion", "in": 119, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:18+00:00", "ms": 15701}
+{"i": 253, "reply": "Entertainment", "in": 116, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:24+00:00", "ms": 22764}
+{"i": 258, "reply": "State news (Kerala)", "in": 113, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:29+00:00", "ms": 18409}
+{"i": 256, "reply": "State news (Kerala)", "in": 107, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:34+00:00", "ms": 29831}
+{"i": 257, "reply": "Entertainment", "in": 116, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:34+00:00", "ms": 24894}
+{"i": 259, "reply": "Technology", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:40+00:00", "ms": 25284}
+{"i": 260, "reply": "Technology", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:41+00:00", "ms": 22990}
+{"i": 247, "reply": "Sports", "in": 132, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:43+00:00", "ms": 76358}
+{"i": 269, "reply": "Crime", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:45+00:00", "ms": 2142}
+{"i": 264, "reply": "Sports", "in": 118, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:43+00:00", "ms": 8324}
+{"i": 268, "reply": "Crime", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:49+00:00", "ms": 6524}
+{"i": 263, "reply": "State news (Kerala)", "in": 116, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:42+00:00", "ms": 7540}
+{"i": 267, "reply": "Crime", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:18:49+00:00", "ms": 6655}
+{"i": 262, "reply": "Entertainment", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:01+00:00", "ms": 31839}
+{"i": 261, "reply": "International news", "in": 134, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:02+00:00", "ms": 37150}
+{"i": 271, "reply": "Editorial or opinion", "in": 91, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:07+00:00", "ms": 18696}
+{"i": 266, "reply": "Entertainment", "in": 131, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:08+00:00", "ms": 26837}
+{"i": 275, "reply": "Crime", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:11+00:00", "ms": 3920}
+{"i": 265, "reply": "Crime", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:11+00:00", "ms": 30982}
+{"i": 276, "reply": "International news", "in": 119, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:15+00:00", "ms": 7025}
+{"i": 272, "reply": "National news (India)", "in": 143, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:34+00:00", "ms": 45105}
+{"i": 270, "reply": "State news (Kerala)", "in": 119, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:36+00:00", "ms": 50641}
+{"i": 280, "reply": "State news (Kerala)", "in": 118, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:41+00:00", "ms": 6336}
+{"i": 279, "reply": "International news", "in": 112, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:43+00:00", "ms": 28695}
+{"i": 282, "reply": "Gulf news (Middle East and expatriates)", "in": 105, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:45+00:00", "ms": 4212}
+{"i": 277, "reply": "Editorial or opinion", "in": 95, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:55+00:00", "ms": 43897}
+{"i": 274, "reply": "Sports", "in": 108, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:56+00:00", "ms": 54241}
+{"i": 283, "reply": "National news (India)", "in": 104, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:59+00:00", "ms": 15703}
+{"i": 278, "reply": "International news", "in": 106, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:19:59+00:00", "ms": 47926}
+{"i": 286, "reply": "Editorial or opinion", "in": 125, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:04+00:00", "ms": 7667}
+{"i": 289, "reply": "Entertainment", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:05+00:00", "ms": 1215}
+{"i": 285, "reply": "Crime", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:07+00:00", "ms": 12365}
+{"i": 281, "reply": "National news (India)", "in": 126, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:08+00:00", "ms": 32015}
+{"i": 293, "reply": "Sports", "in": 118, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:12+00:00", "ms": 2706}
+{"i": 290, "reply": "Sports", "in": 127, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:13+00:00", "ms": 8238}
+{"i": 287, "reply": "International news", "in": 117, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:16+00:00", "ms": 16553}
+{"i": 273, "reply": "Lifestyle", "in": 123, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:09+00:00", "ms": 68769}
+{"i": 292, "reply": "State news (Kerala)", "in": 111, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:17+00:00", "ms": 9321}
+{"i": 284, "reply": "Crime", "in": 97, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:13+00:00", "ms": 27866}
+{"i": 298, "reply": "National news (India)", "in": 117, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:25+00:00", "ms": 9561}
+{"i": 288, "reply": "Technology", "in": 132, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:30+00:00", "ms": 31265}
+{"i": 299, "reply": "State news (Kerala)", "in": 117, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:31+00:00", "ms": 14321}
+{"i": 297, "reply": "Lifestyle", "in": 97, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:34+00:00", "ms": 18485}
+{"i": 302, "reply": "International news", "in": 133, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:35+00:00", "ms": 5168}
+{"i": 300, "reply": "Crime", "in": 128, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:34+00:00", "ms": 16830}
+{"i": 296, "reply": "Crime", "in": 117, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:40+00:00", "ms": 27409}
+{"i": 291, "reply": "Technology", "in": 132, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:17+00:00", "ms": 9662}
+{"i": 294, "reply": "State news (Kerala)", "in": 127, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:45+00:00", "ms": 33162}
+{"i": 305, "reply": "Crime", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:50+00:00", "ms": 15579}
+{"i": 307, "reply": "International news", "in": 121, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:50+00:00", "ms": 9425}
+{"i": 309, "reply": "Technology", "in": 117, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:52+00:00", "ms": 7068}
+{"i": 301, "reply": "Sports", "in": 127, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:42+00:00", "ms": 17003}
+{"i": 295, "reply": "Crime", "in": 123, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:15+00:00", "ms": 2247}
+{"i": 303, "reply": "Crime", "in": 112, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:20:58+00:00", "ms": 26641}
+{"i": 310, "reply": "State news (Kerala)", "in": 113, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:21:04+00:00", "ms": 14435}
+{"i": 308, "reply": "Editorial or opinion", "in": 100, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:21:08+00:00", "ms": 25759}
+{"i": 311, "reply": "National news (India)", "in": 120, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:21:24+00:00", "ms": 33940}
+{"i": 306, "reply": "Sports", "in": 127, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:21:35+00:00", "ms": 59682}
+{"i": 314, "reply": "Gulf news (Middle East and expatriates)", "in": 140, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:21:37+00:00", "ms": 32910}
+{"i": 317, "reply": "Technology", "in": 115, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:21:46+00:00", "ms": 10412}
+{"i": 313, "reply": "State news (Kerala)", "in": 119, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:21:46+00:00", "ms": 48536}
+{"i": 312, "reply": "Editorial or opinion", "in": 95, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:21:50+00:00", "ms": 57620}
+{"i": 320, "reply": "Crime", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:21:53+00:00", "ms": 6924}
+{"i": 318, "reply": "State news (Kerala)", "in": 99, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:21:55+00:00", "ms": 18428}
+{"i": 315, "reply": "Editorial or opinion", "in": 101, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:21:58+00:00", "ms": 49960}
+{"i": 304, "reply": "State news (Kerala)", "in": 117, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:22:02+00:00", "ms": 88714}
+{"i": 323, "reply": "International news", "in": 135, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:22:22+00:00", "ms": 27083}
+{"i": 316, "reply": "Entertainment", "in": 126, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:22:25+00:00", "ms": 61616}
+{"i": 325, "reply": "Entertainment", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:22:29+00:00", "ms": 27061}
+{"i": 324, "reply": "Gulf news (Middle East and expatriates)", "in": 128, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:22:30+00:00", "ms": 32278}
+{"i": 321, "reply": "Entertainment", "in": 116, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:22:35+00:00", "ms": 44712}
+{"i": 330, "reply": "National news (India)", "in": 118, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:22:37+00:00", "ms": 2527}
+{"i": 326, "reply": "Editorial or opinion", "in": 105, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:22:49+00:00", "ms": 26720}
+{"i": 322, "reply": "Gulf news (Middle East and expatriates)", "in": 138, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:22:50+00:00", "ms": 57212}
+{"i": 328, "reply": "Gulf news (Middle East and expatriates)", "in": 138, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:22:49+00:00", "ms": 19932}
+{"i": 332, "reply": "Entertainment", "in": 120, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:22:54+00:00", "ms": 4832}
+{"i": 333, "reply": "Sports", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:22:54+00:00", "ms": 5007}
+{"i": 329, "reply": "Lifestyle", "in": 99, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:22:59+00:00", "ms": 28854}
+{"i": 331, "reply": "State news (Kerala)", "in": 107, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:23:01+00:00", "ms": 24395}
+{"i": 335, "reply": "Lifestyle", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:23:05+00:00", "ms": 10948}
+{"i": 319, "reply": "Sports", "in": 103, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:23:05+00:00", "ms": 79336}
+{"i": 336, "reply": "Gulf news (Middle East and expatriates)", "in": 123, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:23:15+00:00", "ms": 21272}
+{"i": 337, "reply": "National news (India)", "in": 120, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:23:16+00:00", "ms": 16856}
+{"i": 339, "reply": "State news (Kerala)", "in": 133, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:23:31+00:00", "ms": 25995}
+{"i": 327, "reply": "International news", "in": 120, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:23:43+00:00", "ms": 77629}
+{"i": 344, "reply": "Crime", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:23:45+00:00", "ms": 2188}
+{"i": 334, "reply": "Crime", "in": 120, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:01+00:00", "ms": 70637}
+{"i": 342, "reply": "International news", "in": 102, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:05+00:00", "ms": 48851}
+{"i": 343, "reply": "International news", "in": 111, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:07+00:00", "ms": 36296}
+{"i": 346, "reply": "International news", "in": 103, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:07+00:00", "ms": 6491}
+{"i": 349, "reply": "Sports", "in": 123, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:09+00:00", "ms": 2154}
+{"i": 341, "reply": "Editorial or opinion", "in": 101, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:12+00:00", "ms": 56479}
+{"i": 340, "reply": "International news", "in": 133, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:11+00:00", "ms": 66155}
+{"i": 350, "reply": "Crime", "in": 126, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:19+00:00", "ms": 9462}
+{"i": 345, "reply": "State news (Kerala)", "in": 136, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:17+00:00", "ms": 32325}
+{"i": 348, "reply": "Lifestyle", "in": 115, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:24+00:00", "ms": 16657}
+{"i": 355, "reply": "State news (Kerala)", "in": 115, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:27+00:00", "ms": 3006}
+{"i": 351, "reply": "Entertainment", "in": 113, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:30+00:00", "ms": 19418}
+{"i": 356, "reply": "Gulf news (Middle East and expatriates)", "in": 107, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:37+00:00", "ms": 9914}
+{"i": 353, "reply": "State news (Kerala)", "in": 109, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:38+00:00", "ms": 20378}
+{"i": 359, "reply": "Crime", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:46+00:00", "ms": 8117}
+{"i": 357, "reply": "National news (India)", "in": 109, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:24:54+00:00", "ms": 23871}
+{"i": 352, "reply": "Entertainment", "in": 111, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:25:08+00:00", "ms": 55992}
+{"i": 354, "reply": "Sports", "in": 118, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:25:11+00:00", "ms": 51875}
+{"i": 347, "reply": "State news (Kerala)", "in": 119, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:25:11+00:00", "ms": 66402}
+{"i": 361, "reply": "Crime", "in": 121, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:25:16+00:00", "ms": 21418}
+{"i": 338, "reply": "Crime", "in": 123, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:25:21+00:00", "ms": 139746}
+{"i": 358, "reply": "National news (India)", "in": 98, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:25:24+00:00", "ms": 46789}
+{"i": 363, "reply": "Sports", "in": 110, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:25:31+00:00", "ms": 20435}
+{"i": 367, "reply": "National news (India)", "in": 122, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:25:34+00:00", "ms": 10618}
+{"i": 362, "reply": "Technology", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:25:35+00:00", "ms": 26720}
+{"i": 224, "reply": "State news (Kerala)", "in": 114, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:25:39+00:00", "ms": 578834}
+{"i": 360, "reply": "International news", "in": 105, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:25:40+00:00", "ms": 53941}
+{"i": 370, "reply": "National news (India)", "in": 116, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:25:57+00:00", "ms": 22326}
+{"i": 364, "reply": "National news (India)", "in": 113, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:00+00:00", "ms": 48622}
+{"i": 374, "reply": "Entertainment", "in": 121, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:06+00:00", "ms": 6222}
+{"i": 365, "reply": "Sports", "in": 128, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:08+00:00", "ms": 51772}
+{"i": 372, "reply": "Entertainment", "in": 124, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:12+00:00", "ms": 32129}
+{"i": 371, "reply": "Entertainment", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:13+00:00", "ms": 33602}
+{"i": 377, "reply": "Entertainment", "in": 106, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:15+00:00", "ms": 3120}
+{"i": 369, "reply": "Crime", "in": 115, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:22+00:00", "ms": 48217}
+{"i": 366, "reply": "International news", "in": 106, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:23+00:00", "ms": 61316}
+{"i": 373, "reply": "Technology", "in": 127, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:24+00:00", "ms": 26953}
+{"i": 375, "reply": "International news", "in": 113, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:35+00:00", "ms": 29041}
+{"i": 368, "reply": "State news (Kerala)", "in": 114, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:36+00:00", "ms": 64373}
+{"i": 378, "reply": "Crime", "in": 110, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:36+00:00", "ms": 23449}
+{"i": 380, "reply": "State news (Kerala)", "in": 96, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:43+00:00", "ms": 20843}
+{"i": 376, "reply": "Technology", "in": 130, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:54+00:00", "ms": 46063}
+{"i": 384, "reply": "Sports", "in": 112, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:56+00:00", "ms": 20075}
+{"i": 383, "reply": "Gulf news (Middle East and expatriates)", "in": 111, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:57+00:00", "ms": 22267}
+{"i": 389, "reply": "Entertainment", "in": 124, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:27:00+00:00", "ms": 4698}
+{"i": 381, "reply": "Gulf news (Middle East and expatriates)", "in": 125, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:57+00:00", "ms": 34264}
+{"i": 385, "reply": "Crime", "in": 134, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:57+00:00", "ms": 21288}
+{"i": 382, "reply": "Technology", "in": 114, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:26:56+00:00", "ms": 31676}
+{"i": 386, "reply": "Entertainment", "in": 124, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:27:10+00:00", "ms": 27054}
+{"i": 387, "reply": "State news (Kerala)", "in": 131, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:27:30+00:00", "ms": 36858}
+{"i": 394, "reply": "Crime", "in": 107, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:27:34+00:00", "ms": 24037}
+{"i": 388, "reply": "Editorial or opinion", "in": 95, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:27:43+00:00", "ms": 47674}
+{"i": 393, "reply": "Crime", "in": 125, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:27:44+00:00", "ms": 43436}
+{"i": 395, "reply": "International news", "in": 109, "out": 2, "model": "gemma-4-31b-it", "time": "2026-12-30T22:27:52+00:00", "ms": 21068}
+{"i": 379, "reply": "Sports", "in": 105, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:27:52+00:00", "ms": 96690}
+{"i": 391, "reply": "Editorial or opinion", "in": 111, "out": 3, "model": "gemma-4-31b-it", "time": "2026-12-30T22:28:04+00:00", "ms": 66816}
+{"i": 399, "reply": "Crime", "in": 128, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:28:06+00:00", "ms": 13972}
+{"i": 398, "reply": "Technology", "in": 112, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:28:10+00:00", "ms": 25801}
+{"i": 392, "reply": "State news (Kerala)", "in": 112, "out": 5, "model": "gemma-4-31b-it", "time": "2026-12-30T22:28:25+00:00", "ms": 87501}
+{"i": 390, "reply": "Gulf news (Middle East and expatriates)", "in": 148, "out": 9, "model": "gemma-4-31b-it", "time": "2026-12-30T22:28:34+00:00", "ms": 97573}
+{"i": 397, "reply": "Entertainment", "in": 129, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:28:46+00:00", "ms": 62813}
+{"i": 396, "reply": "Lifestyle", "in": 104, "out": 1, "model": "gemma-4-31b-it", "time": "2026-12-30T22:28:55+00:00", "ms": 80337}
