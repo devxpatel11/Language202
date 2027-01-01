@@ -53,3 +53,11 @@ This is a dated internal protocol, not an external pre-registration. When it was
 * The reviewer is Claude Opus 5.6 in an interactive session, the system that also made the frontier labels. **These are not human labels** and will never be described as such. One pass, no changes after scoring.
 * For each item it sees the text and two category names, the gold label and the LLMs' shared answer, in random order and without being told which is which. It answers 1 (only the first fits), 2 (only the second fits), B (both are defensible) or N (neither fits).
 * Reported: the share of each answer after unblinding, with 95% bootstrap intervals over items within cells. Known bias: a language model may side with other language models, so the share in favour of the LLMs is read as an upper estimate of gold errors. It is used only to judge which of the label-error scenarios in `src/label_noise.py` is plausible.
+
+## Fourth zero-shot model, written on 1 Jan 2027 before any of its scores were looked at
+
+* Gemma 4 31B (`gemma-4-31b-it`) through Google's free programming interface, `src/run_api.py`, same prompt and the same 400 items per cell as the local models, temperature 0, lowest reasoning setting the service accepts ("minimal"). The run began on 31 Dec 2026, stopped after 4,925 items and was resumed on 1 Jan 2027. At that point only the number of replies and whether they could be read had been checked.
+* It is reported in all 16 cells whatever it scores: macro-F1 with intervals, n* for every recipe, errors on place-based classes, and the cascade. It is an addition and does not enter H1, which was planned for the local models; the same comparison against it is reported as unplanned.
+* H2 now has nine tests (three LLMs, three recipes) and the Holm correction is over all nine.
+* Equation (2) is checked again by predicting n* against this model from the curves already fitted.
+* The label-error scenarios are run against it with the same disputed items as before (those on which Gemma 3 4B and Qwen3 8B agree against the gold label).
