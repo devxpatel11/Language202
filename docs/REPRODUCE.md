@@ -13,10 +13,10 @@ Run `bash scripts/get_data.sh` once, then `bash scripts/tables.sh`. The second c
 | H3, H4, Figure 5 (theory) | `src/theory.py` | `predictors.csv`, `powerlaw.csv`, `swap.csv`, `results/theory.json` |
 | Table 6 (frontier labels) | `src/analyze.py` | `frontier.csv` |
 | Figure 6 (error analysis) | `src/errors.py` | `errors.csv` |
-| Table C8 (prompts) | `src/prompts.py` | `prompts.csv` |
+| Table C9 (prompts) | `src/prompts.py` | `prompts.csv` |
 | Section 6.7 (baseline settings) | `src/run_classical.py --tune`, `src/baseline_check.py` | `tune_classical.csv`, `baseline_check.csv` |
 | Section 3.3 (class with one test item) | `src/small_class.py` | `small_class.csv` |
-| Section 6.7, Table C7 (wrong labels) | `src/label_noise.py` | `label_noise.csv` |
+| Section 6.7, Table C8 (wrong labels) | `src/label_noise.py` | `label_noise.csv` |
 | Section 6.7 (blind AI review of disputed labels) | `src/label_review.py draw`, then `score` | `label_review.csv`, `label_review_items.csv` |
 | Section 6.7 (SetFit) | `src/run_setfit.py`, `src/setfit_summary.py` | `setfit.csv` |
 | Table 7, Figure 7 (cost) | `src/cost.py` | `cost.csv`, `cost_mc.csv` |

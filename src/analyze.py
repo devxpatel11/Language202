@@ -9,7 +9,7 @@ def meanseed(F, g=rs):
     """Average over seeds; seeds are resampled with replacement in every bootstrap row except the observed one."""
     return (F*seed_weights(F.shape[1], len(F), g)).sum(1)
 ci = lambda v: tuple(np.quantile(v[1:], [.025, .975]))
-curve, llmrows, nstar, H1, H5, cal, acc100 = [], [], [], [], [], [], []
+curve, llmrows, nstar, H1, H5, cal, acc100, H1X = [], [], [], [], [], [], [], []
 for cell, c in CELLS.items():
     y, K = y_of(cell), len(c["labels"]); L = {}
     for k, tag in LLMS.items():
@@ -34,6 +34,7 @@ for cell, c in CELLS.items():
             nstar.append(dict(cell=cell, lang=ISO[c["lang"]], task=c["task"], method=m, llm=k, nstar=x[0], lo=q[0], med=q[1], hi=q[2], first=ns[0], last=ns[-1], F_llm=L[k][0]))
     if L:   # H1: best small recipe with at most 512 labels vs best zero-shot local LLM; the choice of recipe is redone in every resample
         s = np.max([v for (m, n), v in CV.items() if n <= 512 and m != "cnb"], 0); d = s-L["best"]; H1.append(dict(cell=cell, small=s[0], llm=L["best"][0], diff=d[0], lo=ci(d)[0], hi=ci(d)[1], p_noninf=(1+(d[1:] <= -MARGIN).sum())/B, p_sup=(1+(d[1:] <= 0).sum())/B))
+        for h in [k for k in L if k not in LOCAL and k != "best"]: dx = s-L[h]; H1X.append(dict(cell=cell, llm=h, small=s[0], llm_f1=L[h][0], diff=dx[0], lo=ci(dx)[0], hi=ci(dx)[1], p_noninf=(1+(dx[1:] <= -MARGIN).sum())/B, p_sup=(1+(dx[1:] <= 0).sum())/B, p_worse=(1+(dx[1:] >= 0).sum())/B))   # unplanned: the same comparison with each hosted model
         for r_, gen in [("gemma", rs)]+[(k, np.random.default_rng(SEED+10)) for k in LLMS if k not in ("gemma", "llama")]:   # H5: cascade, with each LLM as the second stage
             for m, n in [("ft", 256), ("e5", 256), ("lr", 256)]:
                 if (m, n) not in CV or r_ not in L: continue
@@ -57,4 +58,5 @@ for cell, c in CELLS.items():
 D = {"curves": curve, "llm": llmrows, "nstar": nstar, "h1": H1, "h5": H5, "calibration": cal, "frontier": acc100}
 D = {k: pd.DataFrame(v) for k, v in D.items()}
 if len(D["h1"]): D["h1"]["holm"] = holm(D["h1"].p_noninf); D["h1"]["holm_sup"] = holm(D["h1"].p_sup)
+if H1X: X = pd.DataFrame(H1X); X["holm"], X["holm_sup"], X["holm_worse"] = [X.groupby("llm")[c].transform(lambda p: holm(p)) for c in ("p_noninf", "p_sup", "p_worse")]; X.to_csv(T/"h1_hosted.csv", index=False)
 for k, v in D.items(): v.to_csv(T/f"{k}.csv", index=False)

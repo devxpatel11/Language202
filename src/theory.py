@@ -20,6 +20,10 @@ j = N[N.llm == "gemma"].merge(P, on=["cell","method"]); ok = (j["nstar"] > j["fi
 if "qwen" in set(N.llm):
     z = N[N.llm == "gemma"].merge(N[N.llm == "qwen"], on=["cell","method"], suffixes=("","_q")).merge(P, on=["cell","method"]); z = z[(z["nstar"] > z["first"]) & (z["nstar_q"] > z["first"]) & np.isfinite(z[["nstar","nstar_q","nstar_gemma","nstar_qwen"]]).all(axis=1)] if "nstar_qwen" in z else z[:0]
     if len(z) > 4: ob, pr = np.log2(z["nstar_q"]/z["nstar"]), np.log2(z["nstar_qwen"]/z["nstar_gemma"]); OUT["swap"] = dict(n=len(z), corr=float(np.corrcoef(ob, pr)[0,1]), abs_err_median=float(np.median(abs(ob-pr))), observed_median=float(ob.median())); pd.DataFrame(dict(cell=z.cell, method=z.method, observed=ob, predicted=pr)).to_csv(T/"swap.csv", index=False)
+# the same check for every hosted model, which was scored after the curves had been fitted
+for h in hosted():
+    z = N[N.llm == "gemma"].merge(N[N.llm == h], on=["cell","method"], suffixes=("","_q")).merge(P, on=["cell","method"]); ph = f"nstar_{h}"; z = z[(z["nstar"] > z["first"]) & (z["nstar_q"] > z["first"]) & np.isfinite(z[["nstar","nstar_q","nstar_gemma",ph]]).all(axis=1)]
+    if len(z) > 4: ob, pr = np.log2(z["nstar_q"]/z["nstar"]), np.log2(z[ph]/z["nstar_gemma"]); OUT.setdefault("swap_hosted", {})[h] = dict(n=len(z), corr=float(np.corrcoef(ob, pr)[0,1]), abs_err_median=float(np.median(abs(ob-pr))), observed_median=float(ob.median()))
 # delta method: sd(log2 n*) ~ sd(F_small(n*) - F_llm) / slope of the curve in log2 n at n*, against the bootstrap interval
 W = weights(TEST_N); DM = []
 for _, r in N[(N.llm == "gemma") & N.method.isin(["lr","e5","ft"])].iterrows():

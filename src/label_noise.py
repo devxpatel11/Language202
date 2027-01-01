@@ -7,7 +7,7 @@ REPS = 200; R = []; W1 = np.ones((1, TEST_N), np.float32)
 def nstar(y, P, ns, FL, K): F = np.array([[f1w(y, P[n], K, W1)[0].mean() for n in ns]]); return crossing(ns, F, np.array([FL-MARGIN]))[0]
 if __name__ == "__main__":
     for cell in CELLS:
-        y0 = y_of(cell); K = len(CELLS[cell]["labels"]); L = {k: llm(cell, LOCAL[k][0]).pred.values for k in ("gemma", "qwen")}
+        y0 = y_of(cell); K = len(CELLS[cell]["labels"]); L = {k: llm(cell, t).pred.values for k, t in [("gemma", LOCAL["gemma"][0]), ("qwen", LOCAL["qwen"][0]), *((t, t) for t in hosted())]}
         dis = np.flatnonzero((L["gemma"] == L["qwen"]) & (L["gemma"] != y0)); S = {m: {n: p.argmax(2) for n, p in small(cell, m).items() if n in BUDGETS} for m in ("lr", "e5", "ft")}; g = np.random.default_rng(SEED)
         for kind, rates in (("none", [0]), ("random", [.05, .1, .2]), ("towards", [.1, .25, .5])):
             for r in rates:
